@@ -1,0 +1,16 @@
+{
+  "paired": 500,
+  "status_transitions": {
+    "tool_error=>tool_error": 494,
+    "tool_error=>timeout": 3,
+    "tool_error=>ok": 2,
+    "timeout=>timeout": 1
+  },
+  "tool_error_to_ok": 2,
+  "dynamic_same": 493,
+  "dynamic_changed": 7,
+  "strong_baseline": 84,
+  "strong_excitation": 89,
+  "strong_gain": 5,
+  "strong_lost": 0
+}

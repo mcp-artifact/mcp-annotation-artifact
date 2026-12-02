@@ -1,0 +1,409 @@
+[
+  {
+    "key": [
+      "cloud",
+      "https://readyapis.com/mcp",
+      "1.0.0",
+      "jobs_skill_trends"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://readyapis.com/mcp",
+      "1.0.0",
+      "jobs_related_skills"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://readyapis.com/mcp",
+      "1.0.0",
+      "jobs_role_skills"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://readyapis.com/mcp",
+      "1.0.0",
+      "jobs_remote_trends"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://readyapis.com/mcp",
+      "1.0.0",
+      "jobs_companies_hiring"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://readyapis.com/mcp",
+      "1.0.0",
+      "jobs_salary_signals"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/browser-url-ok/mcp",
+      "3.0.0",
+      "browser-url-ok"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/calc-eval/mcp",
+      "3.0.0",
+      "calc-eval"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/fetch-status/mcp",
+      "3.0.0",
+      "fetch-status"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/figma-url-shape/mcp",
+      "3.0.0",
+      "figma-url-shape"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/file-path-ok/mcp",
+      "3.0.0",
+      "file-path-ok"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/geo-hint/mcp",
+      "3.0.0",
+      "geo-hint"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/github-repo-shape/mcp",
+      "3.0.0",
+      "github-repo-shape"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/hn-front-count/mcp",
+      "3.0.0",
+      "hn-front-count"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/http-status/mcp",
+      "3.0.0",
+      "status-catalog"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/iana-zones/mcp",
+      "3.0.0",
+      "iana-zones"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/jira-key-shape/mcp",
+      "3.0.0",
+      "jira-key-shape"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/json-check/mcp",
+      "3.0.0",
+      "validate-json"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/lib-docs-hint/mcp",
+      "3.0.0",
+      "lib-docs-hint"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/memory-key-count/mcp",
+      "3.0.0",
+      "memory-key-count"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/playwright-url-ok/mcp",
+      "3.0.0",
+      "playwright-url-ok"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/robots-inspect/mcp",
+      "3.0.0",
+      "inspect-robots"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/search-query-len/mcp",
+      "3.0.0",
+      "search-query-len"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/think-steps/mcp",
+      "3.0.0",
+      "think-steps"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/timezone-clock/mcp",
+      "3.0.0",
+      "timezone"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/url-normalize/mcp",
+      "3.0.0",
+      "normalize-url"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/utc-clock/mcp",
+      "3.0.0",
+      "utc-time"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/weather-hint/mcp",
+      "3.0.0",
+      "weather-hint"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description"
+    ]
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/web-fetch/mcp",
+      "3.0.0",
+      "web-fetch"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/wiki-title-ok/mcp",
+      "3.0.0",
+      "wiki-title-ok"
+    ],
+    "identical": true,
+    "differs_in": []
+  },
+  {
+    "key": [
+      "cloud",
+      "https://game.spacemolt.com/mcp",
+      "0.634.1",
+      "get_notifications"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description"
+    ]
+  },
+  {
+    "key": [
+      "local",
+      "npm:@ag-bash/mcp-server",
+      "6.0.4",
+      "search_tools"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema",
+      "annotations"
+    ]
+  },
+  {
+    "key": [
+      "local",
+      "npm:meta-api-mcp-server",
+      "1.0.1",
+      "SubscripitonItems_Retrieveasubs"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description"
+    ]
+  },
+  {
+    "key": [
+      "local",
+      "npm:@seldonframe/mcp",
+      "1.45.1",
+      "register_partner_agency"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema"
+    ]
+  },
+  {
+    "key": [
+      "local",
+      "npm:@seldonframe/mcp",
+      "1.45.1",
+      "register_partner_agency_sender_domain"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema"
+    ]
+  },
+  {
+    "key": [
+      "local",
+      "npm:@seldonframe/mcp",
+      "1.45.1",
+      "verify_partner_agency_sender_domain"
+    ],
+    "identical": false,
+    "differs_in": [
+      "description",
+      "input_schema"
+    ]
+  }
+]

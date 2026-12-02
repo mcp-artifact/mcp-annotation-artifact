@@ -1,0 +1,45 @@
+{
+  "packages_scanned": 5073,
+  "package_write_tier": {
+    "none_found": 2256,
+    "local_write_found": 1480,
+    "remote_or_db_possible": 1281,
+    "dynamic_unknown": 56
+  },
+  "tool_join": {
+    "local_npm_tool_rows": 64165,
+    "joined": 63935
+  },
+  "readonly_true_by_pkg_tier": {
+    "local_write_found": 7848,
+    "none_found": 5176,
+    "remote_or_db_possible": 3566,
+    "dynamic_unknown": 188
+  },
+  "openworld_false_by_pkg_net": {
+    "pkg_has_net": 5929,
+    "pkg_no_net_found": 1952
+  },
+  "readonly_false_destructive_true_by_pkg_tier": {
+    "local_write_found": 1948,
+    "none_found": 410,
+    "remote_or_db_possible": 575,
+    "dynamic_unknown": 1
+  },
+  "static_tier_x_pkg_tier": {
+    "RO_C|local_write_found": 7449,
+    "RO_INTERNAL|local_write_found": 155,
+    "RO_C|none_found": 4902,
+    "RO_B|none_found": 123,
+    "RO_C|remote_or_db_possible": 3247,
+    "RO_B|local_write_found": 210,
+    "RO_B|remote_or_db_possible": 89,
+    "RO_A|remote_or_db_possible": 11,
+    "RO_INTERNAL|remote_or_db_possible": 219,
+    "RO_INTERNAL|none_found": 135,
+    "RO_C|dynamic_unknown": 185,
+    "RO_A|local_write_found": 34,
+    "RO_A|none_found": 16,
+    "RO_A|dynamic_unknown": 3
+  }
+}

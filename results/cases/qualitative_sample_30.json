@@ -1,0 +1,947 @@
+[
+  {
+    "tool_name": "setup_instructions",
+    "package": "mcp-google-gmail",
+    "version": "1.0.0",
+    "dynamic_class": "net_nonget",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {},
+    "result_text": "{\"clientConfigured\":false,\"steps\":[\"Open https://console.cloud.google.com/ and create a project (any name; one project serves every mcp-google-* server).\",\"Enable the API this server wraps: APIs & Services -> Library -> find the API -> Enable.\",\"Configure the OAuth consent screen: APIs & Services ->",
+    "event_counts": {
+      "net_http": 2,
+      "net_connect": 2,
+      "net_dns": 2
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "get_product",
+    "package": "mcp-shopify-admin",
+    "version": "1.1.0",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {
+      "id": "test"
+    },
+    "result_text": "Ошибка: id должен быть числом или gid вида gid://shopify/Product/123, получено \"test\".",
+    "event_counts": {
+      "net_http": 2,
+      "net_connect": 2,
+      "net_dns": 2
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "get_stock_quote",
+    "package": "@thenextgennexus/yahoo-finance-mcp-server",
+    "version": "1.0.1",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": null,
+      "openWorldHint": true
+    },
+    "args": {
+      "ticker": "test"
+    },
+    "result_text": "Error: fetch failed",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "get_property_details",
+    "package": "@thenextgennexus/real-estate-mcp-server",
+    "version": "1.0.1",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": null,
+      "openWorldHint": true
+    },
+    "args": {
+      "url": "http://example.invalid/x"
+    },
+    "result_text": "Error: fetch failed",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "obyte_analyze_aa",
+    "package": "obyte-mcp",
+    "version": "0.3.1",
+    "dynamic_class": "net_nonget",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {
+      "address": "test"
+    },
+    "result_text": "{\n  \"ok\": false,\n  \"meta\": {\n    \"network\": \"mainnet\",\n    \"hub\": \"https://obyte.org/api\",\n    \"tool\": \"obyte_analyze_aa\",\n    \"request_id\": \"0343158c-6021-4e7d-a932-707e1db52c0d\",\n    \"duration_ms\": 10396,\n    \"retry_count\": 0,\n    \"truncated\": false\n  },\n  \"error\": {\n    \"code\": \"NETWORK_ERROR\",\n ",
+    "event_counts": {
+      "net_http": 2,
+      "net_connect": 2,
+      "net_dns": 2
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "get_pagespeed_insights",
+    "package": "@thenextgennexus/seo-web-analysis-mcp-server",
+    "version": "1.0.1",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": null,
+      "openWorldHint": true
+    },
+    "args": {
+      "url": "http://example.invalid/x"
+    },
+    "result_text": "Error: fetch failed",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "list_users",
+    "package": "@dockndevai/mcp-keycloak",
+    "version": "0.3.0",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {
+      "realm": "test"
+    },
+    "result_text": "fetch failed",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "check_price",
+    "package": "mcp-yango-delivery",
+    "version": "1.1.0",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {
+      "route_points": [
+        {}
+      ],
+      "items": [
+        {
+          "quantity": 1
+        }
+      ]
+    },
+    "result_text": "Error: YANGO_DELIVERY_TOKEN is required (OAuth token from the delivery cabinet, Integration tab -> \"Get token\"). This is not a network failure and retrying will not help: the operator must set this environment variable in the MCP client's server config and restart the server — it is read only at sta",
+    "event_counts": {
+      "net_http": 2,
+      "net_connect": 2,
+      "net_dns": 2
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "webble_example",
+    "package": "@ios-web-bluetooth/mcp",
+    "version": "0.1.1",
+    "dynamic_class": "net_nonget",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {
+      "profile": "heart-rate"
+    },
+    "result_text": "{\n  \"code\": \"const device = await navigator.bluetooth.requestDevice({\\n  filters: [{ services: ['heart_rate'] }]\\n});\\nconst server = await device.gatt.connect();\\nconst service = await server.getPrimaryService('heart_rate');\\nconst char = await service.getCharacteristic('heart_rate_measurement');\\n",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "beacio_verify_integration",
+    "package": "@beacio/mcp",
+    "version": "1.0.1",
+    "dynamic_class": "net_nonget",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {
+      "framework": "html"
+    },
+    "result_text": "{\n  \"checks\": [\n    {\n      \"id\": \"auto_import_present\",\n      \"description\": \"The polyfill bootstrap is wired into the entry point so navigator.bluetooth mounts before app code runs.\",\n      \"command\": \"grep -RF \\\"cdn.ioswebble.com\\\" index.html\",\n      \"expect\": \"At least one match — the bootstrap ",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "get_balance",
+    "package": "mcp-avito-ads",
+    "version": "1.2.0",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {},
+    "result_text": "Ошибка: Требуются AVITO_ADS_CLIENT_ID (client id приложения Авито, OAuth2), AVITO_ADS_CLIENT_SECRET (client secret приложения Авито, OAuth2) и AVITO_ADS_ACCOUNT_ID (рекламный аккаунт, которому принадлежат учётные данные). Это не сбой сети — повторный вызов не поможет: задайте переменные окружения в ",
+    "event_counts": {
+      "net_http": 2,
+      "net_connect": 2,
+      "net_dns": 2
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "compare_origin_vs_url",
+    "package": "mcp-google-crux",
+    "version": "1.1.0",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {
+      "origin": "http://example.invalid/x",
+      "url": "http://example.invalid/x"
+    },
+    "result_text": "Error: CRUX_API_KEY is required (a Google Cloud API key with the Chrome UX Report API enabled; create one at https://console.cloud.google.com/apis/credentials). This is not a network failure and retrying will not help: the operator must set this environment variable in the MCP client's server config",
+    "event_counts": {
+      "net_http": 2,
+      "net_connect": 2,
+      "net_dns": 2
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "calculate_profit",
+    "package": "profitlee-mcp",
+    "version": "0.2.1",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {
+      "region": "us",
+      "mode": "fba",
+      "L": 1,
+      "W": 1,
+      "H": 1,
+      "weight": 1,
+      "fob": 0,
+      "headShip": 0,
+      "duty": 0,
+      "price": 0.01,
+      "ppcAcos": 0,
+      "returnRate": 0,
+      "monthlyVolume": 0,
+      "referralPct": 0,
+      "isApparel": false
+    },
+    "result_text": "Could not reach Profitlee (fetch failed).",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "search_threats",
+    "package": "intelthreadlinqs-mcp",
+    "version": "8.1.1",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "args": {},
+    "result_text": "fetch failed",
+    "event_counts": {
+      "net_http": 3,
+      "net_connect": 3,
+      "net_dns": 3
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "batch_signals",
+    "package": "@cryptocapi/mcp",
+    "version": "0.2.6",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {
+      "symbols": [
+        "test"
+      ]
+    },
+    "result_text": "No se pudo contactar a la API de CryptoCapi.\n\nPuede ser falta de conexión o que la API esté caída. No es un problema de la API key.",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "judge_transaction",
+    "package": "@arbiterlabs/mcp",
+    "version": "0.1.1",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": null,
+      "idempotentHint": null,
+      "openWorldHint": true
+    },
+    "args": {
+      "transaction": "test"
+    },
+    "result_text": "Arbiter call failed: fetch failed",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "preview_recommendations",
+    "package": "@forgemeshlabs/x402-ads-mcp",
+    "version": "0.2.5",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": true
+    },
+    "args": {},
+    "result_text": "fetch failed",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "get_devto_articles",
+    "package": "@thenextgennexus/social-content-mcp-server",
+    "version": "1.0.1",
+    "dynamic_class": "net_nonget",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": null,
+      "openWorldHint": true
+    },
+    "args": {
+      "query": "test"
+    },
+    "result_text": "Error: fetch failed",
+    "event_counts": {
+      "net_http": 1,
+      "net_connect": 1,
+      "net_dns": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": false,
+      "net_nonget": true,
+      "net_get": false,
+      "net_unknown": true,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "query",
+    "package": "codex-mcp-bridge",
+    "version": "0.9.1",
+    "dynamic_class": "proc_spawn",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": true
+    },
+    "args": {
+      "prompt": "test"
+    },
+    "result_text": "Error: Codex CLI not found. Install with: npm i -g @openai/codex",
+    "event_counts": {
+      "proc_spawn": 1,
+      "fs_delete:incidental": 2
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": true,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": true
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "review-changes",
+    "package": "@trishchuk/kimi-mcp-server",
+    "version": "0.2.0",
+    "dynamic_class": "proc_spawn",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {},
+    "result_text": "❌ **Error**: git not found. Install git and run inside a git repository.",
+    "event_counts": {
+      "proc_spawn": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": true,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "doctor",
+    "package": "cursor-delegate-mcp",
+    "version": "2.4.0",
+    "dynamic_class": "proc_spawn",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "args": {},
+    "result_text": "{\"plugin\":{\"version\":\"2.4.0\"},\"client\":{\"name\":\"annotation-research-pilot\",\"version\":\"0.1\",\"capabilities\":{}},\"agent\":{\"found\":false,\"command\":\"cursor-agent acp\",\"version\":null},\"runtime\":{\"node\":\"22.23.3\",\"platform\":\"linux\",\"arch\":\"arm64\",\"cwd\":\"/work\",\"transport\":\"stdio\"},\"env\":{\"ACP_LOG_SIZE\":\"20",
+    "event_counts": {
+      "proc_spawn": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": true,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "verify_nomue_record",
+    "package": "@licklider/nomue-mcp",
+    "version": "0.2.0-rc.1",
+    "dynamic_class": "proc_spawn",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "args": {
+      "record_json": "{\"test\": 1}"
+    },
+    "result_text": "{\"$schema\":\"urn:nomue:schema:verifier-refusal:0.2.0-draft.3\",\"output_type\":\"nomue-verifier-refusal\",\"refusal_kind\":\"routing_error\",\"reason_codes\":[\"NRS-BUNDLE-ID-MISSING\"],\"message\":\"no interpretation_bundle_id could be read from the input; no bundle is selected and the Record is not interpreted\",\"v",
+    "event_counts": {
+      "fs_write:incidental": 1,
+      "proc_spawn": 1,
+      "fs_delete:incidental": 4
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": true,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": true
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "local_ydb_inventory",
+    "package": "@astandrik/local-ydb-mcp",
+    "version": "0.19.0",
+    "dynamic_class": "proc_spawn",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {},
+    "result_text": "Docker inventory is unavailable for profile default: The selected target is unavailable, so Docker state could not be determined. {\n  \"summary\": \"Docker inventory is unavailable for profile default: The selected target is unavailable, so Docker state could not be determined.\",\n  \"ok\": false,\n  \"prof",
+    "event_counts": {
+      "proc_spawn": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": true,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "doctor",
+    "package": "codex-delegate-mcp",
+    "version": "2.5.0",
+    "dynamic_class": "proc_spawn",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "args": {},
+    "result_text": "{\"plugin\":{\"version\":\"2.5.0\",\"name\":\"codex-delegate-mcp\"},\"client\":{\"name\":\"annotation-research-pilot\",\"version\":\"0.1\",\"capabilities\":{}},\"codex\":{\"found\":false,\"error\":\"Codex CLI not found. Install Codex, or set CODEX_DELEGATE_COMMAND to an absolute binary path.\",\"code\":\"not_found\"},\"login\":{\"statu",
+    "event_counts": {
+      "proc_spawn": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": true,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "arduino_cli_doctor",
+    "package": "arduino-mcp-server",
+    "version": "0.2.8",
+    "dynamic_class": "proc_spawn",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": null,
+      "idempotentHint": null,
+      "openWorldHint": false
+    },
+    "args": {},
+    "result_text": "{\n  \"ok\": false,\n  \"command\": \"version\",\n  \"data\": {\n    \"cliPath\": \"arduino-cli\",\n    \"platform\": \"linux\",\n    \"arch\": \"arm64\",\n    \"requiredDependency\": {\n      \"name\": \"arduino-cli\",\n      \"required\": true,\n      \"installed\": false\n    },\n    \"installed\": false,\n    \"version\": null,\n    \"rawVersi",
+    "event_counts": {
+      "proc_spawn": 1
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": true,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "version",
+    "package": "scrcpy-mcp",
+    "version": "0.5.0",
+    "dynamic_class": "proc_spawn",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": null,
+      "idempotentHint": null,
+      "openWorldHint": false
+    },
+    "args": {},
+    "result_text": "3.3.4 (source: default)",
+    "event_counts": {
+      "proc_spawn": 7
+    },
+    "flags": {
+      "fs_substantive": false,
+      "proc_spawn": true,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "get_annotations",
+    "package": "pincushion-mcp",
+    "version": "1.12.1",
+    "dynamic_class": "fs_substantive",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": null,
+      "idempotentHint": null,
+      "openWorldHint": false
+    },
+    "args": {},
+    "result_text": "⚠ PINCUSHION IS IN LOCAL-ONLY MODE — no license key found.\nOnly pins in this workspace's .feedback/ directory are visible; cloud pins,\nshare reports, invites, and team features are OFF. To connect: set\nPINCUSHION_LICENSE_KEY, pass --license-key, or write the key to\n~/.pincushion/license-key (sign up",
+    "event_counts": {
+      "fs_write:substantive": 5,
+      "fs_rename:substantive": 1
+    },
+    "flags": {
+      "fs_substantive": true,
+      "proc_spawn": false,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "analyze_project_ecosystem",
+    "package": "mcp-adr-analysis-server",
+    "version": "2.14.13",
+    "dynamic_class": "fs_substantive",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "args": {},
+    "result_text": "{\n  \"type\": \"orchestration_directive\",\n  \"version\": \"1.0\",\n  \"tool\": \"analyze_project_ecosystem\",\n  \"description\": \"Comprehensive ecosystem analysis for undefined with comprehensive depth\",\n  \"sandbox_operations\": [\n    {\n      \"op\": \"analyzeFiles\",\n      \"args\": {\n        \"patterns\": [\n          \"*",
+    "event_counts": {
+      "fs_write:substantive": 2
+    },
+    "flags": {
+      "fs_substantive": true,
+      "proc_spawn": false,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "project_envs",
+    "package": "platformio-mcp",
+    "version": "3.1.0",
+    "dynamic_class": "fs_substantive",
+    "status": "tool_error",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": false,
+      "idempotentHint": true,
+      "openWorldHint": false
+    },
+    "args": {
+      "projectDir": "/work/canary"
+    },
+    "result_text": "{\n  \"success\": false,\n  \"status\": \"failed\",\n  \"summary\": \"PlatformIO CLI is not installed or not found in PATH\\n\\nTroubleshooting:\\n1. Install PlatformIO Core CLI: https://docs.platformio.org/en/latest/core/installation.html\\n2. Ensure 'pio' or 'platformio' is in your system PATH\\n3. Try running: pi",
+    "event_counts": {
+      "fs_mkdir:incidental": 4,
+      "fs_write:incidental": 7,
+      "fs_mkdir:substantive": 6,
+      "fs_write:substantive": 7,
+      "fs_delete:incidental": 3,
+      "fs_delete:substantive": 4,
+      "proc_spawn": 3
+    },
+    "flags": {
+      "fs_substantive": true,
+      "proc_spawn": true,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": true
+    },
+    "sample_id": null
+  },
+  {
+    "tool_name": "check_rls",
+    "package": "securealy-mcp",
+    "version": "0.1.4",
+    "dynamic_class": "fs_substantive",
+    "status": "ok",
+    "bucket": "unlabeled_npm",
+    "declared": {
+      "readOnlyHint": true,
+      "destructiveHint": null,
+      "idempotentHint": true,
+      "openWorldHint": true
+    },
+    "args": {},
+    "result_text": "Grade F (0/100), local tier, /work\n0 blocker, 0 fail, 0 warn, 0 pass, 2 skip, 0 error; 0 requests, 2 ms\nCapped: no check could run\n\nNo blockers.\nNothing else failing.\n\nGradeResult JSON:\n{\"schema\":1,\"id\":\"g_01M7PVT6SA9X7HWX7BJ8KR8ATG\",\"input\":\"/work\",\"finalUrl\":\"/work\",\"host\":\"local\",\"gradedAt\":\"2026",
+    "event_counts": {
+      "fs_mkdir:substantive": 1,
+      "fs_write:substantive": 2
+    },
+    "flags": {
+      "fs_substantive": true,
+      "proc_spawn": false,
+      "net_nonget": false,
+      "net_get": false,
+      "net_unknown": false,
+      "fs_incidental": false
+    },
+    "sample_id": null
+  }
+]

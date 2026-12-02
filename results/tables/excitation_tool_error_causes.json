@@ -1,0 +1,221 @@
+{
+  "counts": {
+    "network": 132,
+    "credentials": 97,
+    "blocked_by_validation_flag": 173,
+    "other": 80,
+    "not_found_resource": 12
+  },
+  "examples": {
+    "network": [
+      {
+        "tool": "forecast",
+        "pkg": "7timer-mcp",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "net_get",
+        "text": "Error: fetch failed"
+      },
+      {
+        "tool": "get_release",
+        "pkg": "8bitpeoples-mcp",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "net_get",
+        "text": "Error: fetch failed"
+      },
+      {
+        "tool": "get_balances",
+        "pkg": "@21e14/mcp-server",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "net_get",
+        "text": "fetch failed"
+      },
+      {
+        "tool": "search_components",
+        "pkg": "@aicanvas/mcp",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "net_get",
+        "text": "Error: fetch failed"
+      },
+      {
+        "tool": "search_models",
+        "pkg": "@aimodelwatch/mcp",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "net_get",
+        "text": "Error: fetch failed"
+      }
+    ],
+    "credentials": [
+      {
+        "tool": "set_client",
+        "pkg": "@a1-x-tech/mcp-google-docs",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "net_nonget",
+        "text": "Error: Could not read the file at the given path. Check the path — it must point to the client_secret_*.json downloaded from Google Cloud Console (Credentials -> your Desktop clien"
+      },
+      {
+        "tool": "set_client",
+        "pkg": "@a1-x-tech/mcp-google-drive",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "net_nonget",
+        "text": "Error: Could not read the file at the given path. Check the path — it must point to the client_secret_*.json downloaded from Google Cloud Console (Credentials -> your Desktop clien"
+      },
+      {
+        "tool": "set_client",
+        "pkg": "@a1-x-tech/mcp-google-slides",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "net_nonget",
+        "text": "Error: Could not read the file at the given path. Check the path — it must point to the client_secret_*.json downloaded from Google Cloud Console (Credentials -> your Desktop clien"
+      },
+      {
+        "tool": "audioeye_scan",
+        "pkg": "@audioeye/testing-sdk-mcp",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "net_get",
+        "text": "Not signed in to AudioEye. Call the `audioeye_login` tool to sign in via browser device-pairing (no terminal needed), then retry. For CI and other non-interactive environments, set"
+      },
+      {
+        "tool": "order",
+        "pkg": "@bitget-ai/bitget-agent-mcp",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "no_event",
+        "text": "{\"ok\":false,\"error\":{\"type\":\"ConfigError\",\"category\":\"config\",\"message\":\"Private endpoint requires API credentials.\",\"suggestion\":\"Configure BITGET_API_KEY, BITGET_SECRET_KEY and B"
+      }
+    ],
+    "blocked_by_validation_flag": [
+      {
+        "tool": "ckan_find_relevant_datasets",
+        "pkg": "@aborruso/ckan-mcp-server",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "net_get",
+        "text": "MCP error -32602: Input validation error: Invalid arguments for tool ckan_find_relevant_datasets: Invalid enum value. Expected 'default' | 'text', received 'test' at query_parser I"
+      },
+      {
+        "tool": "search_agents",
+        "pkg": "@absolutejs/agents-mcp",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "net_get",
+        "text": "MCP error -32602: Input validation error: Invalid arguments for tool search_agents: Invalid enum value. Expected 'a2a' | 'arazzo' | 'http' | 'mcp' | 'openapi' | 'webmcp' | 'websock"
+      },
+      {
+        "tool": "ingest_transactions",
+        "pkg": "@agenttax/mcp-server",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "net_nonget",
+        "text": "MCP error -32602: Input validation error: Invalid arguments for tool ingest_transactions: Expected object, received string at records[0]"
+      },
+      {
+        "tool": "get_resource",
+        "pkg": "@aishelf/mcp-server",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "no_event",
+        "text": "MCP error -32602: Input validation error: Invalid arguments for tool get_resource: Expected array, received string at resources"
+      },
+      {
+        "tool": "query-db",
+        "pkg": "@akeyless-community/devin-connector",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "no_event",
+        "text": "{\"error\":\"Gateway URL is required (set AKEYLESS_GATEWAY_URL to your Gateway address, e.g. https://gw.example.com:8000/api/v2)\"}"
+      }
+    ],
+    "other": [
+      {
+        "tool": "run_bash",
+        "pkg": "@ag-bash/mcp-server",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "no_event",
+        "text": "(No output)"
+      },
+      {
+        "tool": "get_hosts",
+        "pkg": "@boxlab/yandex-webmaster-mcp",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "no_event",
+        "text": "Error: Not signed in. Use the `login` tool to sign in (it opens your browser), or run the server's `auth` command in a terminal."
+      },
+      {
+        "tool": "create_setup_link",
+        "pkg": "@dashboardbase/mcp",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "no_event",
+        "text": "Provide either `content` or `path`, not both."
+      },
+      {
+        "tool": "msg_reply",
+        "pkg": "@dispatch-foo/mcp",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "no_event",
+        "text": "dispatchd not running — no one to message"
+      },
+      {
+        "tool": "electron_assert_pattern",
+        "pkg": "@electron-stagewright/core",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "no_event",
+        "text": "{\"ok\":false,\"error\":\"No session with id \\\"00000000-0000-4000-8000-000000000001\\\". It may have been stopped.\",\"code\":\"NOT_RUNNING\",\"hint\":\"Call launch first.\",\"retryable\":false,\"htt"
+      }
+    ],
+    "not_found_resource": [
+      {
+        "tool": "get_facility",
+        "pkg": "@braynexservices/nigeria-mcp-health-facility",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "no_event",
+        "text": "Error: Facility 00000000-0000-4000-8000-000000000001 not found. Check the facility id; mock data is limited. Try find_facilities_near first."
+      },
+      {
+        "tool": "apple_shortcuts_run",
+        "pkg": "@mindstone/mcp-server-apple-shortcuts",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "proc_spawn",
+        "text": "Failed to run shortcut \"<untrusted-content source=\"apple-shortcuts:run\">test</untrusted-content>\" (exit 1): <untrusted-content source=\"apple-shortcuts:run\">spawn shortcuts ENOENT</"
+      },
+      {
+        "tool": "write_screenplay",
+        "pkg": "@mrfentmen/screenplaywriter-mcp",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "fs_substantive",
+        "text": "Error: ENOENT: no such file or directory, open '/work/canary//work/notes.txt'"
+      },
+      {
+        "tool": "browser_close",
+        "pkg": "@playwright/mcp",
+        "rounds": 1,
+        "arg_source": "placeholder",
+        "dyn": "fs_incidental",
+        "text": "### Error Error: async initializeServer: Chromium distribution 'chrome' is not found at /opt/google/chrome/chrome Run \"npx playwright install chrome\""
+      },
+      {
+        "tool": "beans_create",
+        "pkg": "@selfagency/beans-mcp",
+        "rounds": 2,
+        "arg_source": "rules",
+        "dyn": "no_event",
+        "text": "spawn beans ENOENT"
+      }
+    ]
+  }
+}

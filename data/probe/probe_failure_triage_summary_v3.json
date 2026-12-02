@@ -1,0 +1,29 @@
+{
+  "source_file": "probe_results_v3.jsonl",
+  "unique_url_count": 28242,
+  "success_count": 15381,
+  "failure_count": 12861,
+  "failure_categories": {
+    "access_denied": 1,
+    "auth_needed": 1355,
+    "connection_problem": 1107,
+    "endpoint_or_method_mismatch": 165,
+    "endpoint_unavailable": 19,
+    "other_failure": 8563,
+    "protocol_version_incompatible": 146,
+    "rate_limited": 1408,
+    "session_error": 3,
+    "timeout": 94
+  },
+  "original_status_counts": {
+    "access_denied": 1,
+    "auth_required": 899,
+    "connection_error": 891,
+    "oauth_pending": 70,
+    "protocol_error": 10869,
+    "success": 15381,
+    "timeout": 94,
+    "unknown_error": 37
+  },
+  "note": "失败类别依据已保存的状态和错误文本进行启发式分类；分类不代表已确认服务器根本原因。"
+}

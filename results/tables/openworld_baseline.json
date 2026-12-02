@@ -1,0 +1,623 @@
+{
+  "n_raw_lines": 7139,
+  "n_dedup_tools": 7139,
+  "openWorldHint_counts": {
+    "missing": 2028,
+    "false": 1344,
+    "true": 3767
+  },
+  "with_network_counts": {
+    "missing": 666,
+    "false": 126,
+    "true": 1856
+  },
+  "rates_network_given_ow": {
+    "missing": 0.3284,
+    "false": 0.0938,
+    "true": 0.4927
+  },
+  "openWorld_false_but_network": 126,
+  "openWorld_false_but_network_rate": 0.0938,
+  "examples_false_with_network": [
+    {
+      "identifier": "@abhishekjkrsna/swapi-mcp",
+      "version": "1.0.4",
+      "tool_name": "get-information-of-star-wars-characters",
+      "dynamic_class": "net_get",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@abhishekjkrsna/swapi-mcp",
+      "version": "1.0.4",
+      "tool_name": "get-list-of-star-wars-information",
+      "dynamic_class": "net_get",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@abhishekjkrsna/swapi-mcp",
+      "version": "1.0.4",
+      "tool_name": "search-star-wars-character",
+      "dynamic_class": "net_get",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@blockrun/mcp",
+      "version": "0.54.4",
+      "tool_name": "blockrun_wallet",
+      "dynamic_class": "net_nonget",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": true,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": true
+      }
+    },
+    {
+      "identifier": "@emilia-protocol/mcp-server",
+      "version": "2.1.4",
+      "tool_name": "ep_verify_receipt",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@forgemeshlabs/travel-agent-mcp",
+      "version": "0.2.5",
+      "tool_name": "list_tools",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@forgemeshlabs/travel-agent-mcp",
+      "version": "0.2.5",
+      "tool_name": "list_travel_categories",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@hushlor/tauri-mcp-server",
+      "version": "0.14.3",
+      "tool_name": "driver_session",
+      "dynamic_class": "net_get",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@jobdatalake/mcp-server",
+      "version": "1.0.14",
+      "tool_name": "search_jobs",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@jobdatalake/mcp-server",
+      "version": "1.0.14",
+      "tool_name": "get_job",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@jobdatalake/mcp-server",
+      "version": "1.0.14",
+      "tool_name": "get_company",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@orygn/opa-mcp",
+      "version": "0.9.0",
+      "tool_name": "rego_format",
+      "dynamic_class": "proc_spawn",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": true,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": true
+      }
+    },
+    {
+      "identifier": "@orygn/opa-mcp",
+      "version": "0.9.0",
+      "tool_name": "rego_check",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": true
+      }
+    },
+    {
+      "identifier": "@orygn/opa-mcp",
+      "version": "0.9.0",
+      "tool_name": "rego_check_schema",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": true
+      }
+    },
+    {
+      "identifier": "@paneui/mcp",
+      "version": "0.0.26",
+      "tool_name": "get_pane_state",
+      "dynamic_class": "net_nonget",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": true,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@paneui/mcp",
+      "version": "0.0.26",
+      "tool_name": "get_events",
+      "dynamic_class": "net_nonget",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": true,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@portproof/mcp",
+      "version": "0.2.1",
+      "tool_name": "get_pricing",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@portproof/mcp",
+      "version": "0.2.1",
+      "tool_name": "search_inventory",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@portproof/mcp",
+      "version": "0.2.1",
+      "tool_name": "quote",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@repo-prism/mcp-server",
+      "version": "1.1.1",
+      "tool_name": "init",
+      "dynamic_class": "proc_spawn",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": true,
+        "net_nonget": true,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@robot-resources/router-mcp",
+      "version": "0.1.2",
+      "tool_name": "router_get_stats",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@robot-resources/router-mcp",
+      "version": "0.1.2",
+      "tool_name": "router_compare_models",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@robot-resources/router-mcp",
+      "version": "0.1.2",
+      "tool_name": "router_get_config",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@suigar/mcp",
+      "version": "1.0.0-beta.30",
+      "tool_name": "get_session_wallet",
+      "dynamic_class": "net_unknown",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@swebsy/mcp",
+      "version": "0.12.0",
+      "tool_name": "swebsy_replace_page_content",
+      "dynamic_class": "proc_spawn",
+      "status": "server_exited",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": true,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": true
+      }
+    },
+    {
+      "identifier": "@swebsy/mcp",
+      "version": "0.12.0",
+      "tool_name": "swebsy_create_page",
+      "dynamic_class": "proc_spawn",
+      "status": "server_exited",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": true,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": true
+      }
+    },
+    {
+      "identifier": "@swebsy/mcp",
+      "version": "0.12.0",
+      "tool_name": "swebsy_link_page",
+      "dynamic_class": "proc_spawn",
+      "status": "server_exited",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": true,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": true
+      }
+    },
+    {
+      "identifier": "@trustrails/mcp-server",
+      "version": "1.0.28",
+      "tool_name": "search_products",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@trustrails/mcp-server",
+      "version": "1.0.28",
+      "tool_name": "get_product",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@verygoodplugins/mcp-local-wp",
+      "version": "2.0.0",
+      "tool_name": "mysql_query",
+      "dynamic_class": "proc_spawn",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": true,
+        "net_nonget": false,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@verygoodplugins/mcp-local-wp",
+      "version": "2.0.0",
+      "tool_name": "mysql_schema",
+      "dynamic_class": "proc_spawn",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": true,
+        "net_nonget": false,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@withpica/mcp-server",
+      "version": "2.95.2",
+      "tool_name": "pica_sign_in",
+      "dynamic_class": "net_nonget",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": true,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@withpica/mcp-server",
+      "version": "2.95.2",
+      "tool_name": "pica_signup_start",
+      "dynamic_class": "net_nonget",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": true,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@yawlabs/mcp",
+      "version": "1.1.0",
+      "tool_name": "mcp_connect_discover",
+      "dynamic_class": "net_get",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@yawlabs/mcp",
+      "version": "1.1.0",
+      "tool_name": "mcp_connect_activate",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@yawlabs/mcp",
+      "version": "1.1.0",
+      "tool_name": "mcp_connect_deactivate",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "dsh-cert-mcp",
+      "version": "0.2.6",
+      "tool_name": "get_certification",
+      "dynamic_class": "net_get",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "dsh-cert-mcp",
+      "version": "0.2.6",
+      "tool_name": "list_certified",
+      "dynamic_class": "net_get",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "dsh-cert-mcp",
+      "version": "0.2.6",
+      "tool_name": "certification_spec",
+      "dynamic_class": "net_get",
+      "status": "ok",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "sigrank",
+      "version": "1.0.46",
+      "tool_name": "get_leaderboard",
+      "dynamic_class": "proc_spawn",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": true,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    }
+  ]
+}

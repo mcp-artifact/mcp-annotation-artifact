@@ -1,0 +1,31 @@
+{
+  "generated_at": "2026-10-22T22:32:10.043857+00:00",
+  "queue_file": "local_probe_queue_v1.json",
+  "result_file": "local_npm_probe_results_v1.jsonl",
+  "queue_total": 16377,
+  "npm_stdio_tasks": 9304,
+  "results_record_count": 9303,
+  "status_counts": {
+    "success": 5097,
+    "probe_or_build_failed": 3066,
+    "metadata_network_error": 205,
+    "blocked_ambiguous_or_invalid_entry": 774,
+    "metadata_version_missing": 74,
+    "metadata_not_found": 86,
+    "build_timeout": 1
+  },
+  "successful_tool_count": 64170,
+  "tools_with_nonempty_annotations": 26463,
+  "annotation_coverage": 0.4123889668069191,
+  "this_run_processed": 9272,
+  "elapsed_seconds": 257980.11,
+  "business_tools_called": false,
+  "credentials_supplied": false,
+  "limitations": [
+    "本脚本只处理 npm + stdio。",
+    "入口不明确的包会被跳过。",
+    "安装禁用 npm lifecycle scripts。",
+    "initialize 或 tools/list 失败不代表服务器一定不是 MCP Server。",
+    "annotations 统计基于 SDK 解析后的结果，尚未与原始协议响应逐字段核验。"
+  ]
+}

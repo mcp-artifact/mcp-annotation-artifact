@@ -1,0 +1,284 @@
+{
+  "input_rows": {
+    "cloud": 254376,
+    "local": 64170
+  },
+  "after_dedup_rows": 318510,
+  "duplicate_rows_removed": 36,
+  "conflicting_duplicates": 18,
+  "cloud": {
+    "tools": 254345,
+    "servers": 15371,
+    "unique_tool_fingerprints": 148587,
+    "annotation_coverage": {
+      "旧口径(字典非空)": 134254,
+      "有 annotations 对象": 134254,
+      "至少声明 1 个 hint": 133574,
+      "四个 hint 全声明": 90357
+    },
+    "per_hint": {
+      "readOnlyHint": {
+        "declared": 131445,
+        "declared_rate": 0.5168,
+        "true": 100226,
+        "false": 31219
+      },
+      "destructiveHint": {
+        "declared": 111612,
+        "declared_rate": 0.4388,
+        "true": 8854,
+        "false": 102758
+      },
+      "idempotentHint": {
+        "declared": 96687,
+        "declared_rate": 0.3801,
+        "true": 79487,
+        "false": 17200
+      },
+      "openWorldHint": {
+        "declared": 118167,
+        "declared_rate": 0.4646,
+        "true": 51224,
+        "false": 66943
+      }
+    },
+    "top_patterns": [
+      [
+        "RO=- D=- I=- O=-",
+        120771
+      ],
+      [
+        "RO=T D=F I=T O=F",
+        35177
+      ],
+      [
+        "RO=T D=F I=T O=T",
+        28772
+      ],
+      [
+        "RO=T D=- I=- O=-",
+        7841
+      ],
+      [
+        "RO=T D=F I=- O=F",
+        6763
+      ],
+      [
+        "RO=F D=F I=F O=F",
+        6698
+      ],
+      [
+        "RO=F D=F I=T O=F",
+        5161
+      ],
+      [
+        "RO=F D=F I=F O=T",
+        4929
+      ],
+      [
+        "RO=T D=- I=- O=F",
+        4509
+      ],
+      [
+        "RO=T D=- I=- O=T",
+        4161
+      ]
+    ],
+    "conflict_readonly_destructive": 35,
+    "suspicious_readonly_not_idempotent": 1857,
+    "tools_with_invalid_hint_types": 0,
+    "extra_annotation_keys": {},
+    "per_server": {
+      "tools_per_server_median": 8,
+      "tools_per_server_max": 1713,
+      "top5_servers_share_of_tools": 0.018,
+      "servers_with_any_declared_hint": 8966,
+      "servers_all_tools_declared_something": 8724
+    }
+  },
+  "local": {
+    "tools": 64165,
+    "servers": 4943,
+    "unique_tool_fingerprints": 61729,
+    "annotation_coverage": {
+      "旧口径(字典非空)": 26462,
+      "有 annotations 对象": 26462,
+      "至少声明 1 个 hint": 26215,
+      "四个 hint 全声明": 13447
+    },
+    "per_hint": {
+      "readOnlyHint": {
+        "declared": 25398,
+        "declared_rate": 0.3958,
+        "true": 16815,
+        "false": 8583
+      },
+      "destructiveHint": {
+        "declared": 17753,
+        "declared_rate": 0.2767,
+        "true": 3505,
+        "false": 14248
+      },
+      "idempotentHint": {
+        "declared": 15327,
+        "declared_rate": 0.2389,
+        "true": 10864,
+        "false": 4463
+      },
+      "openWorldHint": {
+        "declared": 22711,
+        "declared_rate": 0.3539,
+        "true": 14811,
+        "false": 7900
+      }
+    },
+    "top_patterns": [
+      [
+        "RO=- D=- I=- O=-",
+        37950
+      ],
+      [
+        "RO=T D=- I=- O=T",
+        4290
+      ],
+      [
+        "RO=T D=F I=T O=T",
+        3891
+      ],
+      [
+        "RO=T D=F I=T O=F",
+        3407
+      ],
+      [
+        "RO=T D=- I=- O=-",
+        1330
+      ],
+      [
+        "RO=F D=F I=F O=T",
+        1298
+      ],
+      [
+        "RO=F D=F I=F O=F",
+        1072
+      ],
+      [
+        "RO=T D=- I=- O=F",
+        857
+      ],
+      [
+        "RO=F D=T I=F O=T",
+        832
+      ],
+      [
+        "RO=T D=F I=- O=T",
+        722
+      ]
+    ],
+    "conflict_readonly_destructive": 4,
+    "suspicious_readonly_not_idempotent": 508,
+    "tools_with_invalid_hint_types": 0,
+    "extra_annotation_keys": {},
+    "per_server": {
+      "tools_per_server_median": 6,
+      "tools_per_server_max": 575,
+      "top5_servers_share_of_tools": 0.0308,
+      "servers_with_any_declared_hint": 2193,
+      "servers_all_tools_declared_something": 2112
+    }
+  },
+  "all": {
+    "tools": 318510,
+    "servers": 20314,
+    "unique_tool_fingerprints": 210096,
+    "annotation_coverage": {
+      "旧口径(字典非空)": 160716,
+      "有 annotations 对象": 160716,
+      "至少声明 1 个 hint": 159789,
+      "四个 hint 全声明": 103804
+    },
+    "per_hint": {
+      "readOnlyHint": {
+        "declared": 156843,
+        "declared_rate": 0.4924,
+        "true": 117041,
+        "false": 39802
+      },
+      "destructiveHint": {
+        "declared": 129365,
+        "declared_rate": 0.4062,
+        "true": 12359,
+        "false": 117006
+      },
+      "idempotentHint": {
+        "declared": 112014,
+        "declared_rate": 0.3517,
+        "true": 90351,
+        "false": 21663
+      },
+      "openWorldHint": {
+        "declared": 140878,
+        "declared_rate": 0.4423,
+        "true": 66035,
+        "false": 74843
+      }
+    },
+    "top_patterns": [
+      [
+        "RO=- D=- I=- O=-",
+        158721
+      ],
+      [
+        "RO=T D=F I=T O=F",
+        38584
+      ],
+      [
+        "RO=T D=F I=T O=T",
+        32663
+      ],
+      [
+        "RO=T D=- I=- O=-",
+        9171
+      ],
+      [
+        "RO=T D=- I=- O=T",
+        8451
+      ],
+      [
+        "RO=F D=F I=F O=F",
+        7770
+      ],
+      [
+        "RO=T D=F I=- O=F",
+        7047
+      ],
+      [
+        "RO=F D=F I=F O=T",
+        6227
+      ],
+      [
+        "RO=F D=F I=T O=F",
+        5720
+      ],
+      [
+        "RO=T D=- I=- O=F",
+        5366
+      ]
+    ],
+    "conflict_readonly_destructive": 39,
+    "suspicious_readonly_not_idempotent": 2365,
+    "tools_with_invalid_hint_types": 0,
+    "extra_annotation_keys": {},
+    "per_server": {
+      "tools_per_server_median": 7.0,
+      "tools_per_server_max": 1713,
+      "top5_servers_share_of_tools": 0.0144,
+      "servers_with_any_declared_hint": 11159,
+      "servers_all_tools_declared_something": 10836
+    }
+  },
+  "shared_tool_fingerprints": {
+    "fingerprints_in_multiple_servers": 7283,
+    "rows_affected": 114184
+  },
+  "note": "已声明 = hint 取值为布尔值。null/缺失/非布尔均算未声明。数据来自 MCP Python SDK 的解析结果，未与原始协议报文逐字段核对。"
+}

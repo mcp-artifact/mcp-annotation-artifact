@@ -1,0 +1,222 @@
+{
+  "cloud_hosts": {
+    "distinct_hosts": 10428,
+    "hosts_with_multiple_urls": 276,
+    "top": [
+      [
+        "agent-observatory-sensor.nolimit-observatory.workers.dev",
+        2365,
+        73266
+      ],
+      [
+        "api.mcp.ai",
+        1114,
+        11360
+      ],
+      [
+        "gateway.pipeworx.io",
+        355,
+        15865
+      ],
+      [
+        "a2awire.com",
+        119,
+        2294
+      ],
+      [
+        "mcp.zovo.one",
+        80,
+        1032
+      ],
+      [
+        "tooloracle.io",
+        54,
+        678
+      ],
+      [
+        "api.lazy-mac.com",
+        50,
+        229
+      ],
+      [
+        "mcp.jojapi.com",
+        49,
+        563
+      ],
+      [
+        "mcp.olyport.com",
+        35,
+        145
+      ],
+      [
+        "mcp.viridisconservation.com",
+        30,
+        241
+      ],
+      [
+        "mcp.hasdata.com",
+        28,
+        135
+      ],
+      [
+        "goodturn-mcp.pages.dev",
+        28,
+        393
+      ],
+      [
+        "data.dataleads.pro",
+        25,
+        67
+      ],
+      [
+        "nova.civai.co",
+        22,
+        237
+      ],
+      [
+        "mcp.moltlinestudio.com",
+        22,
+        160
+      ]
+    ]
+  },
+  "fingerprint_replication": {
+    "top": [
+      [
+        "timezone",
+        2365
+      ],
+      [
+        "inspect-robots",
+        2365
+      ],
+      [
+        "domain-shape",
+        2365
+      ],
+      [
+        "citation",
+        2365
+      ],
+      [
+        "compatibility",
+        2365
+      ],
+      [
+        "status-catalog",
+        2365
+      ],
+      [
+        "iana-zones",
+        2365
+      ],
+      [
+        "web-fetch",
+        2365
+      ],
+      [
+        "fetch-status",
+        2365
+      ],
+      [
+        "memory-key-count",
+        2365
+      ]
+    ],
+    "row_buckets": {
+      "1 个服务器": 204326,
+      "2–5": 14522,
+      "6–50": 4218,
+      ">50": 95444
+    }
+  },
+  "cross_server_consistency": {
+    "shared_fingerprints": 7283,
+    "inconsistent": 87
+  },
+  "declared_rate_dedup": {
+    "cloud": {
+      "readOnlyHint": {
+        "row_level": 0.5168,
+        "dedup_level": 0.6717
+      },
+      "destructiveHint": {
+        "row_level": 0.4388,
+        "dedup_level": 0.543
+      },
+      "idempotentHint": {
+        "row_level": 0.3801,
+        "dedup_level": 0.4588
+      },
+      "openWorldHint": {
+        "row_level": 0.4646,
+        "dedup_level": 0.5901
+      }
+    },
+    "local": {
+      "readOnlyHint": {
+        "row_level": 0.3958,
+        "dedup_level": 0.399
+      },
+      "destructiveHint": {
+        "row_level": 0.2767,
+        "dedup_level": 0.2793
+      },
+      "idempotentHint": {
+        "row_level": 0.2389,
+        "dedup_level": 0.2408
+      },
+      "openWorldHint": {
+        "row_level": 0.3539,
+        "dedup_level": 0.3571
+      }
+    },
+    "all": {
+      "readOnlyHint": {
+        "row_level": 0.4924,
+        "dedup_level": 0.592
+      },
+      "destructiveHint": {
+        "row_level": 0.4062,
+        "dedup_level": 0.4658
+      },
+      "idempotentHint": {
+        "row_level": 0.3517,
+        "dedup_level": 0.395
+      },
+      "openWorldHint": {
+        "row_level": 0.4423,
+        "dedup_level": 0.5219
+      }
+    }
+  },
+  "conditional_declared_rate": {
+    "readOnly=false": {
+      "n": 39802,
+      "destructive": 38356,
+      "idempotent": 32011,
+      "openWorld": 36288
+    },
+    "readOnly=true": {
+      "n": 117041,
+      "destructive": 88599,
+      "idempotent": 79431,
+      "openWorld": 103190
+    },
+    "readOnly 未声明": {
+      "n": 161667,
+      "destructive": 2410,
+      "idempotent": 572,
+      "openWorld": 1400
+    }
+  },
+  "duplicate_keys": {
+    "total": 36,
+    "conflicting": 18,
+    "differs_in": {
+      "description,input_schema": 9,
+      "description": 8,
+      "description,input_schema,annotations": 1
+    }
+  }
+}

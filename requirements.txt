@@ -1,0 +1,41 @@
+# Python 3.12. Install the Python part with:
+#   uv venv --python 3.12 .venv312 && source .venv312/bin/activate
+#   uv pip install -r requirements.txt
+#
+# ===========================================================================
+# FULL ENVIRONMENT CHECKLIST (recorded version of the paper's experiments)
+# Non-Python items are comments on purpose: pip cannot install them, and
+# putting them here as requirements would make `pip install -r` fail.
+# Setup commands, Docker PATH, the container recipe and the optional Ollama
+# model are all detailed in ENVIRONMENT.md.
+#
+#  1. Homebrew               7.0.9
+#  2. Node.js (host)         v26.11.1        npx 11.20.0
+#  3. uv                     0.13.0
+#  4. Docker                 Docker Desktop, `docker info` must succeed
+#  5. Python                 3.12
+#  6. mcp                    2.3.0           (+ deps httpx2, sse-starlette)
+#  7. Docker workflow        (a) put the docker CLI on PATH  (b) `docker pull
+#                            node:22-alpine`  (c) create a temporary container
+#                            (d) start it  (e) `npm install` the package inside
+#                            (f) produce a standalone run image  (g) delete the
+#                            install container. The shipped scripts do (b)-(g)
+#                            with `docker build` + `docker image rm`; the manual
+#                            create/install/commit/rm equivalent is in
+#                            ENVIRONMENT.md (section 4).
+#  8. Ollama                 local server on 127.0.0.1:11434 (optional)
+#  9. LLM model              qwen2.5-coder:7b   (`ollama pull qwen2.5-coder:7b`)
+#                            Only used by the excitation fallback, off by default.
+# ===========================================================================
+
+# MCP client used by both probe branches.
+mcp==2.3.0
+# HTTP client for the remote branch. mcp 2.3.0 depends on httpx2, not on httpx.
+httpx2>=2.10.0
+# Declared by mcp 2.3.0; listed here so the import is explicit rather than implicit.
+sse-starlette>=3.0.0
+# Used only to parse/compare versions; any recent release is fine.
+packaging>=24.0
+
+# Optional: only needed to regenerate the .xlsx views of the annotation sheets.
+# openpyxl>=3.1

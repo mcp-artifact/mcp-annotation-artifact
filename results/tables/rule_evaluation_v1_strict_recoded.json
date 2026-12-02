@@ -1,0 +1,436 @@
+{
+  "strata": [
+    {
+      "tier": "RO_A",
+      "source": "local",
+      "population_units": 64,
+      "sampled": 50,
+      "read": 35,
+      "write": 5,
+      "unclear": 10
+    },
+    {
+      "tier": "RO_A",
+      "source": "cloud",
+      "population_units": 205,
+      "sampled": 50,
+      "read": 37,
+      "write": 7,
+      "unclear": 6
+    },
+    {
+      "tier": "RO_B",
+      "source": "local",
+      "population_units": 406,
+      "sampled": 50,
+      "read": 39,
+      "write": 3,
+      "unclear": 8
+    },
+    {
+      "tier": "RO_B",
+      "source": "cloud",
+      "population_units": 2269,
+      "sampled": 50,
+      "read": 43,
+      "write": 4,
+      "unclear": 3
+    },
+    {
+      "tier": "RO_INTERNAL",
+      "source": "local",
+      "population_units": 481,
+      "sampled": 15,
+      "read": 11,
+      "write": 0,
+      "unclear": 4
+    },
+    {
+      "tier": "RO_INTERNAL",
+      "source": "cloud",
+      "population_units": 1876,
+      "sampled": 15,
+      "read": 13,
+      "write": 0,
+      "unclear": 2
+    },
+    {
+      "tier": "RO_C",
+      "source": "local",
+      "population_units": 15355,
+      "sampled": 100,
+      "read": 85,
+      "write": 0,
+      "unclear": 15
+    },
+    {
+      "tier": "RO_C",
+      "source": "cloud",
+      "population_units": 71655,
+      "sampled": 100,
+      "read": 87,
+      "write": 0,
+      "unclear": 13
+    }
+  ],
+  "estimates": {
+    "local": {
+      "N_units": {
+        "value": 16306,
+        "ci95": null
+      },
+      "P_read": {
+        "value": 0.8442268694550064,
+        "ci95": [
+          0.7775489594832168,
+          0.9062600678686781
+        ]
+      },
+      "P_write": {
+        "value": 0.0018864221758861767,
+        "ci95": [
+          0.0005494909849135288,
+          0.0037998282840672145
+        ]
+      },
+      "P_unclear": {
+        "value": 0.15388670836910748,
+        "ci95": [
+          0.09090641481663192,
+          0.22038063698434113
+        ]
+      },
+      "est_write_units": {
+        "value": 30.759999999999998,
+        "ci95": [
+          8.96,
+          61.96
+        ]
+      },
+      "precision_AB_all": {
+        "value": 0.06544680851063829,
+        "ci95": [
+          0.019063829787234043,
+          0.13182978723404257
+        ]
+      },
+      "precision_AB_decided": {
+        "value": 0.07842137466857026,
+        "ci95": [
+          0.02284315725066286,
+          0.15511551155115513
+        ]
+      },
+      "recall_AB": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "precision_ABI_all": {
+        "value": 0.032344900105152466,
+        "ci95": [
+          0.009421661409043113,
+          0.06515247108307046
+        ]
+      },
+      "precision_ABI_decided": {
+        "value": 0.04129006854831493,
+        "ci95": [
+          0.01158860453887011,
+          0.0848889445707229
+        ]
+      },
+      "recall_ABI": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "miss_rate_C_all": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "miss_rate_C_decided": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "est_missed_write_units": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "share_of_all_writes_in_C": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "control_raw": {
+        "write": 0,
+        "decided": 85,
+        "wilson95": [
+          0.0,
+          0.04324100421424198
+        ]
+      }
+    },
+    "cloud": {
+      "N_units": {
+        "value": 76005,
+        "ci95": null
+      },
+      "P_read": {
+        "value": 0.8692685568931868,
+        "ci95": [
+          0.8046128544174725,
+          0.9271527311799662
+        ]
+      },
+      "P_write": {
+        "value": 0.0027658706664035262,
+        "ci95": [
+          0.0007588974409578318,
+          0.0051001907769225715
+        ]
+      },
+      "P_unclear": {
+        "value": 0.12796557244040963,
+        "ci95": [
+          0.07015148126219767,
+          0.1929108172707936
+        ]
+      },
+      "est_write_units": {
+        "value": 210.22,
+        "ci95": [
+          57.68000000000001,
+          387.64000000000004
+        ]
+      },
+      "precision_AB_all": {
+        "value": 0.08497170573969282,
+        "ci95": [
+          0.023314470493128545,
+          0.15668552950687148
+        ]
+      },
+      "precision_AB_decided": {
+        "value": 0.09087607964517608,
+        "ci95": [
+          0.02614568695888673,
+          0.1655025839109653
+        ]
+      },
+      "recall_AB": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "precision_ABI_all": {
+        "value": 0.04832643678160921,
+        "ci95": [
+          0.013259770114942534,
+          0.08911264367816094
+        ]
+      },
+      "precision_ABI_decided": {
+        "value": 0.05336715921803311,
+        "ci95": [
+          0.015231780459862688,
+          0.09698880650023708
+        ]
+      },
+      "recall_ABI": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "miss_rate_C_all": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "miss_rate_C_decided": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "est_missed_write_units": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "share_of_all_writes_in_C": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "control_raw": {
+        "write": 0,
+        "decided": 87,
+        "wilson95": [
+          0.0,
+          0.04228899535014795
+        ]
+      }
+    },
+    "all": {
+      "N_units": {
+        "value": 92311,
+        "ci95": null
+      },
+      "P_read": {
+        "value": 0.8648451430490408,
+        "ci95": [
+          0.8132810463180625,
+          0.9146106097864826
+        ]
+      },
+      "P_write": {
+        "value": 0.0026105231229214287,
+        "ci95": [
+          0.001002480744439991,
+          0.004531420957415693
+        ]
+      },
+      "P_unclear": {
+        "value": 0.13254433382803782,
+        "ci95": [
+          0.0827710673700859,
+          0.18463772825918184
+        ]
+      },
+      "est_write_units": {
+        "value": 240.98,
+        "ci95": [
+          92.54,
+          418.3
+        ]
+      },
+      "precision_AB_all": {
+        "value": 0.08185461956521739,
+        "ci95": [
+          0.03143342391304348,
+          0.14208559782608696
+        ]
+      },
+      "precision_AB_decided": {
+        "value": 0.08907041212345222,
+        "ci95": [
+          0.03396501875017892,
+          0.1539185316001274
+        ]
+      },
+      "recall_AB": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "precision_ABI_all": {
+        "value": 0.045459347292963595,
+        "ci95": [
+          0.017457083569137898,
+          0.07890963969062441
+        ]
+      },
+      "precision_ABI_decided": {
+        "value": 0.0514463824427318,
+        "ci95": [
+          0.019519501896934684,
+          0.08985901212338407
+        ]
+      },
+      "recall_ABI": {
+        "value": 1.0,
+        "ci95": [
+          1.0,
+          1.0
+        ]
+      },
+      "miss_rate_C_all": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "miss_rate_C_decided": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "est_missed_write_units": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "share_of_all_writes_in_C": {
+        "value": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "control_raw": {
+        "write": 0,
+        "decided": 172,
+        "wilson95": [
+          0.0,
+          0.021846934968744597
+        ]
+      }
+    }
+  },
+  "other_buckets": {
+    "destructive_false_but_delete_like": {
+      "n": 30,
+      "read": 7,
+      "write": 20,
+      "write_and_deletes_yes": 20
+    },
+    "ro_false_read_like": {
+      "n": 30,
+      "read": 20,
+      "write": 6
+    },
+    "open_false_but_url_param": {
+      "n": 30,
+      "agreed": 25,
+      "yes": 25
+    }
+  },
+  "notes": [
+    "人工共识标签只依据名字、描述、参数，不是实际运行行为",
+    "抽样按来源分层并限制同一主机数量，区间为近似"
+  ]
+}

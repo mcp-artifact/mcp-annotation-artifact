@@ -1,0 +1,164 @@
+{
+  "rows": 318510,
+  "units": 210201,
+  "tiers": {
+    "cloud": {
+      "row_level": {
+        "RO_A": 217,
+        "RO_B": 3255,
+        "RO_INTERNAL": 2060,
+        "RO_C": 94694,
+        "OTHER_FLAG": 2834,
+        "NONE": 151285
+      },
+      "unit_level": {
+        "RO_A": 205,
+        "RO_B": 2269,
+        "RO_INTERNAL": 1876,
+        "RO_C": 71655,
+        "OTHER_FLAG": 2583,
+        "NONE": 70013
+      }
+    },
+    "local": {
+      "row_level": {
+        "RO_A": 64,
+        "RO_B": 422,
+        "RO_INTERNAL": 509,
+        "RO_C": 15820,
+        "OTHER_FLAG": 748,
+        "NONE": 46602
+      },
+      "unit_level": {
+        "RO_A": 64,
+        "RO_B": 406,
+        "RO_INTERNAL": 481,
+        "RO_C": 15355,
+        "OTHER_FLAG": 733,
+        "NONE": 44561
+      }
+    }
+  },
+  "flags": {
+    "conflict_readonly_destructive": {
+      "cloud": {
+        "rows": 35,
+        "units": 35
+      },
+      "local": {
+        "rows": 4,
+        "units": 4
+      }
+    },
+    "destructive_false_but_delete_like": {
+      "cloud": {
+        "rows": 289,
+        "units": 277
+      },
+      "local": {
+        "rows": 122,
+        "units": 115
+      }
+    },
+    "destructive_true_but_read_like": {
+      "cloud": {
+        "rows": 303,
+        "units": 289
+      },
+      "local": {
+        "rows": 130,
+        "units": 128
+      }
+    },
+    "info_all_defaults_declared": {
+      "cloud": {
+        "rows": 1668,
+        "units": 1535
+      },
+      "local": {
+        "rows": 832,
+        "units": 800
+      }
+    },
+    "open_false_but_url_param": {
+      "cloud": {
+        "rows": 736,
+        "units": 641
+      },
+      "local": {
+        "rows": 90,
+        "units": 90
+      }
+    },
+    "ro_false_read_like": {
+      "cloud": {
+        "rows": 2134,
+        "units": 1975
+      },
+      "local": {
+        "rows": 567,
+        "units": 561
+      }
+    },
+    "ro_true_exec_param": {
+      "cloud": {
+        "rows": 21,
+        "units": 21
+      },
+      "local": {
+        "rows": 17,
+        "units": 17
+      }
+    },
+    "ro_true_fs_payload": {
+      "cloud": {
+        "rows": 40,
+        "units": 40
+      },
+      "local": {
+        "rows": 9,
+        "units": 9
+      }
+    },
+    "ro_true_weak_name": {
+      "cloud": {
+        "rows": 1268,
+        "units": 1099
+      },
+      "local": {
+        "rows": 195,
+        "units": 188
+      }
+    },
+    "ro_true_write_desc": {
+      "cloud": {
+        "rows": 1417,
+        "units": 964
+      },
+      "local": {
+        "rows": 205,
+        "units": 196
+      }
+    },
+    "ro_true_write_name": {
+      "cloud": {
+        "rows": 908,
+        "units": 520
+      },
+      "local": {
+        "rows": 111,
+        "units": 110
+      }
+    },
+    "suspicious_readonly_not_idempotent": {
+      "cloud": {
+        "rows": 1857,
+        "units": 1686
+      },
+      "local": {
+        "rows": 508,
+        "units": 477
+      }
+    }
+  }
+}

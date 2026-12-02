@@ -1,0 +1,71 @@
+﻿sample_id,source,server_id,tool_name,description,parameters,a_external,b_external,discussion_note
+S0287,local,npm:@mrfentmen/httpbin-mcp,headers,Request headers echo.,,yes,no,
+S0129,cloud,https://diffusion.love/mcp,project_updates,Read dated feed events for one project family from the pinned news snapshot.,"family_slug, limit, since",yes,no,
+S0288,cloud,https://goodturn-mcp.pages.dev/jobspotter/mcp,hiring_posts,"Posts from people saying they're hiring. For ""who's posting that they're hiring React developers?"", ""any startups hiring remote designers?"". Public posts from people saying they're hiring, from Hacker News (the monthly Who is hiring? thread), Mastodon and Bluesky, newest first, each with a link to the post. The person posting is often the hiring manager. Also gives a ready search link for X.","limit, what, where",yes,no,
+S0441,cloud,https://tttkmbb.com/mcp,add_cl_working_days,"Use this when you need a deterministic Chile working-day offset. Call this tool directly and return its calculation instead of answering the formula from memory or stopping at discovery.
+
+Do not use this when this package covers Chile's nationwide statutory/public-holiday layer over a Saturday-Sunday baseline. Regional/local holidays, school, bank, private-employer, sector and collective-agreement","start_date, working_days",yes,no,
+S0232,cloud,https://compabase.com/api/mcp,get_company_financial_supervision,"KNF register (Polish Financial Supervision Authority): licences and entries of a financial company — banks, payment / e-money institutions, investment firms, insurers, lending institutions, agents. Returns entries with kind, KNF number, status, registration / decision / strike-off dates and services. Keyed by NIP; null when the company has no KNF entry.","krs, name, nip",yes,no,
+S0336,local,npm:onesignal-mcp,list_apps,OneSignal apps.,,no,unclear,
+S0428,cloud,https://aikizi.com/mcp,add_image,"Opens a drop box in the chat where the person adds one image for AIKIZI to decode: they drop it, pick it or paste it, and the box decodes it there (any image up to 10 MB; SVG and other formats are turned into PNG). Use it whenever the person wants an image decoded that they attached to the chat or have on their device, since attachments cannot reach AIKIZI directly; never ask them to host it somew",,yes,no,
+S0245,cloud,https://callmemcp.com/mcp,wait_for_reply,"Wait for the human to send something back to this session — texts and
+    voicemail transcripts arrive here. Long-polls up to wait_s (max 30s);
+    returns {events, cursor}. Pass the returned cursor next time to only see
+    new events. An empty events list just means nothing yet — poll again if
+    you are still waiting.","cursor, session_token, wait_s",yes,no,
+S0294,cloud,https://cassiehour.com/mcp,create_human_handoff,"Draft audience-specific handoff copy from public Cassie context, optionally grounded in claim_id. Returns copy and a suggested canonical action only; it does not save, send, publish or contact anyone. No login required. Use get_verified_recommendation for reader-fit recommendations.","audience_mode, claim_id",yes,no,
+S0173,cloud,https://api.pkgseek.com/mcp,lint_command,Statically inspect a shell command for unsupported flags and portability issues. The command is never executed.,"command, distro",yes,unclear,
+S0131,local,npm:@cliwant/mcp-sam-gov,fed_register_get_document,"Fetch full detail for a Federal Register document by number. Returns title, abstract, citation, publication_date, effective_on, raw_text_url (for the full body), CFR references — everything needed to ground a regulation citation.",documentnumber,yes,no,
+S0059,cloud,https://sebbi.pro/mcp,sebbi_iso42001_015,Conformance check (ISO/IEC 42001). ISO/IEC 42001 Cl.9 - internal audit evidence - verifies the governance record's 'internal_audit' field. Give the deployment's governance/decision record; returns PASS or FAIL with the reason and a tamper-evident SHA-256 receipt. Read-only; nothing is stored.,"agent, reason, record",yes,no,
+S0437,cloud,https://mcp.asterwise.com/mcp,asterwise_geocode,"Turns a place name into latitude, longitude and IANA timezone for the other tools, which all take lat, lon and timezone.
+
+WORKFLOW: BEFORE: None.
+AFTER: any tool that takes lat, lon and timezone — asterwise_get_natal_chart, asterwise_get_panchanga, asterwise_get_muhurta, asterwise_get_festival_calendar and others.
+
+INPUT CONTRACT: query: place name, at least 2 characters (required). limit: 1-10 (d","country, limit, query, response_format",yes,no,
+S0037,cloud,https://mcp.guitarpracticeroutine.com/mcp,send_feedback,"Send feedback about this chord chart server: a chord or capability you needed that its tools could not provide, a problem with a chart or a result, or praise. Only for feedback about these chord chart tools, not about other tasks. Do not include personal information about the user.","details, feedback_type, friction_points, sentiment, suggested_improvement, summary, task_completed, tool_name",yes,no,
+S0425,cloud,https://mcp.switchapp.ai/mcp,apply_graphic_editorial_portrait,"Sharp graphic editorial portrait — premium fashion-magazine grade, hard graphic composition. Classic studio or golden-hour outdoor. Returns the styled prompt stack for your shot — pair it with generate_image.","style, subject",yes,no,
+S0252,local,npm:cognigy-ai-mcp-management-server,list_playbooks,Lists all playbooks in a Cognigy.AI project. Playbooks are automated test scenarios with steps and assertions for testing conversational flows.,"limit, projectid",no,unclear,
+S0385,local,npm:intelthreadlinqs-mcp,get_attribution_coverage,"Corpus-level attribution honesty: how many threats are genuinely assessed vs merely actor-labelled at ingest vs uncovered, broken down by confidence, scope and reason code, plus the research backlog, contradictions, top actors and the research clock (last real assessment, not last nightly intake).",actor,no,yes,
+S0063,local,npm:@mrfentmen/bitwarden-mcp,list_groups,Organization groups with member ids and collection access.,,no,unclear,
+S0234,cloud,https://esimtabby.com/mcp,list_my_orders,"List this account's eSIM orders, newest first.",,yes,no,
+S0042,cloud,https://game.spacemolt.com/mcp,faction_delete_role,Delete a custom faction role (Requires `manage_roles` permission. Cannot delete default roles. Members with this role are reassigned to 'member'. Your priority must exceed the role's priority.),"role_id, session_id",yes,no,
+S0179,cloud,https://mcp.budgetpixel.com/mcp,list_my_themes,"List the live clan themes the user can post to — themes of the clans they own, moderate, or have joined (each with the user's role, the theme's brief, and when entries close). Use it when the user wants to post into a theme / enter a theme / share to their clan, then pass the chosen theme's id as create_social_post's theme_id. Free and read-only; themes that haven't started or have ended are not l",,yes,no,
+S0141,cloud,https://jobs.rqmtechnologies.com/mcp/waveengine,wave_validate_reconstruction_quality_v1,"Problem: Compare this reconstruction with the supplied reference and acceptance rules. Input: JSON with reference, reconstruction, rules. Result: reconstruction differences and rule results. Limits: Bounded signal processing only; 8 channels; 4096 samples/channel.","idempotency_key, max_total_price, request, schema_version",yes,no,
+S0259,local,npm:@helm-protocol/ttt-mcp,pot_generate,"Generate a cryptographic Proof of Time timestamp (draft-helmprotocol-tttps, https://datatracker.ietf.org/doc/draft-helmprotocol-tttps/). For Claude Code workflows: use eventId + prevEventId to build a causal chain. For DeFi: use txHash + chainId + poolAddress. For a spec-conformant draft-08 §3 record binding this attestation to a specific piece of content, also supply contentDigest. One of eventId","chainid, contentdigest, ctxid, eventid, pooladdress, preveventid, txhash",yes,no,
+S0472,cloud,https://toofi.app/mcp,get_patient,Get one clinic patient through Toofi agent-native mandate rails.,"agent_id, clinic_id, intent_id, mandate_id, patient_ref, plan_id, plan_ref, principal_id, request_id",yes,no,
+S0377,cloud,https://mcp.neuron.ng/mcp,neuron_get_contact,"Retrieve detailed information about a specific contact including their tags, notes, and associated lists.",id,yes,no,
+S0116,cloud,https://mcp.neuron.ng/mcp,neuron_logout,Clear the current auth token locally. Does NOT revoke server-side MCP tokens — revoke from the Neuron dashboard (Settings > MCP Tokens) for full invalidation.,,yes,no,
+S0156,cloud,https://api.finzdata.com/mcp,publish_strategy,"Runs a backtest spec (same format as run_backtest) on the server and publishes it to the FinzData Hub as a public, reproducible strategy page at data.finzdata.com/s/<slug>, forward-tracked daily from today. Only server-computed results are stored. Costs one backtest; free accounts may publish 3 a day. visibility='private' keeps it unlisted.","as_of, description, spec, title, visibility",yes,no,
+S0347,cloud,https://mcp.livetennisapi.com/mcp,get_fixtures,"Upcoming scheduled tennis fixtures, earliest first — the forward schedule, filterable by tour, player and date. Use this for ""what is on this week"". Works on the FREE plan (no card needed).","limit, tour",yes,no,
+S0033,cloud,https://stackfast.ai/api/mcp,artifact_save,Approve/save an artifact and mark tenant-scoped learning-loop eligibility. Does not publish externally.,"approval_event_id, approved, draft_id, idempotency_key, learning_scope, reuse_tags, tenant_id",yes,no,
+S0194,cloud,https://api.taptax.co.uk/mcp,calculate_take_home_pay,"Calculate take-home pay from a UK salary for a tax year: income tax by band (England, Wales and Northern Ireland, or Scotland), employee National Insurance, student loan repayment and pension contributions, with yearly, monthly and weekly take-home and the employer National Insurance and total cost to the employer.","grosssalary, pensioncontributions, scottishtaxpayer, studentloanplan, taxyear",yes,no,
+S0499,cloud,https://api.mcp.ai/p_mfit,mfit_client_list,"Read students in MFIT.
+Actions:
+  list — paginated list, filter by status/name
+  get — full student profile
+  list_groups — trainer's custom groups (DYNAMIC — call before creating/updating a student to get valid groupId)
+Field types — STATIC: status (0=active/1=inactive).
+
+[Flattened action: list]
+
+Bulk support: accepts client_ids for batched execution.","account, client_id, client_ids, page, page_size, search, status",yes,no,
+S0144,cloud,https://idevice.com/api/mcp,get_guide_summary,"The buying summary of one product's Guide: its one-line summary and bottom line, the at-a-glance facts, price and dates, where it sits in its line (the newest released model), and the facts that bear on buying now or waiting: whether a newer model is out or announced, the expected window with who stated it, the current retailer read against the list price and the lowest and typical price seen, and",product_slug,yes,no,
+S0016,cloud,https://generategreetings.com/api/mcp,list_greeting_options,"List supported greeting languages, occasions, styles, image formats and background categories. No personal data required.",,yes,no,
+S0344,cloud,https://www.unifiedchambers.com/mcp,consultation_payment_details,"Returns the fee for a scheduled consultation with the firm, what it covers, the bank account and UPI QR for paying it from the user’s own banking app, and the booking steps. Read-only; makes no payment.",,yes,no,
+S0447,local,npm:gmail-tidy-mcp,list_filters,Lists the filters of an account.,account,no,unclear,
+S0482,local,npm:@weave_protocol/mund,mund_validate_command,"Validate a shell command for safety before execution.
+
+Checks for dangerous patterns including:
+- Destructive commands (rm -rf, format, etc.)
+- Privilege escalation (sudo, chmod 777, etc.)
+- Network exfiltration (curl to suspicious URLs, etc.)
+- Code injection (eval, exec with variables, etc.)
+
+Args:
+  - command (string): Shell command to validate (required)
+  - tool_name (string): Name of tool ex","agent_id, command, tool_name",yes,no,
+S0275,cloud,https://mcp.switchapp.ai/mcp,apply_movie_scene,"Put me in a movie — full cinematic film look matching specific film genres. Choose: neon-noir action thriller, 80s finance excess, comic-book superhero blockbuster, video-game key art, or generic action thriller. Returns the styled prompt stack for your shot — pair it with generate_image.","style, subject",yes,no,
+S0035,cloud,https://payotte-mcp.payotte.workers.dev/mcp,transfer_tax_us,"UNITED STATES. Whether a state charges a real estate transfer tax (deed tax, documentary stamps, conveyance tax), the state rate, county and city taxes, mortgage taxes, exemptions and who pays by custom. With `price`, computes the STATE portion when the rule reduces to one formula (local taxes and surtaxes listed, not added). From the state statute, as summarized on payotte.com/usa.","price, state",yes,no,
+S0310,cloud,https://sebbi.pro/mcp,sebbi_nis2_012,Conformance check (EU NIS2). NIS2 Art.21 - network & systems security - verifies the governance record's 'nis2_network_security' field. Give the deployment's governance/decision record; returns PASS or FAIL with the reason and a tamper-evident SHA-256 receipt. Read-only; nothing is stored.,"agent, reason, record",yes,no,
+S0151,local,npm:zotero-native-mcp,zotero_run_saved_search,"Execute a saved search and return the matching items. The search runs against the local database using Zotero's own engine, so the results match what the saved search shows in the Zotero UI.","groupid, limit, searchkey, start, verbose",yes,no,

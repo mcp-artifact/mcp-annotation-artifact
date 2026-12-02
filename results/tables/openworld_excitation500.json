@@ -1,0 +1,128 @@
+{
+  "n_raw_lines": 500,
+  "n_dedup_tools": 500,
+  "openWorldHint_counts": {
+    "true": 380,
+    "missing": 37,
+    "false": 83
+  },
+  "with_network_counts": {
+    "true": 192,
+    "missing": 11,
+    "false": 7
+  },
+  "rates_network_given_ow": {
+    "true": 0.5053,
+    "missing": 0.2973,
+    "false": 0.0843
+  },
+  "openWorld_false_but_network": 7,
+  "openWorld_false_but_network_rate": 0.0843,
+  "examples_false_with_network": [
+    {
+      "identifier": "@emilia-protocol/mcp-server",
+      "version": "2.1.4",
+      "tool_name": "ep_verify_receipt",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@g-digital/mcp-ead-factory",
+      "version": "1.4.0",
+      "tool_name": "evidence_download_url_create",
+      "dynamic_class": "net_nonget",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": true,
+        "net_get": false,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "@jobdatalake/mcp-server",
+      "version": "1.0.14",
+      "tool_name": "search_jobs",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "forgeprint-mcp",
+      "version": "0.4.5",
+      "tool_name": "get_crew",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "gdharness",
+      "version": "1.2.26",
+      "tool_name": "project_settings",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": true
+      }
+    },
+    {
+      "identifier": "vlc-mcp-server",
+      "version": "0.1.1",
+      "tool_name": "vlc_play",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    },
+    {
+      "identifier": "zotero-native-mcp",
+      "version": "1.0.2",
+      "tool_name": "zotero_list_libraries",
+      "dynamic_class": "net_get",
+      "status": "tool_error",
+      "flags": {
+        "fs_substantive": false,
+        "proc_spawn": false,
+        "net_nonget": false,
+        "net_get": true,
+        "net_unknown": true,
+        "fs_incidental": false
+      }
+    }
+  ]
+}

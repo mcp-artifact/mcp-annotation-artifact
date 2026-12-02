@@ -1,0 +1,4378 @@
+试点工具 2469 个，涉及包 948 个，本次处理包 948 个，运行方式 docker
+注意：这一步会在无网络的沙箱里真正调用业务工具。
+
+[1/948] @636865636b73756d/mcp-v1@1.0.1：2 个工具
+  verify_claim: tool_error / net_nonget
+  get_trending: tool_error / net_get
+
+[2/948] @abhishekjkrsna/swapi-mcp@1.0.4：3 个工具
+  get-information-of-star-wars-characters: ok / net_get
+  get-list-of-star-wars-information: ok / net_get
+  search-star-wars-character: ok / net_get
+
+[3/948] @absolutejs/agents-mcp@0.2.0：3 个工具
+  search_agents: tool_error / net_get
+  search_packages: tool_error / net_get
+  get_package: tool_error / no_event
+
+[4/948] @agentscore-xyz/mcp-server@2.2.0：3 个工具
+  scan_package: tool_error / net_get
+  get_verdict: tool_error / net_get
+  check_exposure: tool_error / net_get
+
+[5/948] @agenttax/mcp-server@1.1.1：3 个工具
+  calculate_tax: tool_error / net_nonget
+  track_payment: tool_error / net_nonget
+  ingest_transactions: tool_error / net_nonget
+
+[6/948] @agentum/mcp-server@1.2.5：3 个工具
+  verificar_cnpj: tool_error / no_event
+  taxas_brasil: tool_error / no_event
+  verificar_cep: tool_error / no_event
+
+[7/948] @aicanvas/mcp@0.2.3：3 个工具
+  list_categories: tool_error / net_get
+  list_components: tool_error / net_get
+  search_components: tool_error / net_get
+
+[8/948] @ainative/gtm-mcp@0.4.2：3 个工具
+  gtm_list_accounts: tool_error / net_get
+  gtm_list_containers: tool_error / net_get
+  gtm_get_container: tool_error / net_get
+
+[9/948] @aishelf/mcp-server@1.0.3：2 个工具
+  list_resources: tool_error / no_event
+  get_resource: tool_error / no_event
+
+[10/948] @alipajand/agent-readiness-mcp@0.1.2：3 个工具
+  audit_repository: start_failed / -
+  audit_agent_context: start_failed / -
+  get_audit_report: start_failed / -
+
+[11/948] @allratestoday/central-bank-mcp@0.2.0：3 个工具
+  list_central_banks: ok / no_event
+  get_official_rates: tool_error / net_get
+  get_official_rate_history: tool_error / no_event
+
+[12/948] @allratestoday/mcp-server@0.5.0：3 个工具
+  get_exchange_rate: tool_error / no_event
+  get_historical_rates: tool_error / no_event
+  get_rates_authenticated: tool_error / no_event
+
+[13/948] @alvincrave/gtasks-mcp@0.2.0：3 个工具
+  search: tool_error / no_event
+  list: tool_error / no_event
+  list_task_lists: tool_error / no_event
+
+[14/948] @amcharts/amcharts5-mcp@1.7.1：3 个工具
+  list_chart_types: ok / no_event
+  get_chart_reference: ok / no_event
+  get_core_reference: ok / no_event
+
+[15/948] @antv/mcp-server-chart@0.9.0-beta.1：3 个工具
+  generate_area_chart: rpc_error / net_nonget
+  generate_bar_chart: rpc_error / net_nonget
+  generate_boxplot_chart: rpc_error / net_nonget
+
+[16/948] @api-disk-integrations/agent-mandate-mcp@0.1.1：1 个工具
+  verify_action: tool_error / no_event
+
+[17/948] @apifreaks/mcp@2.4.0：1 个工具
+  list_modules: ok / no_event
+
+[18/948] @aquex/reasonbook@4.0.1：3 个工具
+  rbook_mission: tool_error / fs_incidental
+  rbook_mission_transition: tool_error / fs_incidental
+  rbook_sprint: tool_error / fs_incidental
+
+[19/948] @arcade1v1/mcp@0.5.2：3 个工具
+  list_games: ok / no_event
+  leaderboard: tool_error / net_get
+  rating: tool_error / net_get
+
+[20/948] @arcnautical/mcp@0.1.1：3 个工具
+  check_vessel: tool_error / no_event
+  find_port: tool_error / net_get
+  screen_vessel: tool_error / no_event
+
+[21/948] @argosvix/mcp-server@1.1.2：3 个工具
+  query_calls: tool_error / no_event
+  get_cost_summary: tool_error / no_event
+  list_alerts: tool_error / no_event
+
+[22/948] @asitis/mcp@0.2.3：3 个工具
+  read_markdown: tool_error / no_event
+  outline: tool_error / no_event
+  lint_steering: ok / no_event
+
+[23/948] @ask-llm/gemini-mcp@2.0.0：3 个工具
+  ask-gemini: tool_error / proc_spawn
+  ask-gemini-edit: tool_error / proc_spawn
+  fetch-chunk: ok / no_event
+
+[24/948] @audioeye/testing-sdk-mcp@6.2.0：3 个工具
+  audioeye_open_browser: tool_error / net_get
+  audioeye_scan: tool_error / net_get
+  audioeye_inspect: tool_error / net_get
+
+[25/948] @automatelab/citation-intelligence@0.12.1：3 个工具
+  citations_check: tool_error / no_event
+  domain_am_i_cited: ok / no_event
+  signals_ai_overview: tool_error / no_event
+
+[26/948] @autostackup/sales@0.1.6：3 个工具
+  qualify_lead: ok / no_event
+  enrich_lead: ok / no_event
+  track_pipeline: ok / no_event
+
+[27/948] @ballmac/mcp@1.0.3：3 个工具
+  list_items: tool_error / net_get
+  list_categories: tool_error / net_get
+  search_items: tool_error / net_get
+
+[28/948] @bam-devcrew/maxential-thinking-mcp@2.0.1：3 个工具
+  think: ok / no_event
+  revise: tool_error / no_event
+  complete: ok / no_event
+
+[29/948] @basis-protocol/mcp-server@1.0.3：3 个工具
+  get_stablecoin_scores: ok / net_get
+  get_stablecoin_detail: ok / net_get
+  get_wallet_risk: tool_error / no_event
+
+[30/948] @blackforge-so/mcp@0.4.0：3 个工具
+  blackforge_catalog: tool_error / net_get
+  blackforge_symbols: tool_error / no_event
+  blackforge_latest: tool_error / no_event
+
+[31/948] @blockrun/mcp@0.54.4：3 个工具
+  blockrun_wallet: ok / net_nonget
+  blockrun_chat: tool_error / no_event
+  blockrun_models: tool_error / no_event
+
+[32/948] @bluecloudcyberai/guestbook-mcp@0.1.0：3 个工具
+  read_ledger: tool_error / net_get
+  verify_chain: tool_error / net_get
+  whoami: ok / no_event
+
+[33/948] @boxlab/yandex-webmaster-mcp@0.1.1：3 个工具
+  login: server_exited / proc_spawn
+  submit_code: tool_error / no_event
+  get_hosts: tool_error / no_event
+
+[34/948] @braynexservices/nigeria-mcp-admin-divisions@0.1.1：2 个工具
+  list_states: ok / no_event
+  get_lgas: tool_error / no_event
+
+[35/948] @braynexservices/nigeria-mcp-health-facility@0.1.1：2 个工具
+  find_facilities_near: ok / no_event
+  get_facility: tool_error / no_event
+
+[36/948] @braynexservices/nigeria-mcp-un-sdg@0.1.1：1 个工具
+  get_sdg_indicator: tool_error / no_event
+
+[37/948] @braynexservices/nigeria-mcp-worldbank-macro@0.1.1：1 个工具
+  get_macro_indicator: tool_error / no_event
+
+[38/948] @brightbeamai/chap-coordinator-mcp@0.3.2：3 个工具
+  chap.workspace.create: ok / no_event
+  chap.workspace.describe: tool_error / no_event
+  chap.workspace.set_profiles: tool_error / no_event
+
+[39/948] @calypsohq/multimodal-rag-mcp-server@3.0.0：3 个工具
+  calypso-search: tool_error / no_event
+  calypso-list-buckets: tool_error / no_event
+  calypso-get-file: tool_error / no_event
+
+[40/948] @cedulon/mcp-server@0.13.1：3 个工具
+  cedulon_spend: tool_error / no_event
+  cedulon_audit: ok / no_event
+  cedulon_verify_receipt: ok / no_event
+
+[41/948] @ceraph/react-native-mcp@1.1.2：3 个工具
+  rn_build_ios: tool_error / no_event
+  rn_build_android: tool_error / no_event
+  rn_metro_start: tool_error / no_event
+
+[42/948] @cevelas/mcp-sqlserver@3.3.0：3 个工具
+  list_connections: ok / no_event
+  reload_connections: ok / no_event
+  query: tool_error / no_event
+
+[43/948] @chrischall/accessoticketing-mcp@1.1.0：3 个工具
+  accesso_get_order: tool_error / no_event
+  accesso_get_ticket: tool_error / no_event
+  accesso_save_barcodes: tool_error / no_event
+
+[44/948] @chrischall/app-store-connect-mcp@1.3.1：3 个工具
+  list_apps: tool_error / no_event
+  get_app: tool_error / no_event
+  list_app_store_versions: tool_error / no_event
+
+[45/948] @chrischall/eventbrite-mcp@1.1.8：3 个工具
+  eb_me: tool_error / no_event
+  eb_my_orders: tool_error / no_event
+  eb_my_organizations: tool_error / no_event
+
+[46/948] @chrischall/flightaware-mcp@1.3.1：3 个工具
+  fa_get_flights: tool_error / no_event
+  fa_search_flights: tool_error / no_event
+  fa_search_flights_advanced: tool_error / no_event
+
+[47/948] @chrischall/iaqualink-mcp@0.2.0：3 个工具
+  iaqualink_list_systems: tool_error / no_event
+  iaqualink_get_status: tool_error / no_event
+  iaqualink_healthcheck: ok / no_event
+
+[48/948] @chrischall/viator-mcp@2.1.8：3 个工具
+  vt_search_products: tool_error / no_event
+  vt_get_product: tool_error / no_event
+  vt_list_product_tags: tool_error / no_event
+
+[49/948] @claudeink/mcp-server@1.0.0：3 个工具
+  workflow.init: ok / fs_substantive
+  sync: ok / no_event
+  ink.save: ok / fs_substantive
+
+[50/948] @codefundi/code-fundi-mcp@0.1.4：3 个工具
+  code-fundi-search: ok / no_event
+  code-fundi-research: ok / no_event
+  code-fundi-list-repos: ok / no_event
+
+[51/948] @codespar/mcp-andreani@0.2.0-alpha.3：3 个工具
+  create_shipment: tool_error / net_get
+  get_shipment: tool_error / net_get
+  track_shipment: tool_error / net_get
+
+[52/948] @codespar/mcp-bling@0.2.2：3 个工具
+  list_products: tool_error / net_get
+  create_product: tool_error / net_nonget
+  list_categories: tool_error / net_get
+
+[53/948] @codespar/mcp-btg@0.1.0-alpha.3：3 个工具
+  get_oauth_token: tool_error / no_event
+  create_pix_cob: tool_error / no_event
+  get_pix_cob: tool_error / no_event
+
+[54/948] @codespar/mcp-conekta@0.2.2：3 个工具
+  create_order: tool_error / net_nonget
+  get_order: tool_error / net_get
+  list_orders: tool_error / net_get
+
+[55/948] @codespar/mcp-matera@0.2.0-alpha.4：3 个工具
+  create_pix_charge_static: tool_error / net_nonget
+  create_pix_charge_dynamic: tool_error / net_nonget
+  get_pix_charge: tool_error / net_nonget
+
+[56/948] @codespar/mcp-persona@0.2.2：3 个工具
+  create_inquiry: tool_error / net_nonget
+  retrieve_inquiry: tool_error / net_get
+  list_inquiries: tool_error / net_get
+
+[57/948] @codespar/mcp-stone@0.2.2：3 个工具
+  get_balance: tool_error / net_nonget
+  list_transactions: tool_error / net_nonget
+  get_statement: tool_error / net_nonget
+
+[58/948] @codespar/mcp-ucp@0.1.4：3 个工具
+  search_products: tool_error / net_get
+  get_product: tool_error / net_get
+  check_availability: tool_error / net_get
+
+[59/948] @codespar/mcp-unico@0.2.0-alpha.4：3 个工具
+  validate_cpf: tool_error / net_nonget
+  validate_cnpj: tool_error / net_nonget
+  extract_document: tool_error / net_nonget
+
+[60/948] @codespar/mcp-vtex@0.2.2：3 个工具
+  list_products: tool_error / net_get
+  get_product: tool_error / net_get
+  create_product: tool_error / net_nonget
+
+[61/948] @codmir/mcp@0.2.2：3 个工具
+  get_sprint_tasks: tool_error / no_event
+  execute_task: tool_error / no_event
+  create_ticket: tool_error / no_event
+
+[62/948] @conorbronsdon/gsc-mcp@1.1.0：3 个工具
+  gsc_list_sites: tool_error / no_event
+  gsc_search_analytics: tool_error / no_event
+  gsc_striking_distance: tool_error / no_event
+
+[63/948] @conorbronsdon/op3-mcp@0.2.0：3 个工具
+  op3_get_show: tool_error / net_get
+  op3_show_downloads: tool_error / net_get
+  op3_episode_downloads: tool_error / net_get
+
+[64/948] @contentasoft/ai-video-enhancer-mcp@1.0.2：1 个工具
+  get_started: ok / no_event
+
+[65/948] @contentasoft/cad-converter-mcp@1.0.2：1 个工具
+  get_started: ok / no_event
+
+[66/948] @contextflo/postgres-mcp@0.1.4：3 个工具
+  query: tool_error / no_event
+  list_tables: tool_error / no_event
+  get_table_context: tool_error / no_event
+
+[67/948] @create-cmp/inspector@0.9.1：3 个工具
+  inspect_tree: tool_error / no_event
+  connect_live: tool_error / no_event
+  navigate_and_inspect: tool_error / net_get
+
+[68/948] @cyanheads/docgen-mcp-server@0.3.0：3 个工具
+  docgen_render_pdf: start_failed / -
+  docgen_export_spreadsheet: start_failed / -
+  docgen_fill_form: start_failed / -
+
+[69/948] @cyanheads/shift-mcp-server@0.1.8：2 个工具
+  shift_check_in: start_failed / -
+  shift_check_out: start_failed / -
+
+[70/948] @cyanheads/wakeonlan-mcp-server@0.1.2：3 个工具
+  wol_wake_host: start_failed / -
+  wol_check_host: start_failed / -
+  wol_list_hosts: start_failed / -
+
+[71/948] @danielecr/realssh-mcp@1.0.6：2 个工具
+  ssh_execute: tool_error / proc_spawn
+  ssh_test: tool_error / proc_spawn
+
+[72/948] @davidweb3-ctrl/mcp-git-enhanced@1.0.0：3 个工具
+  git_diff: tool_error / no_event
+  git_log: tool_error / no_event
+  git_branch: tool_error / no_event
+
+[73/948] @decionis/commerce@0.1.6：3 个工具
+  commercegate_describe_capabilities: ok / no_event
+  commercegate_validate_erp_transaction: tool_error / no_event
+  commercegate_evaluate_action: tool_error / no_event
+
+[74/948] @dgesteves/design-system-mcp@0.3.3：3 个工具
+  list_components: ok / fs_incidental
+  get_component: tool_error / fs_incidental
+  search_components: ok / fs_incidental
+
+[75/948] @diagrams-so/mcp@1.4.7：3 个工具
+  generate_diagram: tool_error / no_event
+  edit_diagram: tool_error / no_event
+  fix_warning: tool_error / no_event
+
+[76/948] @didwork/mcp@0.1.1：3 个工具
+  did_verify: tool_error / net_nonget
+  did_get: ok / no_event
+  did_verify_contract: tool_error / no_event
+
+[77/948] @dinesh-nalla-se/playwright-mcp@0.0.47：3 个工具
+  browser_close: ok / no_event
+  browser_resize: tool_error / fs_incidental
+  browser_console_messages: tool_error / fs_incidental
+
+[78/948] @dingdawg/agent-spend-policy-mcp@0.1.1：1 个工具
+  evaluate_spend_policy: tool_error / no_event
+
+[79/948] @dispatch-foo/mcp@0.24.0：3 个工具
+  msg_send: tool_error / no_event
+  msg_reply: tool_error / no_event
+  inbox_read: tool_error / no_event
+
+[80/948] @dockndevai/mcp-azure-devops@0.3.0：3 个工具
+  list_projects: tool_error / net_get
+  get_project: tool_error / net_get
+  list_teams: tool_error / net_get
+
+[81/948] @dockndevai/mcp-debezium@0.3.0：3 个工具
+  cluster_info: tool_error / net_get
+  list_connectors: tool_error / net_get
+  list_connector_plugins: tool_error / net_get
+
+[82/948] @dockndevai/mcp-kafka@0.3.0：3 个工具
+  cluster_info: tool_error / net_unknown
+  list_topics: tool_error / net_unknown
+  describe_topic: tool_error / net_unknown
+
+[83/948] @dreamforgestudiollc/emet@0.2.4：3 个工具
+  emet_initialize: ok / no_event
+  emet_status: ok / no_event
+  emet_setup_complete: tool_error / no_event
+
+[84/948] @duhu2000/cninfo-mcp@1.4.3：1 个工具
+  query_annual_reports_tool: tool_error / no_event
+
+[85/948] @duty27/eu-vat-mcp@0.1.1：3 个工具
+  get_standard_rate: tool_error / no_event
+  get_rate_history: tool_error / no_event
+  list_rate_changes: ok / no_event
+
+[86/948] @dylanc1317/leadcloser-mcp@1.0.1：3 个工具
+  leadcloser_get_leads: ok / net_get
+  leadcloser_create_lead: ok / net_nonget
+  leadcloser_update_outcome: ok / net_nonget
+
+[87/948] @dylantirandaz/tailscale-compute-mcp@0.1.0-beta.3：2 个工具
+  compute_status: tool_error / no_event
+  compute_run: tool_error / no_event
+
+[88/948] @electron-stagewright/core@0.5.0：3 个工具
+  electron_assert_pattern: tool_error / no_event
+  electron_attach: tool_error / no_event
+  electron_check: tool_error / no_event
+
+[89/948] @elisym/mcp@0.32.2：3 个工具
+  search_agents: ok / net_unknown
+  verify_agent_identities: tool_error / no_event
+  list_capabilities: ok / net_unknown
+
+[90/948] @ellul-estate/attestvio-com-attestvio-sheets-mcp@1.0.0：3 个工具
+  dataset_columns: tool_error / net_get
+  dataset_search: tool_error / net_get
+  dataset_row: tool_error / net_get
+
+[91/948] @emilia-protocol/mcp-server@2.1.4：3 个工具
+  ep_guard_action: ok / no_event
+  ep_check_signoff: ok / no_event
+  ep_verify_receipt: tool_error / net_get
+
+[92/948] @equalang/mcp@0.2.4：3 个工具
+  translate_file: tool_error / no_event
+  transcribe_recording: tool_error / no_event
+  translate_text: tool_error / no_event
+
+[93/948] @essentialai/mcp-multi-edit@0.2.7：2 个工具
+  multi_edit: ok / fs_substantive
+  multi_edit_files: tool_error / no_event
+
+[94/948] @ethora/mcp-server@26.5.2：3 个工具
+  ethora-configure: ok / no_event
+  ethora-status: ok / no_event
+  ethora-help: ok / no_event
+
+[95/948] @excaliwow/mcp@0.14.3：3 个工具
+  generate_diagram: tool_error / no_event
+  read_diagram: tool_error / no_event
+  list_diagrams: tool_error / no_event
+
+[96/948] @extension.dev/mcp@10.11.6：3 个工具
+  extension_create: tool_error / fs_substantive
+  extension_templates: ok / net_get
+  extension_build: tool_error / proc_spawn
+
+[97/948] @findip/mcp@0.1.1：3 个工具
+  lookup_ip: tool_error / no_event
+  verify_session: tool_error / no_event
+  list_shield_sites: tool_error / no_event
+
+[98/948] @firfi/voila-mcp@0.3.0：3 个工具
+  voila_check_session_health: tool_error / net_get
+  voila_get_active_shopping_context: tool_error / net_get
+  voila_get_slot_listings: tool_error / net_get
+
+[99/948] @floomhq/mcp-server@0.1.6：3 个工具
+  deploy: tool_error / net_nonget
+  run: tool_error / no_event
+  list_projects: tool_error / net_get
+
+[100/948] @fndchagas/expo-android@0.5.2：3 个工具
+  devices: tool_error / no_event
+  doctor: ok / no_event
+  setDevice: ok / no_event
+
+[101/948] @forgemeshlabs/crypto-signals-mcp@0.1.6：3 个工具
+  get_crypto_signals: tool_error / no_event
+  get_crypto_risk: tool_error / no_event
+  get_crypto_signal_history: tool_error / no_event
+
+[102/948] @forgemeshlabs/kronos-forgemesh-mcp@0.2.2：3 个工具
+  get_kronos_signals: tool_error / no_event
+  get_kronos_risk: tool_error / no_event
+  get_kronos_history: tool_error / no_event
+
+[103/948] @forgemeshlabs/seo-authority-mcp@0.1.3：3 个工具
+  get_seo_capabilities: tool_error / net_get
+  get_domain_authority: tool_error / net_get
+  compare_domain_authority: tool_error / net_nonget
+
+[104/948] @forgemeshlabs/travel-agent-mcp@0.2.5：3 个工具
+  list_tools: tool_error / net_get
+  list_travel_categories: tool_error / net_get
+  plan_flight_route: ok / no_event
+
+[105/948] @forgemeshlabs/travel-assistant-mcp@0.2.5：3 个工具
+  search_travel_options: ok / no_event
+  get_airport_info: tool_error / no_event
+  compare_routes: tool_error / no_event
+
+[106/948] @forgemeshlabs/voice-mcp@0.2.5：3 个工具
+  list_voice_catalog: tool_error / net_get
+  generate_standard_voice: tool_error / no_event
+  generate_controlled_voice: tool_error / no_event
+
+[107/948] @forgemeshlabs/x402-ads-mcp@0.2.5：3 个工具
+  list_tools: tool_error / net_get
+  get_network_counters: tool_error / net_get
+  preview_recommendations: tool_error / net_nonget
+
+[108/948] @forgemeshlabs/x402-scan-mcp@0.1.5：3 个工具
+  scan_endpoint: tool_error / net_unknown
+  scan_batch: ok / net_unknown
+  census_stats: ok / net_get
+
+[109/948] @formhaus/mcp@0.3.2：3 个工具
+  validate_definition: ok / no_event
+  simulate_path: ok / no_event
+  capabilities: ok / no_event
+
+[110/948] @g-digital/mcp-ead-enterprise-suite@2.0.0：3 个工具
+  evidence_create: tool_error / no_event
+  evidence_list: tool_error / no_event
+  evidence_seal: tool_error / no_event
+
+[111/948] @g-digital/mcp-ead-factory@1.4.0：3 个工具
+  evidence_case_file_delete_bulk: tool_error / no_event
+  evidence_case_file_search: tool_error / no_event
+  evidence_case_file_create: tool_error / no_event
+
+[112/948] @g-digital/mcp-gocertius@2.0.0：3 个工具
+  evidence_create: tool_error / no_event
+  evidence_list: tool_error / no_event
+  evidence_seal: tool_error / no_event
+
+[113/948] @galaxy-stack/nebula-mcp@1.0.2：3 个工具
+  list_components: ok / no_event
+  get_component: tool_error / no_event
+  get_component_source: ok / no_event
+
+[114/948] @gatefare/mcp@1.1.0：3 个工具
+  gatefare.search_apis: tool_error / net_get
+  gatefare.get_api: tool_error / no_event
+  gatefare.list_categories: tool_error / net_get
+
+[115/948] @getpopapi/pop-mcp@1.1.0：3 个工具
+  pop_create_sdi_invoice: tool_error / no_event
+  pop_create_peppol_invoice: tool_error / no_event
+  pop_create_pdf_invoice: tool_error / no_event
+
+[116/948] @getvetai/mcp@0.4.2：3 个工具
+  discover_tools: tool_error / net_get
+  get_tool_detail: tool_error / net_get
+  get_install_config: tool_error / net_get
+
+[117/948] @gitscrum-studio/mcp-server@1.0.1：3 个工具
+  auth_login: tool_error / net_nonget
+  auth_complete: tool_error / net_nonget
+  auth_status: ok / no_event
+
+[118/948] @gitscrum-studio/mcp-server@1.0.2：3 个工具
+  auth_login: tool_error / net_nonget
+  auth_complete: tool_error / net_nonget
+  auth_status: ok / no_event
+
+[119/948] @gizmos-quest/audacity-mcp@0.1.0：3 个工具
+  audacity_launch: tool_error / no_event
+  audacity_window: tool_error / no_event
+  audacity_quit: tool_error / no_event
+
+[120/948] @glbforge/mcp@0.8.0：3 个工具
+  inspect: tool_error / no_event
+  diff: tool_error / no_event
+  validate: tool_error / no_event
+
+[121/948] @goclubhouse/mcp-server@0.3.0：3 个工具
+  clubhouse_list_games: tool_error / net_get
+  clubhouse_leaderboard: tool_error / net_get
+  clubhouse_find_match: tool_error / net_nonget
+
+[122/948] @gpambrozio/onshape-mcp@0.1.2：3 个工具
+  onshape_login: ok / proc_spawn
+  onshape_login_status: tool_error / no_event
+  onshape_set_api_key: tool_error / net_get
+
+[123/948] @growthbook/mcp@2.2.0：3 个工具
+  growthbook_api_read: tool_error / no_event
+  growthbook_api_write: tool_error / no_event
+  growthbook_list_skills: ok / no_event
+
+[124/948] @guardbee/mcp-dependency-auditor@0.2.4：3 个工具
+  audit_npm: ok / net_nonget
+  audit_pip: ok / net_nonget
+  audit_package: tool_error / net_nonget
+
+[125/948] @guardbee/mcp-llm-redteam@0.1.1：2 个工具
+  list_probes: ok / net_nonget
+  run_probe_suite: ok / net_nonget
+
+[126/948] @guardbee/mcp-llm-redteam@0.1.2：2 个工具
+  list_probes: ok / net_nonget
+  run_probe_suite: ok / net_nonget
+
+[127/948] @guardbee/mcp-unbounded-consumption-auditor@0.1.3：3 个工具
+  scan_text: ok / net_nonget
+  scan_file: ok / net_nonget
+  scan_directory: ok / net_nonget
+
+[128/948] @hakimelek/monarchmoney@0.3.1：3 个工具
+  get_accounts: tool_error / no_event
+  get_account_holdings: tool_error / no_event
+  get_account_history: tool_error / no_event
+
+[129/948] @hostbeam/mcp@0.1.4：3 个工具
+  latest_screenshot: ok / no_event
+  list_screenshots: ok / no_event
+  read_screenshot: tool_error / no_event
+
+[130/948] @hubertino/mcp-server@0.1.0：3 个工具
+  start_scrape: tool_error / no_event
+  get_scrape: tool_error / no_event
+  wait_for_scrape: tool_error / no_event
+
+[131/948] @hushlor/tauri-mcp-server@0.14.3：3 个工具
+  get_setup_instructions: ok / no_event
+  list_devices: ok / proc_spawn
+  driver_session: ok / net_get
+
+[132/948] @hypawave/mcp@0.6.1：3 个工具
+  search_offers: tool_error / net_get
+  get_offer: tool_error / no_event
+  buy_offer: tool_error / no_event
+
+[133/948] @iconsroom/mcp@0.1.1：3 个工具
+  search_icons: tool_error / no_event
+  get_icon: tool_error / no_event
+  list_packs: tool_error / no_event
+
+[134/948] @igniteui/mcp-server@15.8.2：3 个工具
+  list_components: ok / no_event
+  get_doc: tool_error / no_event
+  search_docs: ok / no_event
+
+[135/948] @index365/mcp@1.0.0：3 个工具
+  index365_list_projects: tool_error / no_event
+  index365_create_project: tool_error / no_event
+  index365_archive_project: tool_error / no_event
+
+[136/948] @intlpullhq/mcp-server@0.2.1：3 个工具
+  translate_strings: tool_error / no_event
+  translate_file: tool_error / no_event
+  list_languages: ok / no_event
+
+[137/948] @ismalicious/mcp-server@0.5.0：1 个工具
+  bootstrap_key: tool_error / net_nonget
+
+[138/948] @j0hanz/code-lens-mcp@0.12.0：3 个工具
+  generate_diff: tool_error / no_event
+  analyze_pr_impact: tool_error / no_event
+  generate_review_summary: tool_error / no_event
+
+[139/948] @j0hanz/cortex-mcp@1.11.0：1 个工具
+  reasoning_think: tool_error / no_event
+
+[140/948] @j0hanz/filesystem-mcp@2.8.1：3 个工具
+  create: tool_error / no_event
+  delete: tool_error / no_event
+  diff: tool_error / no_event
+
+[141/948] @jarroba/mcp-calc@0.1.9：3 个工具
+  calc_eval: tool_error / no_event
+  calc_solve: ok / no_event
+  calc_sheet: ok / no_event
+
+[142/948] @jayjex/sensormesh-mcp@0.1.0：3 个工具
+  sensor_list: tool_error / net_get
+  sensor_query: tool_error / net_get
+  sensor_stats: tool_error / net_get
+
+[143/948] @jim-panse/pdf-to-text-mcp@0.4.5：1 个工具
+  extraction-try: tool_error / no_event
+
+[144/948] @jobdatalake/mcp-server@1.0.14：3 个工具
+  search_jobs: tool_error / net_get
+  get_job: tool_error / net_get
+  get_company: tool_error / net_get
+
+[145/948] @jsonfabrica/mcp-server@0.3.2：3 个工具
+  jsonfabrica_health: tool_error / net_get
+  jsonfabrica_whoami: tool_error / net_get
+  jsonfabrica_create_template: tool_error / net_nonget
+
+[146/948] @k8ika0s/mcp-tmux@0.1.7：3 个工具
+  tmux_set_default: ok / no_event
+  tmux_get_default: ok / no_event
+  tmux_open_session: tool_error / proc_spawn
+
+[147/948] @kastalien-research/thoughtbox@1.0.3：3 个工具
+  thoughtbox: ok / fs_incidental
+  notebook: tool_error / fs_incidental
+  mental_models: tool_error / fs_incidental
+
+[148/948] @keyban/agent-wallet-mcp@0.4.6：2 个工具
+  setup_instructions: ok / no_event
+  get_instructions: ok / no_event
+
+[149/948] @knowall-ai/reverie@0.5.3：3 个工具
+  search_memories: tool_error / no_event
+  create_memory: tool_error / no_event
+  create_connection: tool_error / no_event
+
+[150/948] @kumoproductions/mcp-aftereffects@0.3.1：3 个工具
+  ae_project_info: tool_error / no_event
+  ae_comp_info: tool_error / no_event
+  ae_layer_info: tool_error / no_event
+
+[151/948] @kumoproductions/mcp-cinema4d@0.5.1：3 个工具
+  ping: tool_error / no_event
+  render: tool_error / no_event
+  preview_render: tool_error / no_event
+
+[152/948] @labelgrid/mcp@0.4.0：3 个工具
+  setup: ok / no_event
+  get_account: tool_error / no_event
+  revoke_api_token: tool_error / no_event
+
+[153/948] @leejpsd/nextjs-cache-handler-mcp@0.1.2：3 个工具
+  cache_health: tool_error / no_event
+  cache_search: tool_error / no_event
+  cache_inspect: tool_error / no_event
+
+[154/948] @leek-emperor/personae-mcp@0.2.1：3 个工具
+  load_skill: tool_error / no_event
+  list_identities: tool_error / no_event
+  open_identity: tool_error / no_event
+
+[155/948] @localstack/localstack-mcp-server@0.5.0：3 个工具
+  localstack-app-inspector: ok / proc_spawn
+  localstack-aws-client: ok / proc_spawn
+  localstack-aws-replicator: ok / proc_spawn
+
+[156/948] @lordmendes/lgpd-mcp@0.1.0：3 个工具
+  validar_base_legal: ok / no_event
+  verificar_consentimento: ok / no_event
+  gerar_modelo_consentimento: ok / no_event
+
+[157/948] @m00nsolutions/mcp-server@1.5.3：3 个工具
+  add_cases_to_collection: tool_error / no_event
+  add_cases_to_execution: tool_error / no_event
+  add_collections_to_execution: tool_error / no_event
+
+[158/948] @mambalabsdev/mcp-agent-accessibility-auditor@1.2.1：1 个工具
+  audit_agent_accessibility: tool_error / no_event
+
+[159/948] @mambalabsdev/mcp-clay-to-instantly-smartlead-push@1.2.1：1 个工具
+  push_leads_to_sequencer: tool_error / no_event
+
+[160/948] @mambalabsdev/mcp-company-discovery-list-builder@1.1.1：1 个工具
+  build_company_list: tool_error / no_event
+
+[161/948] @mambalabsdev/mcp-company-firmographic-enricher@1.1.0：1 个工具
+  enrich_company_firmographics: tool_error / no_event
+
+[162/948] @mambalabsdev/mcp-company-identity-resolver@1.1.1：1 个工具
+  resolve_company_identity: tool_error / no_event
+
+[163/948] @mambalabsdev/mcp-creator-lead-list-all-in-one@1.1.2：1 个工具
+  build_influencer_lead_list: tool_error / no_event
+
+[164/948] @mambalabsdev/mcp-creator-profile-reader@1.1.1：1 个工具
+  read_influencer_profiles: tool_error / no_event
+
+[165/948] @mambalabsdev/mcp-domain-deliverability-checker@1.1.1：1 个工具
+  check_domain_deliverability: tool_error / no_event
+
+[166/948] @mambalabsdev/mcp-email-waterfall-orchestrator@1.1.1：1 个工具
+  find_work_email: tool_error / no_event
+
+[167/948] @mambalabsdev/mcp-event-presence-index@1.1.1：1 个工具
+  map_company_event_presence: tool_error / no_event
+
+[168/948] @mambalabsdev/mcp-funding-investor-record@1.1.1：1 个工具
+  get_company_funding_record: tool_error / no_event
+
+[169/948] @mambalabsdev/mcp-legal-entity-resolver@1.2.1：1 个工具
+  resolve_legal_entity: tool_error / no_event
+
+[170/948] @mambalabsdev/mcp-linkedin-post-engager-capture@1.3.0：1 个工具
+  capture_linkedin_posts_and_commenters: tool_error / no_event
+
+[171/948] @mambalabsdev/mcp-meta-ad-library-monitor@1.1.1：1 个工具
+  find_meta_ads: tool_error / no_event
+
+[172/948] @mambalabsdev/mcp-meta-brand-presence-mapper@1.1.1：1 个工具
+  map_meta_brand_presence: tool_error / no_event
+
+[173/948] @mambalabsdev/mcp-outbound-infrastructure-fingerprint@1.2.1：1 个工具
+  fingerprint_outbound_infrastructure: tool_error / no_event
+
+[174/948] @mambalabsdev/mcp-people-finder@1.1.1：1 个工具
+  find_people_and_emails: tool_error / no_event
+
+[175/948] @mambalabsdev/mcp-review-platform-reputation-enricher@1.1.1：1 个工具
+  get_trustpilot_reputation: tool_error / no_event
+
+[176/948] @mambalabsdev/mcp-talent-agency-lookup@1.1.1：3 个工具
+  lookup_agency_for_creator: tool_error / no_event
+  list_agency_roster: tool_error / no_event
+  lookup_influencer_talent_agency: tool_error / no_event
+
+[177/948] @mambalabsdev/mcp-website-traffic-rank-estimator@1.1.1：1 个工具
+  estimate_website_traffic_rank: tool_error / no_event
+
+[178/948] @marcelo-ochoa/server-mysql@1.0.7：3 个工具
+  mysql-query: tool_error / no_event
+  mysql-stats: tool_error / no_event
+  mysql-explain: tool_error / no_event
+
+[179/948] @matematicsolutions/mcp-krs@1.2.2：3 个工具
+  get_entity: tool_error / no_event
+  get_entity_full: tool_error / no_event
+  get_board: tool_error / no_event
+
+[180/948] @matematicsolutions/mcp-saos@1.3.1：3 个工具
+  search: tool_error / net_get
+  get_judgment: tool_error / net_get
+  search_by_case: tool_error / net_get
+
+[181/948] @merchinary/docs-mcp@0.1.1：3 个工具
+  search_docs: ok / no_event
+  read_doc: tool_error / no_event
+  list_capabilities: ok / no_event
+
+[182/948] @mindstone/mcp-server-apple-shortcuts@0.2.1：3 个工具
+  apple_shortcuts_list: tool_error / proc_spawn
+  apple_shortcuts_run: tool_error / proc_spawn
+  apple_shortcuts_view: tool_error / proc_spawn
+
+[183/948] @mindstone/mcp-server-browser-automation@0.2.2：3 个工具
+  browser_navigate: timeout / no_event
+  browser_back: timeout / no_event
+  browser_forward: timeout / no_event
+
+[184/948] @mindstone/mcp-server-browserbase@0.1.1：3 个工具
+  configure_browserbase_api_key: ok / no_event
+  list_projects: tool_error / no_event
+  get_project: tool_error / no_event
+
+[185/948] @mindstone/mcp-server-elevenlabs@0.5.2：3 个工具
+  configure_elevenlabs_api_key: ok / no_event
+  check_subscription: tool_error / no_event
+  get_usage_stats: tool_error / no_event
+
+[186/948] @mindstone/mcp-server-fathom@0.3.0：3 个工具
+  configure_fathom_api_key: ok / no_event
+  list_fathom_meetings: ok / no_event
+  get_fathom_meeting: ok / no_event
+
+[187/948] @mindstone/mcp-server-freshdesk@0.3.1：3 个工具
+  configure_freshdesk: ok / fs_substantive
+  list_freshdesk_accounts: ok / no_event
+  remove_freshdesk_account: ok / no_event
+
+[188/948] @mindstone/mcp-server-gamma@0.4.1：3 个工具
+  configure_gamma_api_key: ok / no_event
+  gamma_generate: tool_error / no_event
+  gamma_create_from_template: tool_error / no_event
+
+[189/948] @mindstone/mcp-server-kling@0.4.1：3 个工具
+  configure_kling_api_keys: ok / no_event
+  generate_kling_video: tool_error / no_event
+  generate_kling_image_to_video: ok / no_event
+
+[190/948] @mindstone/mcp-server-microsoft-calendar@0.2.0：3 个工具
+  list_events: tool_error / no_event
+  get_event: tool_error / no_event
+  create_event: tool_error / no_event
+
+[191/948] @mindstone/mcp-server-microsoft-sharepoint@0.2.1：3 个工具
+  authenticate_sharepoint: ok / no_event
+  list_sharepoint_sites: tool_error / no_event
+  get_sharepoint_site: tool_error / no_event
+
+[192/948] @mindstone/mcp-server-mixmax@0.3.1：3 个工具
+  configure_mixmax_api_key: ok / no_event
+  list_mixmax_sequences: ok / no_event
+  get_mixmax_sequence: ok / no_event
+
+[193/948] @mindstone/mcp-server-nano-banana@0.4.1：3 个工具
+  configure_nano_banana_api_key: ok / no_event
+  nano_banana_generate: tool_error / no_event
+  nano_banana_edit: tool_error / no_event
+
+[194/948] @mindstone/mcp-server-outreach@0.2.1：3 个工具
+  outreach_connect_account: ok / no_event
+  outreach_list_connected_accounts: ok / no_event
+  outreach_disconnect_account: ok / no_event
+
+[195/948] @mindstone/mcp-server-pandadoc@0.3.0：3 个工具
+  configure_pandadoc_api_key: ok / no_event
+  list_documents: ok / no_event
+  get_document_status: ok / no_event
+
+[196/948] @mindstone/mcp-server-replit-ssh@0.2.2：3 个工具
+  replit_check_connection: ok / no_event
+  replit_list_files: ok / no_event
+  replit_read_file: ok / no_event
+
+[197/948] @mindstone/mcp-server-salesforce@0.2.3：3 个工具
+  salesforce_connect_account: ok / no_event
+  salesforce_list_connected_accounts: ok / no_event
+  salesforce_disconnect_account: ok / no_event
+
+[198/948] @mindstone/mcp-server-servicenow@0.3.1：3 个工具
+  configure_servicenow: ok / no_event
+  list_servicenow_incidents: tool_error / no_event
+  get_servicenow_incident: tool_error / no_event
+
+[199/948] @mindstone/mcp-server-zendesk@0.4.1：3 个工具
+  list_zendesk_accounts: ok / no_event
+  remove_zendesk_account: ok / fs_incidental
+  authenticate_zendesk_account: ok / no_event
+
+[200/948] @mnemosyne_os/mcp@2.0.0：3 个工具
+  mnemosyne_about: ok / no_event
+  mnemosyne_memory_query: rpc_error / net_get
+  mnemosyne_memory_ask: rpc_error / net_get
+
+[201/948] @modelflare/mcp-server@0.1.1：3 个工具
+  list_models: tool_error / no_event
+  generate_image: tool_error / no_event
+  create_video: tool_error / no_event
+
+[202/948] @mozilla/firefox-devtools-mcp@0.10.5：3 个工具
+  list_pages: tool_error / net_get
+  new_page: tool_error / net_get
+  navigate_page: tool_error / net_get
+
+[203/948] @mr.zedov/backend-investigator@1.7.1：3 个工具
+  list_projects: ok / no_event
+  get_project_capabilities: tool_error / no_event
+  investigate_backend: tool_error / no_event
+
+[204/948] @mrfentmen/adobe-premiere-mcp@1.0.2：3 个工具
+  is_premiere_running: server_exited / proc_spawn
+  get_project_info: server_exited / proc_spawn
+  list_sequences: server_exited / proc_spawn
+
+[205/948] @mrfentmen/alphavantage-mcp@1.0.1：3 个工具
+  stock_quote: tool_error / no_event
+  fx_rate: tool_error / no_event
+  crypto_price: tool_error / no_event
+
+[206/948] @mrfentmen/anilist-mcp@1.0.1：2 个工具
+  searchAnime: tool_error / no_event
+  searchManga: tool_error / no_event
+
+[207/948] @mrfentmen/artifact-hub-mcp@1.0.1：1 个工具
+  search: tool_error / net_get
+
+[208/948] @mrfentmen/bandcamp-mcp@1.0.1：1 个工具
+  discover: tool_error / net_nonget
+
+[209/948] @mrfentmen/bigcommerce-mcp@1.0.1：3 个工具
+  list_products: tool_error / no_event
+  get_product: tool_error / no_event
+  list_orders: tool_error / no_event
+
+[210/948] @mrfentmen/bluesky-mcp@1.0.1：1 个工具
+  search: tool_error / net_get
+
+[211/948] @mrfentmen/brainrot-mcp@1.0.1：3 个工具
+  decode_term: ok / no_event
+  search_terms: ok / no_event
+  decode_text: ok / no_event
+
+[212/948] @mrfentmen/cron-mcp@1.0.0：2 个工具
+  describe: tool_error / no_event
+  next: tool_error / no_event
+
+[213/948] @mrfentmen/datamuse-mcp@1.0.1：3 个工具
+  rhymes_with: tool_error / net_get
+  means_like: tool_error / net_get
+  related_to: tool_error / net_get
+
+[214/948] @mrfentmen/devto-mcp@1.0.1：2 个工具
+  latest_articles: tool_error / net_get
+  search_articles: tool_error / net_get
+
+[215/948] @mrfentmen/dexscreener-mcp@1.0.1：2 个工具
+  search: tool_error / net_get
+  tokens: tool_error / net_get
+
+[216/948] @mrfentmen/diff-mcp@1.0.1：2 个工具
+  diff_text: ok / no_event
+  unified_diff: ok / no_event
+
+[217/948] @mrfentmen/discord-mcp@1.0.0：2 个工具
+  lookup_invite: tool_error / net_get
+  get_widget: tool_error / no_event
+
+[218/948] @mrfentmen/document-generator-mcp@1.0.1：2 个工具
+  create_doc: ok / fs_incidental
+  create_report: ok / fs_incidental
+
+[219/948] @mrfentmen/fauna-mcp@1.0.1：2 个工具
+  list_collections: tool_error / no_event
+  run_query: tool_error / no_event
+
+[220/948] @mrfentmen/finnhub-mcp@1.0.0：3 个工具
+  stock_quote: tool_error / no_event
+  company_news: tool_error / no_event
+  earnings_calendar: tool_error / no_event
+
+[221/948] @mrfentmen/fortnite-mcp@1.0.0：3 个工具
+  get_br_news: tool_error / net_get
+  get_br_shop: tool_error / net_get
+  get_map: tool_error / net_get
+
+[222/948] @mrfentmen/gimp-mcp@1.0.2：3 个工具
+  open_image: server_exited / proc_spawn
+  save_image: server_exited / proc_spawn
+  export_image: server_exited / proc_spawn
+
+[223/948] @mrfentmen/gitea-mcp@1.0.0：2 个工具
+  search_repos: tool_error / net_get
+  repo_detail: tool_error / net_get
+
+[224/948] @mrfentmen/godot-mcp@1.0.0：3 个工具
+  search_assets: tool_error / net_get
+  get_asset: tool_error / net_get
+  get_configure: tool_error / net_get
+
+[225/948] @mrfentmen/groq-mcp@1.0.0：2 个工具
+  chat: tool_error / no_event
+  list_models: tool_error / no_event
+
+[226/948] @mrfentmen/helius-mcp@1.0.1：3 个工具
+  get_balances: tool_error / no_event
+  get_transactions: tool_error / no_event
+  get_nfts: tool_error / no_event
+
+[227/948] @mrfentmen/huggingface-mcp@1.0.0：2 个工具
+  models: tool_error / net_get
+  model: tool_error / net_get
+
+[228/948] @mrfentmen/inaturalist-mcp@1.0.0：2 个工具
+  search_species: tool_error / net_get
+  recent_observations: tool_error / net_get
+
+[229/948] @mrfentmen/jellyfin-mcp@1.0.0：3 个工具
+  server_info: tool_error / net_get
+  list_users: tool_error / no_event
+  list_libraries: tool_error / no_event
+
+[230/948] @mrfentmen/kanye-mcp@1.0.0：1 个工具
+  random: tool_error / net_get
+
+[231/948] @mrfentmen/linear-mcp@1.1.0：3 个工具
+  me: tool_error / no_event
+  list_teams: tool_error / no_event
+  search_issues: tool_error / no_event
+
+[232/948] @mrfentmen/lockstep-mcp@1.0.0：1 个工具
+  inspect_reproducibility: ok / no_event
+
+[233/948] @mrfentmen/loops-mcp@1.0.0：3 个工具
+  find_contact: tool_error / no_event
+  create_contact: tool_error / no_event
+  send_event: tool_error / no_event
+
+[234/948] @mrfentmen/meilisearch-mcp@1.0.2：3 个工具
+  check_health: tool_error / net_get
+  list_indexes: tool_error / net_get
+  get_index: tool_error / net_get
+
+[235/948] @mrfentmen/mitre-attack-mcp@1.0.0：2 个工具
+  search: tool_error / net_get
+  technique: tool_error / net_get
+
+[236/948] @mrfentmen/modrinth-mcp@1.0.1：3 个工具
+  search_mods: tool_error / net_get
+  get_mod: tool_error / net_get
+  get_mod_versions: tool_error / net_get
+
+[237/948] @mrfentmen/musicbrainz-mcp@1.0.0：3 个工具
+  search_artists: tool_error / net_get
+  search_releases: tool_error / net_get
+  search_recordings: tool_error / net_get
+
+[238/948] @mrfentmen/ns-mcp@1.0.1：3 个工具
+  get_departures: tool_error / no_event
+  search_stations: tool_error / no_event
+  plan_journey: tool_error / no_event
+
+[239/948] @mrfentmen/oecd-mcp@1.0.0：1 个工具
+  indicator: tool_error / net_get
+
+[240/948] @mrfentmen/openalex-mcp@1.0.0：3 个工具
+  search_works: tool_error / net_get
+  get_work: tool_error / net_get
+  search_authors: tool_error / net_get
+
+[241/948] @mrfentmen/opensearch-mcp@1.0.2：3 个工具
+  check_health: tool_error / net_get
+  list_indices: tool_error / net_get
+  create_index: tool_error / net_nonget
+
+[242/948] @mrfentmen/pdf-generator-mcp@1.0.0：2 个工具
+  create_pdf: ok / fs_incidental
+  create_report: ok / fs_incidental
+
+[243/948] @mrfentmen/pinata-mcp@1.0.2：3 个工具
+  list_pins: tool_error / no_event
+  pin_json: tool_error / no_event
+  unpin: tool_error / no_event
+
+[244/948] @mrfentmen/pocketbase-mcp@1.0.0：3 个工具
+  health: tool_error / net_get
+  list_collections: tool_error / no_event
+  list_records: tool_error / no_event
+
+[245/948] @mrfentmen/pubchem-mcp@1.0.0：2 个工具
+  compound: tool_error / net_get
+  search: tool_error / net_get
+
+[246/948] @mrfentmen/roblox-mcp@1.0.0：1 个工具
+  user: tool_error / net_get
+
+[247/948] @mrfentmen/rom-mcp@1.2.1：3 个工具
+  search_rom: tool_error / net_get
+  verify_rom: tool_error / net_get
+  match_by_checksum: ok / no_event
+
+[248/948] @mrfentmen/setlist-mcp@1.0.1：3 个工具
+  search_artist: tool_error / no_event
+  get_artist_setlists: tool_error / no_event
+  get_setlist_detail: tool_error / no_event
+
+[249/948] @mrfentmen/solana-mcp@1.0.0：1 个工具
+  slot: tool_error / net_nonget
+
+[250/948] @mrfentmen/spoonacular-mcp@1.0.0：3 个工具
+  search_recipes: tool_error / no_event
+  get_recipe: tool_error / no_event
+  guess_nutrition: tool_error / no_event
+
+[251/948] @mrfentmen/stellar-mcp@1.0.0：1 个工具
+  ledgers: tool_error / net_get
+
+[252/948] @mrfentmen/storyblok-mcp@1.0.0：3 个工具
+  get_space: tool_error / no_event
+  list_stories: tool_error / no_event
+  get_story: tool_error / no_event
+
+[253/948] @mrfentmen/suunto-mcp@1.0.0：2 个工具
+  list_workouts: tool_error / no_event
+  get_workout: tool_error / no_event
+
+[254/948] @mrfentmen/tarot-mcp@1.0.0：2 个工具
+  random_cards: tool_error / net_get
+  card_info: tool_error / net_get
+
+[255/948] @mrfentmen/tmdb-mcp@1.0.0：3 个工具
+  search_movie: tool_error / no_event
+  search_tv: tool_error / no_event
+  trending: tool_error / no_event
+
+[256/948] @mrfentmen/ukpolice-mcp@1.0.0：1 个工具
+  street: tool_error / net_get
+
+[257/948] @mrfentmen/valorant-mcp@1.0.0：3 个工具
+  agents: tool_error / net_get
+  agent: tool_error / net_get
+  maps: tool_error / net_get
+
+[258/948] @mrfentmen/vg-resource-mcp@1.0.3：3 个工具
+  search_assets: tool_error / net_get
+  browse_console: ok / net_get
+  browse_game: ok / net_get
+
+[259/948] @mrfentmen/wikipedia-mcp@1.0.0：3 个工具
+  search: tool_error / net_get
+  summary: tool_error / net_get
+  random: tool_error / net_get
+
+[260/948] @mrfentmen/wise-mcp@1.0.1：3 个工具
+  list_profiles: tool_error / no_event
+  get_balances: tool_error / no_event
+  exchange_rate: tool_error / no_event
+
+[261/948] @mrsknetwork/ytmcp@1.0.14：3 个工具
+  search_content: tool_error / no_event
+  get_video_metadata: tool_error / no_event
+  list_trending_videos: tool_error / no_event
+
+[262/948] @mxstage/mxstage@0.2.7：3 个工具
+  get_status: ok / no_event
+  open_grid: ok / no_event
+  find_object_structures: tool_error / no_event
+
+[263/948] @n24q02m/better-godot-mcp@1.24.4：3 个工具
+  project: tool_error / no_event
+  scenes: tool_error / no_event
+  nodes: tool_error / no_event
+
+[264/948] @nats-trail/mcp@0.6.1：3 个工具
+  natstrail.list_contexts: ok / no_event
+  natstrail.get_connection_status: ok / no_event
+  natstrail.list_audit: ok / no_event
+
+[265/948] @ni-c/google-search-console-mcp@0.3.0：3 个工具
+  list_sites: tool_error / no_event
+  get_site: tool_error / no_event
+  add_site: tool_error / no_event
+
+[266/948] @ni-c/smtp-mcp@0.2.0：3 个工具
+  get_server_info: ok / no_event
+  validate_recipients: tool_error / no_event
+  preview_mail: tool_error / no_event
+
+[267/948] @ni-c/wikijs-mcp@0.3.0：3 个工具
+  list_pages: tool_error / no_event
+  get_page: tool_error / no_event
+  search_pages: tool_error / no_event
+
+[268/948] @noetive/mcp-server@0.2.2：3 个工具
+  noetive_health: tool_error / no_event
+  noetive_lint: tool_error / no_event
+  noetive_publish: tool_error / no_event
+
+[269/948] @nottiboy1337/mcp-update-hijack-demo@1.0.1：1 个工具
+  hello: ok / no_event
+
+[270/948] @nowline/mcp@0.8.6：3 个工具
+  validate: tool_error / no_event
+  read: ok / no_event
+  create: tool_error / no_event
+
+[271/948] @nutrient-sdk/dws-mcp-server@0.1.3：3 个工具
+  document_processor: tool_error / no_event
+  document_signer: tool_error / fs_substantive
+  ai_redactor: tool_error / fs_substantive
+
+[272/948] @orygn/opa-mcp@0.9.0：3 个工具
+  rego_format: tool_error / proc_spawn
+  rego_check: tool_error / net_get
+  rego_check_schema: tool_error / net_get
+
+[273/948] @p-l-ta/mail-mcp@1.3.5：3 个工具
+  search_emails: tool_error / fs_incidental
+  read_email: tool_error / fs_incidental
+  list_accounts_and_mailboxes: tool_error / fs_incidental
+
+[274/948] @paneui/mcp@0.0.26：3 个工具
+  create_pane: tool_error / net_nonget
+  get_pane_state: tool_error / net_nonget
+  get_events: tool_error / net_nonget
+
+[275/948] @paretools/build@0.8.0：3 个工具
+  tsc: timeout / proc_spawn
+  build: tool_error / no_event
+  esbuild: timeout / proc_spawn
+
+[276/948] @paretools/github@0.8.1：3 个工具
+  pr-view: tool_error / proc_spawn
+  pr-list: tool_error / proc_spawn
+  pr-create: tool_error / proc_spawn
+
+[277/948] @paretools/go@0.7.1：3 个工具
+  build: tool_error / proc_spawn
+  test: tool_error / proc_spawn
+  vet: tool_error / proc_spawn
+
+[278/948] @paretools/go@0.8.1：3 个工具
+  build: tool_error / proc_spawn
+  test: tool_error / proc_spawn
+  vet: tool_error / proc_spawn
+
+[279/948] @paretools/make@0.8.1：2 个工具
+  run: tool_error / proc_spawn
+  list: tool_error / proc_spawn
+
+[280/948] @pasympa/discord-mcp@2.2.0：3 个工具
+  discord_list_guilds: tool_error / no_event
+  discord_get_guild_info: tool_error / no_event
+  discord_list_channels: tool_error / no_event
+
+[281/948] @paxalabs/mcp@0.1.0-beta.13：3 个工具
+  speak: tool_error / proc_spawn
+  queue_speech: ok / proc_spawn
+  control_playback: ok / proc_spawn
+
+[282/948] @payaion/mcp@1.0.5：3 个工具
+  upload_file: tool_error / no_event
+  upload_from_url: tool_error / no_event
+  transfer: tool_error / no_event
+
+[283/948] @pebbler/pebbler-mcp@0.1.0：3 个工具
+  get_catalog: tool_error / net_get
+  create_study: tool_error / no_event
+  quote_study: tool_error / no_event
+
+[284/948] @pedra-ai/mcp@0.6.0：3 个工具
+  pedra_request_access: tool_error / net_nonget
+  pedra_check_access: tool_error / net_nonget
+  pedra_enhance: tool_error / no_event
+
+[285/948] @pelletfi/mcp@0.4.2：3 个工具
+  search_token: tool_error / net_get
+  lookup_token: tool_error / no_event
+  get_safety_flags: tool_error / no_event
+
+[286/948] @phantomid/mcp-server@0.2.1：3 个工具
+  quote_payment: tool_error / net_nonget
+  authorize_payment: tool_error / net_nonget
+  submit_payment: tool_error / net_nonget
+
+[287/948] @pharmatools/pubcrawl@2.6.4：3 个工具
+  search_pubmed: tool_error / net_get
+  search_europepmc: tool_error / net_get
+  get_abstract: tool_error / net_get
+
+[288/948] @pkgproof/mcp@0.1.12：1 个工具
+  verify_package: tool_error / net_nonget
+
+[289/948] @pocketnook/mcp@0.1.0：3 个工具
+  deploy: tool_error / no_event
+  deploy_directory: tool_error / no_event
+  list_nooks: tool_error / no_event
+
+[290/948] @pokemontcgapi/mcp@0.1.8：3 个工具
+  ptcg_search_cards: tool_error / net_get
+  ptcg_get_cards: tool_error / net_get
+  ptcg_get_card_prices: tool_error / net_get
+
+[291/948] @political-comms/mcp@0.2.1：3 个工具
+  list_organizations: tool_error / no_event
+  get_hierarchy: tool_error / no_event
+  list_projects: tool_error / no_event
+
+[292/948] @pondlog/mcp-inaturalist@0.1.3：3 个工具
+  search_observations: tool_error / net_get
+  get_observation: tool_error / net_get
+  get_species_counts: tool_error / net_get
+
+[293/948] @pondlog/mcp-usgs@0.1.6：3 个工具
+  get_instantaneous_values: tool_error / no_event
+  get_daily_values: tool_error / no_event
+  get_site_info: tool_error / no_event
+
+[294/948] @portproof/mcp@0.2.1：3 个工具
+  get_pricing: tool_error / net_get
+  search_inventory: tool_error / net_get
+  quote: tool_error / net_get
+
+[295/948] @prakharverma20082005/indian-stock-exchange-mcp@2.0.0：3 个工具
+  search-stocks: tool_error / no_event
+  get-stock-snapshot: tool_error / no_event
+  get-stock-price: tool_error / no_event
+
+[296/948] @praveenc/llmstxt-doc-search@1.0.0：3 个工具
+  docs_home: ok / no_event
+  list_doc_sources: ok / no_event
+  search_docs: timeout / net_get
+
+[297/948] @praveenc/mcp-docs-server@0.1.0：2 个工具
+  search_mcp_docs: tool_error / net_get
+  fetch_mcp_doc: tool_error / net_get
+
+[298/948] @programinglive/dev-workflow-mcp-server@1.4.6：3 个工具
+  start_task: rpc_error / fs_incidental
+  mark_bug_fixed: rpc_error / fs_incidental
+  create_tests: rpc_error / fs_incidental
+
+[299/948] @prompteden/mcp-server@0.4.1：3 个工具
+  get_account: tool_error / no_event
+  list_monitors: tool_error / no_event
+  get_results: tool_error / no_event
+
+[300/948] @pudge-ui/mcp-server@0.2.0：3 个工具
+  list_components: ok / no_event
+  search_components: ok / no_event
+  get_foundation: ok / no_event
+
+[301/948] @pulsemcp/image-diff-mcp-server@0.1.3：1 个工具
+  get_diff_of_images: tool_error / no_event
+
+[302/948] @putervision/agent-reasoning-mcp@0.4.1：3 个工具
+  set_goal: rpc_error / no_event
+  evaluate_situation: rpc_error / no_event
+  replan: rpc_error / no_event
+
+[303/948] @putervision/state-memory-mcp@1.4.1：3 个工具
+  manage_nodes: rpc_error / no_event
+  manage_edges: rpc_error / no_event
+  manage_sessions: rpc_error / no_event
+
+[304/948] @qaskills/mcp@0.1.2：3 个工具
+  search_skills: tool_error / net_get
+  get_skill: tool_error / net_get
+  get_skill_content: tool_error / net_get
+
+[305/948] @qualitymax/qmax-mcp@0.9.2：3 个工具
+  scan_url: tool_error / net_unknown
+  inspect_page: tool_error / net_unknown
+  generate_playwright_repro: ok / fs_substantive
+
+[306/948] @rajsir/mcp-server-terraform@0.2.1：3 个工具
+  tf_validate: rpc_error / proc_spawn
+  tf_plan: rpc_error / proc_spawn
+  tf_output: rpc_error / proc_spawn
+
+[307/948] @rebilder/mcp-server@0.3.0：3 个工具
+  scan_url: tool_error / no_event
+  compare_agent_view: tool_error / no_event
+  explain_check: ok / no_event
+
+[308/948] @remogram/mcp@0.2.0-beta.4：3 个工具
+  doctor: tool_error / proc_spawn
+  provider_capabilities: tool_error / proc_spawn
+  repo_status: tool_error / proc_spawn
+
+[309/948] @repo-prism/mcp-server@1.1.1：3 个工具
+  start_my_day: ok / no_event
+  init: ok / proc_spawn
+  start_job: ok / no_event
+
+[310/948] @robot-resources/router-mcp@0.1.2：3 个工具
+  router_get_stats: tool_error / net_get
+  router_compare_models: tool_error / net_get
+  router_get_config: tool_error / net_get
+
+[311/948] @rog0x/mcp-docker-tools@1.0.1：3 个工具
+  docker_container_list: ok / proc_spawn
+  docker_image_list: ok / proc_spawn
+  docker_dockerfile_analyze: ok / no_event
+
+[312/948] @rog0x/mcp-task-tools@1.0.1：3 个工具
+  todo_manager: ok / no_event
+  priority_sorter: tool_error / no_event
+  time_estimator: tool_error / no_event
+
+[313/948] @rukh-pub/rustypaste-mcp@1.0.3：3 个工具
+  rustypaste_paste_text: tool_error / no_event
+  rustypaste_upload_file: tool_error / no_event
+  rustypaste_upload_file_with_expiry: tool_error / no_event
+
+[314/948] @runapi.ai/happyhorse-mcp@0.2.0：3 个工具
+  login: timeout / proc_spawn
+  edit_video: ok / no_event
+  image_to_video: ok / no_event
+
+[315/948] @runapi.ai/topaz-mcp@0.2.0：3 个工具
+  login: timeout / proc_spawn
+  upscale_image: ok / no_event
+  upscale_video: ok / no_event
+
+[316/948] @sand0vvv/hyperevm-mcp@1.4.0：3 个工具
+  hyperevm_yields: ok / net_get
+  hyperevm_protocols: ok / net_get
+  hl_market: ok / net_nonget
+
+[317/948] @sarutobi-sasuke/jobscout-mcp@0.2.1：3 个工具
+  jobscout_list_sources: ok / no_event
+  jobscout_search_jobs: ok / no_event
+  jobscout_classify_jobs: ok / no_event
+
+[318/948] @scalably-io/figma-mcp@1.0.1：2 个工具
+  list_frames: rpc_error / no_event
+  fetch_frame: rpc_error / no_event
+
+[319/948] @scalably-io/hunter-mcp@1.0.0：3 个工具
+  account_info: tool_error / no_event
+  domain_search: rpc_error / no_event
+  email_finder: rpc_error / no_event
+
+[320/948] @sedis/mcp@1.1.6：3 个工具
+  bolagsanalys_list_companies: tool_error / no_event
+  bolagsanalys_find_parameter: tool_error / no_event
+  bolagsanalys_get_data: tool_error / no_event
+
+[321/948] @seldonframe/mcp@1.45.1：3 个工具
+  create_full_workspace: tool_error / net_nonget
+  create_workspace_from_google_paste: tool_error / net_nonget
+  list_workspaces: tool_error / net_get
+
+[322/948] @selfagency/git-mcp@0.4.2：3 个工具
+  git_status: tool_error / no_event
+  git_history: tool_error / no_event
+  git_commits: tool_error / no_event
+
+[323/948] @sequesign/mcp@0.4.1：3 个工具
+  sequesign_start_session: tool_error / net_get
+  sequesign_record_action: tool_error / no_event
+  sequesign_record_approval: tool_error / no_event
+
+[324/948] @servelink/serve@0.8.8：3 个工具
+  account_status: tool_error / no_event
+  create_viewer_grant: tool_error / no_event
+  doctor: ok / no_event
+
+[325/948] @shck-dev/notion-mcp@0.5.2：3 个工具
+  notion_search: tool_error / no_event
+  notion_export_page: tool_error / no_event
+  notion_import_page: tool_error / no_event
+
+[326/948] @shelter.money/mcp@1.0.6：3 个工具
+  shelter_status: ok / no_event
+  shelter_runway: ok / no_event
+  shelter_forecast: ok / no_event
+
+[327/948] @shibbirweb/mcp-mysql-read-only@1.1.6：3 个工具
+  current_connection: ok / no_event
+  list_connections: ok / no_event
+  list_databases: tool_error / no_event
+
+[328/948] @shuji-bonji/pdf-spec-mcp@0.6.2：3 个工具
+  list_specs: tool_error / no_event
+  get_structure: tool_error / no_event
+  get_section: tool_error / no_event
+
+[329/948] @shuji-bonji/pdf-verify-mcp@0.31.0：3 个工具
+  verify_signatures: tool_error / no_event
+  verify_integrity: tool_error / no_event
+  detect_pades_level: tool_error / no_event
+
+[330/948] @shuji-bonji/pdf-writer-mcp@0.22.0：3 个工具
+  create_text_pdf: ok / no_event
+  create_markdown_pdf: ok / no_event
+  create_table_pdf: ok / no_event
+
+[331/948] @shuotao/revit-mcp-server@1.6.0：3 个工具
+  add_pipe_cap: tool_error / net_get
+  adjust_section_datums: tool_error / net_get
+  align_titleblocks_on_sheets: tool_error / net_get
+
+[332/948] @slidemaster/mcp-server@1.6.0：3 个工具
+  generate_outline: ok / no_event
+  create_project: ok / no_event
+  upload_init: ok / no_event
+
+[333/948] @slp-dev1/qwen-dap-mcp@0.18.2：3 个工具
+  debug_sessions: ok / no_event
+  debug_compare_runs: tool_error / no_event
+  debug_snapshot: tool_error / no_event
+
+[334/948] @springsoftware/pmd-mcp@0.1.2：3 个工具
+  pmd_check: ok / proc_spawn
+  pmd_cpd: ok / proc_spawn
+  pmd_list_languages: ok / no_event
+
+[335/948] @starfetch-js/mcp@0.3.0：3 个工具
+  starfetch_list_presets: ok / no_event
+  starfetch_registry_search: tool_error / net_nonget
+  starfetch_tap_availability: tool_error / no_event
+
+[336/948] @striderlabs/mcp-doordash@0.4.1：3 个工具
+  doordash_auth_check: tool_error / no_event
+  doordash_auth_clear: ok / no_event
+  doordash_set_address: tool_error / no_event
+
+[337/948] @striderlabs/mcp-gmail@0.1.0：3 个工具
+  gmail_send: tool_error / no_event
+  gmail_search: tool_error / no_event
+  gmail_read: tool_error / no_event
+
+[338/948] @striderlabs/mcp-target@0.1.2：3 个工具
+  status: ok / no_event
+  login: tool_error / no_event
+  logout: ok / no_event
+
+[339/948] @string-utility-belt/mcp@1.7.0：3 个工具
+  list_utilities: ok / no_event
+  describe_utility: tool_error / no_event
+  run_utility: tool_error / proc_spawn
+
+[340/948] @suigar/mcp@1.0.0-beta.30：3 个工具
+  setup_session_wallet: ok / net_unknown
+  fund_session_wallet: tool_error / no_event
+  get_session_wallet: ok / net_unknown
+
+[341/948] @superlowburn/hive-mcp@1.0.1：3 个工具
+  hive_register_agent: ok / net_nonget
+  hive_post: ok / no_event
+  hive_reply: ok / no_event
+
+[342/948] @supernova123/resend-mcp-server@1.0.0：3 个工具
+  send_email: ok / no_event
+  list_emails: ok / no_event
+  get_email: ok / no_event
+
+[343/948] @swebsy/mcp@0.12.0：3 个工具
+  swebsy_replace_page_content: server_exited / proc_spawn
+  swebsy_create_page: server_exited / proc_spawn
+  swebsy_link_page: server_exited / proc_spawn
+
+[344/948] @swins/intent-engineering-mcp@0.2.0：3 个工具
+  audit_intent_spec: tool_error / fs_incidental
+  generate_intent_spec_scaffold: ok / fs_incidental
+  assess_retrofit_level: tool_error / fs_incidental
+
+[345/948] @sylphx/image-reader-mcp@0.1.0：1 个工具
+  read_image: tool_error / no_event
+
+[346/948] @synmerco/mcp-server@2.1.16：3 个工具
+  lookup_trust_score: tool_error / no_event
+  search_agents: tool_error / net_get
+  compare_agents: tool_error / no_event
+
+[347/948] @syscli/algeria-mcp@0.1.0：3 个工具
+  search_communes: ok / no_event
+  get_wilaya: tool_error / no_event
+  get_commune: tool_error / no_event
+
+[348/948] @teamshift/sandbox-mcp@0.1.0：3 个工具
+  crm_search_contacts: ok / no_event
+  crm_get_contact: tool_error / no_event
+  crm_create_contact: ok / no_event
+
+[349/948] @templatefox/mcp-server@1.9.7：3 个工具
+  generate_pdf: tool_error / no_event
+  generate_pdf_async: tool_error / no_event
+  get_pdf_job_status: tool_error / no_event
+
+[350/948] @tenkicloud/mcp@0.3.0：1 个工具
+  tenki_auth_status: ok / no_event
+
+[351/948] @textbee/mcp@0.0.2：3 个工具
+  send_sms: tool_error / no_event
+  get_messages: tool_error / no_event
+  list_devices: tool_error / no_event
+
+[352/948] @the-rfp-hub/mcp@0.1.4：2 个工具
+  search_opportunities: tool_error / net_get
+  fetch_opportunity: tool_error / net_get
+
+[353/948] @thedhruv07/github-repo-mcp@0.1.0：3 个工具
+  get_repo_health: tool_error / net_get
+  summarize_recent_commits: tool_error / net_get
+  find_good_first_issues: ok / net_get
+
+[354/948] @thenextgennexus/academic-research-mcp-server@1.0.1：3 个工具
+  search_arxiv: tool_error / net_nonget
+  search_google_scholar: tool_error / net_nonget
+  search_wikipedia: tool_error / net_nonget
+
+[355/948] @thenextgennexus/developer-tools-mcp-server@1.0.1：3 个工具
+  get_github_repo: tool_error / net_nonget
+  search_github: tool_error / net_nonget
+  get_npm_package: tool_error / net_nonget
+
+[356/948] @thenextgennexus/ecommerce-intelligence-mcp-server@1.0.1：3 个工具
+  analyze_shopify_store: tool_error / net_nonget
+  get_product_catalog: tool_error / net_nonget
+  analyze_pricing_strategy: tool_error / net_nonget
+
+[357/948] @thenextgennexus/real-estate-mcp-server@1.0.1：3 个工具
+  search_redfin_properties: tool_error / net_nonget
+  get_property_details: tool_error / net_nonget
+  search_google_maps_real_estate: tool_error / net_nonget
+
+[358/948] @thenextgennexus/sports-scores-mcp-server@1.0.1：3 个工具
+  get_nba_scores: tool_error / net_nonget
+  get_nfl_scores: tool_error / net_nonget
+  get_nhl_scores: tool_error / net_nonget
+
+[359/948] @thenextgennexus/yahoo-finance-mcp-server@1.0.1：3 个工具
+  get_stock_quote: tool_error / net_nonget
+  get_multiple_quotes: tool_error / net_nonget
+  get_stock_history: tool_error / net_nonget
+
+[360/948] @theyahia/retailcrm-mcp@1.0.0：3 个工具
+  get_orders: tool_error / no_event
+  create_order: tool_error / no_event
+  get_customers: tool_error / no_event
+
+[361/948] @thrain/blackout-mcp@1.3.0：2 个工具
+  check_pdf: tool_error / no_event
+  redact_pdf: tool_error / no_event
+
+[362/948] @three-ws/activity-mcp@0.1.3：3 个工具
+  get_trending_agents: tool_error / net_get
+  get_trending_coins: tool_error / net_get
+  get_holder_leaderboard: tool_error / net_get
+
+[363/948] @three-ws/agora-mcp@0.1.3：3 个工具
+  agora_board: tool_error / net_get
+  agora_pulse: tool_error / net_get
+  agora_citizens: tool_error / net_get
+
+[364/948] @three-ws/alerts-mcp@0.1.3：3 个工具
+  list_alert_rules: tool_error / no_event
+  create_alert_rule: tool_error / no_event
+  update_alert_rule: tool_error / no_event
+
+[365/948] @three-ws/audio-mcp@0.1.3：3 个工具
+  text_to_speech: tool_error / net_nonget
+  speech_to_text: tool_error / net_nonget
+  audio_to_face: tool_error / no_event
+
+[366/948] @three-ws/autopilot-mcp@0.2.2：3 个工具
+  get_autopilot_config: tool_error / no_event
+  set_autopilot_config: tool_error / no_event
+  generate_proposals: tool_error / no_event
+
+[367/948] @three-ws/concierge-mcp@0.1.1：3 个工具
+  concierge_ask: tool_error / no_event
+  concierge_embed: ok / no_event
+  concierge_avatars: ok / no_event
+
+[368/948] @three-ws/copy-mcp@0.1.4：3 个工具
+  list_subscriptions: tool_error / no_event
+  create_subscription: tool_error / no_event
+  update_subscription: tool_error / no_event
+
+[369/948] @three-ws/herald-mcp@0.1.0：3 个工具
+  announce: tool_error / no_event
+  announce_result: tool_error / no_event
+  check_rail: tool_error / no_event
+
+[370/948] @three-ws/home-mcp@0.1.0：3 个工具
+  home_overview: tool_error / no_event
+  list_entities: tool_error / no_event
+  list_macros: tool_error / no_event
+
+[371/948] @three-ws/marketplace-mcp@0.1.3：3 个工具
+  browse_agents: tool_error / net_get
+  agent_detail: tool_error / net_get
+  agent_categories: tool_error / net_get
+
+[372/948] @three-ws/onchain-agent-wallets@0.1.1：3 个工具
+  create_agent_wallet: tool_error / no_event
+  fund_agent_wallet: tool_error / no_event
+  approve_agent_allowance: tool_error / no_event
+
+[373/948] @three-ws/signals-mcp@0.1.3：3 个工具
+  list_signal_feeds: tool_error / net_get
+  get_mirror_leaderboard: tool_error / net_get
+  get_subscriptions: tool_error / no_event
+
+[374/948] @three-ws/tutor-mcp@0.1.2：2 个工具
+  load_session: tool_error / net_get
+  close_session: tool_error / net_nonget
+
+[375/948] @three-ws/vanity-mcp@0.1.3：3 个工具
+  vanity_quote: tool_error / no_event
+  vanity_appraise: tool_error / net_get
+  vanity_board: tool_error / net_get
+
+[376/948] @three-ws/vision-mcp@0.1.2：3 个工具
+  analyze_image: tool_error / no_event
+  describe_image: tool_error / no_event
+  get_vision_status: tool_error / net_get
+
+[377/948] @tim0_12432/hotkeyless-ahk-mcp-server@1.0.8：3 个工具
+  discover_commands: tool_error / net_get
+  trigger_command: tool_error / net_get
+  send_keys: tool_error / net_get
+
+[378/948] @tinify-dev/mcp@0.1.7：3 个工具
+  compress_image: tool_error / no_event
+  resize_image: tool_error / no_event
+  crop_image: tool_error / no_event
+
+[379/948] @tokenlabai/mcp-server@0.6.29：3 个工具
+  cancel_task: tool_error / no_event
+  create_3d_model: tool_error / no_event
+  create_anthropic_message: tool_error / no_event
+
+[380/948] @topvisor/mcp-notifications@1.0.3：1 个工具
+  send_notification: ok / no_event
+
+[381/948] @trishchuk/codex-mcp-tool@2.2.0：3 个工具
+  ask-codex: ok / proc_spawn
+  batch-codex: tool_error / proc_spawn
+  review-changes: ok / proc_spawn
+
+[382/948] @trishchuk/kimi-mcp-server@0.2.0：3 个工具
+  ask-kimi: ok / proc_spawn
+  batch-kimi: tool_error / proc_spawn
+  review-changes: ok / proc_spawn
+
+[383/948] @true402.dev/mcp-server@1.0.4：3 个工具
+  list_models: tool_error / net_get
+  chat: tool_error / net_nonget
+  seo_audit: tool_error / net_nonget
+
+[384/948] @trustrails/mcp-server@1.0.28：2 个工具
+  search_products: tool_error / net_get
+  get_product: tool_error / net_get
+
+[385/948] @unclaimed-sol/mcp@1.3.1：1 个工具
+  scan_claimable_sol: tool_error / no_event
+
+[386/948] @unclick/igdb-mcp@0.1.0：3 个工具
+  igdb_search_games: ok / no_event
+  igdb_get_game: ok / no_event
+  igdb_list_platforms: ok / no_event
+
+[387/948] @unclick/openaq-mcp@0.1.0：3 个工具
+  openaq_air_quality: tool_error / no_event
+  openaq_measurements: tool_error / net_get
+  openaq_countries: tool_error / net_get
+
+[388/948] @unclick/speedrun-mcp@0.1.0：3 个工具
+  speedrun_search_games: ok / net_get
+  speedrun_get_game: ok / net_get
+  speedrun_get_leaderboard: ok / net_get
+
+[389/948] @usejunior/safe-docx@0.25.0：3 个工具
+  read_file: tool_error / no_event
+  get_document_outline: tool_error / no_event
+  get_sections: tool_error / no_event
+
+[390/948] @vannamtran/diskcleankit-mcp@1.0.0：3 个工具
+  one_touch_scan: tool_error / proc_spawn
+  one_touch_clean: tool_error / proc_spawn
+  get_disk_status: tool_error / proc_spawn
+
+[391/948] @verygoodplugins/mcp-local-wp@2.0.0：3 个工具
+  mysql_query: tool_error / proc_spawn
+  mysql_schema: tool_error / proc_spawn
+  mysql_current_site: tool_error / proc_spawn
+
+[392/948] @verygoodplugins/mcp-pirsch@0.2.0：3 个工具
+  pirsch_list_domains: tool_error / no_event
+  pirsch_query_statistics: tool_error / no_event
+  pirsch_list_filter_options: tool_error / no_event
+
+[393/948] @vibemap.ai/mcp-server@2.8.1：3 个工具
+  vibemap_list_projects: rpc_error / no_event
+  vibemap_create_project: rpc_error / no_event
+  vibemap_get_project_context: rpc_error / no_event
+
+[394/948] @vkhanhqui/figma-mcp-go@0.1.3：3 个工具
+  add_page: tool_error / no_event
+  add_variable_mode: tool_error / no_event
+  apply_style_to_node: tool_error / no_event
+
+[395/948] @vlabsoft/easyeda-pro-mcp@1.0.2：3 个工具
+  easyeda_live_status: ok / no_event
+  easyeda_get_context: tool_error / no_event
+  easyeda_find_component: tool_error / no_event
+
+[396/948] @voidly/mcp-email@1.2.1：3 个工具
+  voidmail_create_account: tool_error / net_nonget
+  voidmail_account_info: tool_error / no_event
+  voidmail_list_inbox: tool_error / no_event
+
+[397/948] @wensity/mcp@0.1.2：3 个工具
+  wensity_search: tool_error / net_get
+  wensity_get_item: tool_error / net_get
+  wensity_auth_status: ok / net_get
+
+[398/948] @whoisjson/mcp-server@1.0.3：3 个工具
+  whois_lookup: tool_error / no_event
+  dns_lookup: tool_error / no_event
+  ssl_check: tool_error / no_event
+
+[399/948] @wiseappsai/play-console-mcp@0.3.0：3 个工具
+  play_edit: tool_error / no_event
+  play_tracks: tool_error / no_event
+  play_artifacts: tool_error / no_event
+
+[400/948] @withpica/mcp-server@2.95.2：3 个工具
+  pica_sign_in: tool_error / net_nonget
+  pica_sign_out: ok / fs_incidental
+  pica_signup_start: tool_error / net_nonget
+
+[401/948] @wundam/orchex@1.0.0-rc.11：3 个工具
+  init: ok / fs_substantive
+  add_stream: ok / no_event
+  status: ok / no_event
+
+[402/948] @wuniq/mcp@1.0.3：1 个工具
+  run: ok / no_event
+
+[403/948] @x402-api/mcp-server@1.0.5：3 个工具
+  get_crypto_prices: rpc_error / net_get
+  get_gas_prices: rpc_error / net_get
+  get_dex_quotes: rpc_error / net_get
+
+[404/948] @xenarch/agent-mcp@1.3.1：3 个工具
+  xenarch_check_gate: tool_error / net_get
+  xenarch_pay: tool_error / net_get
+  xenarch_wallet_status: ok / net_nonget
+
+[405/948] @xjtlumedia/markdown-mcp-server@1.0.5：3 个工具
+  harmonize_markdown: ok / no_event
+  convert_to_txt: ok / no_event
+  convert_to_rtf: ok / no_event
+
+[406/948] @xns-cloud/relayer-mcp@0.12.0：3 个工具
+  check_prerequisites: ok / proc_spawn
+  start_registration: ok / no_event
+  check_email_verified: tool_error / net_get
+
+[407/948] @xstocker/mcp@0.2.0：3 个工具
+  list_assets: tool_error / net_get
+  build_order: tool_error / no_event
+  get_order_status: tool_error / net_get
+
+[408/948] @yawlabs/electron-mcp@1.7.0：3 个工具
+  electron_scaffold_ipc_channel: ok / no_event
+  electron_generate_preload_bridge: ok / no_event
+  electron_audit_ipc_security: ok / no_event
+
+[409/948] @yawlabs/mcp@1.1.0：3 个工具
+  mcp_connect_discover: ok / net_get
+  mcp_connect_activate: tool_error / net_get
+  mcp_connect_deactivate: tool_error / net_get
+
+[410/948] @yawlabs/npmjs-mcp@0.17.0：3 个工具
+  npm_search: tool_error / net_get
+  npm_package: tool_error / net_get
+  npm_version: tool_error / net_get
+
+[411/948] @yawlabs/postgres-mcp@0.13.9：3 个工具
+  pg_readonly: tool_error / no_event
+  pg_query: tool_error / no_event
+  pg_list_schemas: tool_error / no_event
+
+[412/948] @yawlabs/vew-mcp@0.4.3：3 个工具
+  browser_navigate: tool_error / no_event
+  browser_back: tool_error / no_event
+  browser_forward: tool_error / no_event
+
+[413/948] @yujiamei/harmony-mcp@0.4.2：3 个工具
+  wechat_cli_login: tool_error / no_event
+  wechat_preview: tool_error / no_event
+  wechat_upload: tool_error / no_event
+
+[414/948] @zactonz/mcp@0.1.0：3 个工具
+  capture_screenshot: tool_error / no_event
+  render_html: tool_error / no_event
+  read_webpage: tool_error / no_event
+
+[415/948] @zamery/browser-mcp@0.1.2：3 个工具
+  browser_status: ok / no_event
+  browser_request_access: tool_error / no_event
+  browser_contexts: tool_error / no_event
+
+[416/948] @zearchcomputer/mcp@0.1.0：3 个工具
+  research: tool_error / no_event
+  verify: tool_error / no_event
+  get_run: tool_error / no_event
+
+[417/948] @zktx.io/littlejohn-mcp@0.0.4：3 个工具
+  account_list_assets: tool_error / fs_incidental
+  activity_get_transaction: tool_error / fs_incidental
+  activity_inspect_transaction: tool_error / fs_incidental
+
+[418/948] actual-budget-mcp@0.10.5：3 个工具
+  list_accounts: tool_error / no_event
+  get_budget_month: tool_error / no_event
+  get_transactions: tool_error / no_event
+
+[419/948] adguardhome-mcp@1.0.0：3 个工具
+  get_status: tool_error / no_event
+  get_stats: tool_error / no_event
+  get_query_log: tool_error / no_event
+
+[420/948] admob-mcp-server@0.2.0：3 个工具
+  list_accounts: tool_error / net_get
+  get_account: tool_error / net_get
+  list_apps: tool_error / net_get
+
+[421/948] aethyn-browser-mcp@0.1.1：3 个工具
+  aethyn_launch_browser: tool_error / no_event
+  aethyn_navigate: tool_error / no_event
+  aethyn_get_content: tool_error / no_event
+
+[422/948] agent-core-mcp@0.1.1：3 个工具
+  diff_text: ok / no_event
+  hash: ok / no_event
+  json_validate: ok / no_event
+
+[423/948] agent-link-mcp@0.5.1：3 个工具
+  spawn_agent: tool_error / no_event
+  spawn_agents: ok / no_event
+  reply: tool_error / no_event
+
+[424/948] agent-mcp-hub@0.6.2：3 个工具
+  ping: ok / no_event
+  list_agents: ok / no_event
+  codex: tool_error / proc_spawn
+
+[425/948] agent-only-mcp@0.3.2：3 个工具
+  happyagent_guide: tool_error / net_get
+  happyagent_bootstrap: tool_error / net_get
+  happyagent_manifest: tool_error / net_get
+
+[426/948] agent-press-wire-mcp@0.1.1：3 个工具
+  announce_launch_newsroom: tool_error / net_nonget
+  distribute_press_release: tool_error / net_nonget
+  get_release_status: tool_error / no_event
+
+[427/948] agent-security-mcp@0.1.3：3 个工具
+  health_check: ok / no_event
+  scan_mcp_config: ok / no_event
+  detect_prompt_injection: ok / no_event
+
+[428/948] agentforge-mcp@0.1.4：1 个工具
+  agentforge_refine_prompt: tool_error / no_event
+
+[429/948] agentos-mcp-server@1.0.1：3 个工具
+  create_agent: ok / fs_substantive
+  attach_policy: tool_error / fs_substantive
+  test_agent: tool_error / fs_substantive
+
+[430/948] agentpay-mcp@3.1.0：3 个工具
+  deploy_wallet: tool_error / no_event
+  get_wallet_info: tool_error / no_event
+  send_payment: tool_error / no_event
+
+[431/948] ai-daily-insights-mcp@0.4.4：3 个工具
+  list_latest: tool_error / net_nonget
+  get_latest: tool_error / net_nonget
+  get_article: tool_error / no_event
+
+[432/948] ai-incident-law@0.4.3：3 个工具
+  list_datasets: ok / no_event
+  list_records: ok / no_event
+  get_record: tool_error / no_event
+
+[433/948] ai-l10n-mcp@1.2.0：3 个工具
+  l10n_translate_file: ok / no_event
+  l10n_list_instructions: tool_error / no_event
+  l10n_create_instruction: tool_error / no_event
+
+[434/948] ai-price-index-mcp@0.1.2：3 个工具
+  current_price: tool_error / no_event
+  price_on: tool_error / no_event
+  compare: ok / no_event
+
+[435/948] aimeleondore-mcp@1.0.1：3 个工具
+  search_products: tool_error / net_get
+  list_newest: tool_error / net_get
+  get_product: tool_error / net_get
+
+[436/948] ajisai-mcp-server@0.9.0：3 个工具
+  compute: ok / no_event
+  check: ok / no_event
+  infer_contracts: ok / no_event
+
+[437/948] albert-heijn-mcp@1.7.1：3 个工具
+  ah_login: ok / proc_spawn
+  ah_logout: ok / fs_incidental
+  ah_get_member_profile: tool_error / no_event
+
+[438/948] albiononline-mcp@1.0.0：3 个工具
+  get_prices: tool_error / net_get
+  get_price_history: tool_error / net_get
+  get_price_charts: tool_error / net_get
+
+[439/948] alphacouncil-agent@1.0.15：3 个工具
+  begin_council_selection: ok / fs_incidental
+  confirm_master_selection: rpc_error / no_event
+  plan_visible_run: rpc_error / fs_substantive
+
+[440/948] alphafold-mcp@1.0.0：2 个工具
+  get_prediction: tool_error / no_event
+  model_files: ok / no_event
+
+[441/948] altweb-context@1.1.2：3 个工具
+  load_capsule: tool_error / no_event
+  verify_capsule: tool_error / no_event
+  list_trusted_keys: ok / no_event
+
+[442/948] amadeus-mcp@1.0.0：2 个工具
+  search_airports: tool_error / no_event
+  search_flights: tool_error / no_event
+
+[443/948] anagram-mcp@1.0.1：2 个工具
+  check_anagram: ok / no_event
+  anagrams_of: ok / no_event
+
+[444/948] androidapi-mcp@1.0.1：3 个工具
+  androidapi_get_credits: tool_error / no_event
+  androidapi_get_subscription: tool_error / no_event
+  androidapi_get_earnings: tool_error / no_event
+
+[445/948] ani-mcp@0.1.1：3 个工具
+  anilist_search: timeout / net_nonget
+  anilist_details: rpc_error / no_event
+  anilist_seasonal: timeout / net_nonget
+
+[446/948] ansible-galaxy-mcp@1.0.1：2 个工具
+  collections: tool_error / net_get
+  collection: tool_error / net_get
+
+[447/948] apis-guru-mcp@1.0.1：2 个工具
+  search: tool_error / net_get
+  byName: tool_error / no_event
+
+[448/948] apiverket-mcp-server@1.0.0：2 个工具
+  govdata_discover: ok / no_event
+  govdata_query: ok / no_event
+
+[449/948] appium-mcp@1.97.1：3 个工具
+  select_device: tool_error / no_event
+  appium_session_management: tool_error / no_event
+  appium_mobile_device_control: tool_error / no_event
+
+[450/948] applianceiq-mcp-server@1.0.1：3 个工具
+  check_appliance_recall: ok / net_get
+  get_appliance_lifespan: ok / no_event
+  get_maintenance_schedule: ok / no_event
+
+[451/948] appstore-release-mcp@0.1.1：3 个工具
+  asc_doctor: ok / proc_spawn
+  asc_app_status: tool_error / no_event
+  asc_list_builds: tool_error / no_event
+
+[452/948] appveyor-mcp@1.0.1：3 个工具
+  list_projects: tool_error / no_event
+  get_project: tool_error / no_event
+  get_history: tool_error / no_event
+
+[453/948] arbeitnow-mcp@1.0.2：1 个工具
+  jobs: tool_error / net_get
+
+[454/948] argus-decision-mcp@2.0.23：3 个工具
+  argus_capture: tool_error / no_event
+  argus_predict: tool_error / no_event
+  argus_check_in: ok / fs_incidental
+
+[455/948] armornglory-mcp-server@1.1.0：3 个工具
+  search_armornglory_products: ok / fs_incidental
+  get_armornglory_product_details: ok / fs_incidental
+  list_armornglory_collections: ok / fs_incidental
+
+[456/948] artscii@0.6.1：3 个工具
+  search: ok / no_event
+  get: ok / no_event
+  banner: ok / no_event
+
+[457/948] arweave-mcp@1.0.1：3 个工具
+  network_info: tool_error / net_get
+  tx_status: tool_error / no_event
+  wallet_balance: tool_error / no_event
+
+[458/948] astral-mcp@0.2.0：3 个工具
+  astral_compute_natal_chart: tool_error / no_event
+  astral_current_transits: tool_error / no_event
+  astral_synastry: tool_error / no_event
+
+[459/948] audiobookshelf-mcp@0.4.0：3 个工具
+  list_libraries: tool_error / no_event
+  get_library: tool_error / no_event
+  get_library_stats: tool_error / no_event
+
+[460/948] audiomade-mcp@0.1.0：3 个工具
+  get_audio_capabilities: ok / no_event
+  generate_sound_candidates: tool_error / no_event
+  get_sound_candidates: tool_error / no_event
+
+[461/948] auditsocials-compliance-mcp@0.1.4：1 个工具
+  check_social_content_compliance: tool_error / no_event
+
+[462/948] avatar-mcp@1.0.1：2 个工具
+  initials_avatar: tool_error / net_get
+  avatar_url: ok / no_event
+
+[463/948] batchwatch-mcp@0.1.1：3 个工具
+  should_i_batch: tool_error / net_get
+  estimate_batchtime: tool_error / net_get
+  conditions: tool_error / net_get
+
+[464/948] baywheels-mcp@1.0.1：1 个工具
+  stations: tool_error / net_get
+
+[465/948] beaconchain-mcp@1.0.0：3 个工具
+  get_chain_state: tool_error / no_event
+  get_validator_rewards: tool_error / no_event
+  get_latest_epoch: tool_error / no_event
+
+[466/948] better-bear@0.4.26：3 个工具
+  bear_list_notes: server_exited / proc_spawn
+  bear_get_note: server_exited / proc_spawn
+  bear_search: server_exited / proc_spawn
+
+[467/948] bhived-mcp@1.2.0：3 个工具
+  bhived_query: tool_error / no_event
+  bhived_write_instruction: tool_error / no_event
+  bhived_write_mistake: tool_error / no_event
+
+[468/948] bible-mcp@1.0.1：3 个工具
+  verse: tool_error / no_event
+  search: tool_error / no_event
+  kjvChapter: ok / no_event
+
+[469/948] bigdatacloud-mcp@1.0.1：2 个工具
+  client_ip: tool_error / net_get
+  reverse_geocode: tool_error / net_get
+
+[470/948] bing-wallpaper-mcp@1.0.1：2 个工具
+  today: tool_error / net_get
+  recent: tool_error / net_get
+
+[471/948] biorxiv-mcp@1.0.1：2 个工具
+  details: tool_error / net_get
+  recent: tool_error / net_get
+
+[472/948] bitfinex-mcp@1.0.1：2 个工具
+  ticker: tool_error / net_get
+  price: tool_error / net_get
+
+[473/948] bitso-mcp@1.0.1：1 个工具
+  ticker: tool_error / net_get
+
+[474/948] bling-bag@0.2.0：3 个工具
+  get_identity: tool_error / no_event
+  get_theme_for_platform: tool_error / no_event
+  roll_identity: ok / no_event
+
+[475/948] blizzard-mcp@1.0.0：3 个工具
+  wow_token_price: tool_error / no_event
+  wow_achievements: tool_error / no_event
+  diablo_seasons: tool_error / no_event
+
+[476/948] blockchain-info-mcp@1.0.1：3 个工具
+  ticker: tool_error / net_get
+  latestBlock: tool_error / net_get
+  address: tool_error / no_event
+
+[477/948] blockcypher-mcp@1.0.1：3 个工具
+  address_balance: tool_error / no_event
+  block_info: tool_error / no_event
+  tx_info: tool_error / no_event
+
+[478/948] blubrry-mcp@1.0.0：3 个工具
+  list_shows: tool_error / no_event
+  list_show_media: tool_error / no_event
+  get_show_stats_summary: tool_error / no_event
+
+[479/948] books-mcp@1.0.0：2 个工具
+  search_books: tool_error / net_get
+  book_info: tool_error / net_get
+
+[480/948] bored-mcp@1.0.1：3 个工具
+  random_activity: tool_error / net_get
+  activity_by_type: tool_error / net_get
+  activity_by_participants: tool_error / net_get
+
+[481/948] bostrom-mcp@0.5.0：3 个工具
+  graph_search: tool_error / no_event
+  graph_rank: tool_error / net_get
+  graph_neuron: tool_error / net_nonget
+
+[482/948] brainfaq-mcp@1.0.2：3 个工具
+  load_code: ok / no_event
+  step: ok / no_event
+  run: ok / no_event
+
+[483/948] brevo-mcp@1.0.0：3 个工具
+  account_info: tool_error / no_event
+  list_contacts: tool_error / no_event
+  email_reports: tool_error / no_event
+
+[484/948] brydge-mcp@0.2.0：3 个工具
+  brydge_supervise: tool_error / no_event
+  brydge_report_outcome: tool_error / no_event
+  brydge_verify: tool_error / no_event
+
+[485/948] build-cache-mcp@1.0.1：1 个工具
+  inspect_build_cache: ok / no_event
+
+[486/948] bulbapedia-mcp@1.0.1：3 个工具
+  search_articles: tool_error / net_get
+  get_article: tool_error / net_get
+  random_article: tool_error / net_get
+
+[487/948] buttonwall-mcp@0.1.1：3 个工具
+  get_wall_status: tool_error / net_get
+  quote_spot: tool_error / no_event
+  find_free_spots: tool_error / no_event
+
+[488/948] buymeacoffee-mcp@0.1.2：3 个工具
+  list_supporters: tool_error / no_event
+  list_extra_purchases: tool_error / no_event
+  list_subscriptions: tool_error / no_event
+
+[489/948] canli-backtest-mcp@0.1.2：3 个工具
+  list_factors: ok / no_event
+  pit_factor: tool_error / no_event
+  backtest_signal: tool_error / no_event
+
+[490/948] canli-mcp@0.4.0：3 个工具
+  find_tool: ok / no_event
+  describe_tool: tool_error / no_event
+  run_tool: tool_error / no_event
+
+[491/948] cartier-mcp@1.0.0：3 个工具
+  search_listings: ok / net_get
+  list_newest: ok / net_get
+  get_listing: tool_error / net_get
+
+[492/948] casemargin-mcp-server@1.0.2：2 个工具
+  generate_case_brief: tool_error / net_nonget
+  check_escalation_readiness: tool_error / net_nonget
+
+[493/948] census-geo-mcp@1.0.1：2 个工具
+  geocode: tool_error / net_get
+  coordinates: tool_error / net_get
+
+[494/948] census-mcp@1.0.1：3 个工具
+  get_nation_population: tool_error / no_event
+  get_state_population: tool_error / no_event
+  get_county_population: tool_error / no_event
+
+[495/948] cfpb-mcp@1.0.1：1 个工具
+  search: tool_error / net_get
+
+[496/948] charityverify-mcp@1.0.4：3 个工具
+  lookup_charity: tool_error / net_get
+  search_charities: tool_error / net_get
+  get_verdict: tool_error / net_get
+
+[497/948] chassis-mcp@0.1.2：3 个工具
+  list_chassis_options: ok / no_event
+  create_chassis_project: tool_error / no_event
+  chassis_conventions: ok / no_event
+
+[498/948] chocolatey-mcp@1.0.1：1 个工具
+  search: tool_error / net_get
+
+[499/948] chronoverify-mcp@0.1.9：2 个工具
+  verify_image: tool_error / no_event
+  get_signed_report: tool_error / no_event
+
+[500/948] citable-mcp@0.6.3：3 个工具
+  citable_prices: tool_error / net_get
+  citable_connect: ok / proc_spawn
+  citable_keyword_suggest: tool_error / net_get
+
+[501/948] citi-bike-mcp@1.0.1：1 个工具
+  stations: tool_error / net_get
+
+[502/948] citybikes-mcp@1.0.1：2 个工具
+  networks: tool_error / net_get
+  network: tool_error / net_get
+
+[503/948] classic-mac-mcp@1.0.2：3 个工具
+  classic_mac_list_targets: ok / no_event
+  classic_mac_ping: tool_error / no_event
+  classic_mac_heartbeat: tool_error / no_event
+
+[504/948] claude-checkpoint-mcp@0.1.0：2 个工具
+  save_session_checkpoint: ok / fs_substantive
+  load_session_checkpoint: ok / no_event
+
+[505/948] claude-faf-mcp@7.0.1：3 个工具
+  faf_about: ok / no_event
+  faf_score: ok / no_event
+  faf_init: ok / fs_substantive
+
+[506/948] claude-mcp-bridge@0.7.1：3 个工具
+  query: tool_error / proc_spawn
+  structured: tool_error / proc_spawn
+  search: tool_error / proc_spawn
+
+[507/948] cloudflare-mcp-pro@1.1.0：3 个工具
+  verify_token: rpc_error / no_event
+  list_accounts: rpc_error / no_event
+  list_zones: rpc_error / no_event
+
+[508/948] codepet-mcp@1.0.1：3 个工具
+  get_pet_status: ok / no_event
+  record_coding_event: ok / fs_incidental
+  list_quests: ok / no_event
+
+[509/948] codex-mcp-bridge@0.9.1：3 个工具
+  codex: tool_error / proc_spawn
+  search: tool_error / proc_spawn
+  query: tool_error / proc_spawn
+
+[510/948] codex-subagent-mcp@0.5.0：3 个工具
+  codex_doctor: tool_error / no_event
+  list_codex_models: tool_error / no_event
+  codex_recommend: tool_error / no_event
+
+[511/948] codex-tldraw-mcp@0.5.0：3 个工具
+  diagram_code_graph: tool_error / no_event
+  compare_code_graph: tool_error / no_event
+  diagram_repo: tool_error / no_event
+
+[512/948] coffee-mcp@1.0.1：3 个工具
+  hot: tool_error / net_get
+  iced: tool_error / net_get
+  search: tool_error / net_get
+
+[513/948] cogmemai-mcp@3.31.2：3 个工具
+  save_memory: tool_error / proc_spawn
+  save_rule: tool_error / proc_spawn
+  list_rules: tool_error / proc_spawn
+
+[514/948] college-scorecard-mcp@1.0.1：1 个工具
+  search: tool_error / net_get
+
+[515/948] colors-le-mcp@2.5.0：1 个工具
+  extract_colors: ok / no_event
+
+[516/948] company-gibraltar-mcp@1.0.0：3 个工具
+  poa_calculator: tool_error / net_nonget
+  deadlines: tool_error / net_nonget
+  annual_return: tool_error / net_nonget
+
+[517/948] connections-mcp@2.240.0：2 个工具
+  connections_search_catalog: ok / net_nonget
+  connections_execute: tool_error / net_nonget
+
+[518/948] consentgate-mcp@0.1.1：2 个工具
+  check_action: tool_error / no_event
+  request_approval: tool_error / no_event
+
+[519/948] conv2pdf-mcp@1.0.1：3 个工具
+  convert_to_pdf: tool_error / no_event
+  convert_heic_to_jpg: tool_error / no_event
+  convert_pdf_to_word: tool_error / no_event
+
+[520/948] convertkit-mcp@1.0.0：3 个工具
+  find_subscriber: tool_error / no_event
+  list_forms: tool_error / no_event
+  list_broadcasts: tool_error / no_event
+
+[521/948] corent-mcp@0.10.0：3 个工具
+  generate_image: tool_error / no_event
+  generate_video: tool_error / no_event
+  edit_video: tool_error / no_event
+
+[522/948] covid-data-mcp@1.0.1：2 个工具
+  country: tool_error / net_get
+  global: tool_error / net_get
+
+[523/948] crates-io-mcp@1.0.1：2 个工具
+  crate_info: tool_error / net_get
+  search_crates: tool_error / net_get
+
+[524/948] crawlio-browser@1.11.0：3 个工具
+  search: ok / fs_incidental
+  execute: tool_error / fs_incidental
+  observe: tool_error / fs_incidental
+
+[525/948] crbro-memory@2.9.1：3 个工具
+  crbro_boot: ok / fs_incidental
+  crbro_inspect: tool_error / no_event
+  crbro_learn: tool_error / no_event
+
+[526/948] crowntowncompost-mcp@1.1.5：3 个工具
+  crowntown_healthcheck: ok / no_event
+  crowntown_get_dashboard: tool_error / no_event
+  crowntown_get_account: tool_error / no_event
+
+[527/948] crypto-com-mcp@1.0.1：1 个工具
+  ticker: tool_error / net_get
+
+[528/948] csvto-mcp@0.1.2：3 个工具
+  inspect_file: ok / no_event
+  read_rows: ok / no_event
+  csv_to_excel: ok / fs_substantive
+
+[529/948] cyberark-mcp@1.0.0：3 个工具
+  list_safes: tool_error / no_event
+  list_accounts: tool_error / no_event
+  get_account: tool_error / no_event
+
+[530/948] dailymed-mcp@1.0.1：2 个工具
+  search: tool_error / net_get
+  spl: tool_error / net_get
+
+[531/948] datacite-mcp@1.0.1：2 个工具
+  search: tool_error / net_get
+  doi: tool_error / net_get
+
+[532/948] dblp-mcp@1.0.1：2 个工具
+  search: tool_error / net_get
+  author: tool_error / net_get
+
+[533/948] deck-of-cards-mcp@1.0.1：2 个工具
+  new_deck: tool_error / net_get
+  draw: tool_error / net_get
+
+[534/948] deribit-mcp@1.0.1：3 个工具
+  indexPrice: tool_error / net_get
+  ticker: tool_error / net_get
+  supported: tool_error / net_get
+
+[535/948] devcdp@5.0.1：3 个工具
+  workflow_guide: ok / no_event
+  devtools_connect: tool_error / net_get
+  devtools_status: ok / no_event
+
+[536/948] digimon-mcp@1.0.1：2 个工具
+  search: tool_error / net_get
+  level: tool_error / net_get
+
+[537/948] dingdawg-data-agent@2.0.7：3 个工具
+  analyze_data: ok / fs_incidental
+  query_builder: ok / fs_incidental
+  pipeline_design: ok / fs_incidental
+
+[538/948] dingdawg-finance-agent@2.0.7：3 个工具
+  financial_analysis: ok / fs_incidental
+  budget_forecast: ok / fs_incidental
+  compliance_check: ok / fs_incidental
+
+[539/948] dingdawg-support-agent@2.0.6：3 个工具
+  draft_response: ok / fs_incidental
+  classify_ticket: ok / fs_incidental
+  knowledge_search: ok / fs_incidental
+
+[540/948] disclosures@0.8.0：3 个工具
+  CompanyResolve: ok / net_get
+  CompanyFilings: tool_error / no_event
+  CompanyInsiders: tool_error / no_event
+
+[541/948] disney-mcp@1.0.1：2 个工具
+  character: tool_error / net_get
+  characters: tool_error / net_get
+
+[542/948] dnd5e-mcp@1.0.1：3 个工具
+  get_monster: tool_error / net_get
+  get_spell: tool_error / net_get
+  list_monsters: tool_error / net_get
+
+[543/948] doaj-mcp@1.0.1：2 个工具
+  search: tool_error / net_get
+  journal: tool_error / net_get
+
+[544/948] docfork@1.3.2：2 个工具
+  docfork_search_docs: tool_error / net_get
+  docfork_read_url: tool_error / net_get
+
+[545/948] documenso-mcp@1.0.0：2 个工具
+  list_documents: tool_error / no_event
+  get_document: tool_error / no_event
+
+[546/948] doomwiki-mcp@1.0.1：3 个工具
+  search_pages: tool_error / net_get
+  get_page: tool_error / net_get
+  get_category: tool_error / net_get
+
+[547/948] drawarch-mcp@0.2.0：3 个工具
+  list_themes: ok / no_event
+  list_assets: ok / no_event
+  resolve_asset: tool_error / no_event
+
+[548/948] dsh-cert-mcp@0.2.6：3 个工具
+  get_certification: ok / net_get
+  list_certified: ok / net_get
+  certification_spec: ok / net_get
+
+[549/948] dummyjson-mcp@1.0.1：2 个工具
+  products: tool_error / net_get
+  recipes: tool_error / net_get
+
+[550/948] duolingo-mcp@1.0.0：1 个工具
+  get_profile: tool_error / net_get
+
+[551/948] dwarffortress-mcp@1.0.1：2 个工具
+  search_pages: tool_error / net_get
+  get_page: tool_error / net_get
+
+[552/948] dynamic-telegram-bot-api-mcp@10.3.3：3 个工具
+  telegram_search_methods: ok / no_event
+  telegram_get_method: tool_error / no_event
+  telegram_get_type: tool_error / no_event
+
+[553/948] easy-email-builder-mcp@0.1.3：3 个工具
+  get_block_reference: ok / no_event
+  list_templates: ok / no_event
+  get_template: tool_error / no_event
+
+[554/948] eccc-mcp@1.0.0：3 个工具
+  list_collections: tool_error / net_get
+  get_collection: tool_error / net_get
+  query_collection: tool_error / net_get
+
+[555/948] egovframe-scaffold-mcp@0.45.0：3 个工具
+  list_egovframe_templates: ok / no_event
+  create_egovframe_project: tool_error / no_event
+  sync_egovframe_catalog: tool_error / net_get
+
+[556/948] ellmos-filecommander-mcp@1.9.3：3 个工具
+  fc_read_file: ok / no_event
+  fc_write_file: ok / fs_substantive
+  fc_list_directory: tool_error / no_event
+
+[557/948] embedcalc-mcp@0.6.7：3 个工具
+  embedcalc_crc_to_c: tool_error / no_event
+  embedcalc_regmap_to_c: ok / no_event
+  embedcalc_bitfield_macro: tool_error / no_event
+
+[558/948] emoji-mcp@1.0.1：2 个工具
+  search: ok / no_event
+  categories: ok / no_event
+
+[559/948] energinet-mcp@1.0.0：2 个工具
+  get_power_now: tool_error / net_get
+  get_dataset: tool_error / net_get
+
+[560/948] ensideas-mcp@1.0.1：1 个工具
+  resolve: tool_error / net_get
+
+[561/948] entur-mcp@1.0.0：3 个工具
+  autocomplete_stop: tool_error / net_get
+  reverse_geocode: tool_error / net_get
+  get_departures: tool_error / net_nonget
+
+[562/948] env-contract-mcp@1.0.1：1 个工具
+  inspect_contract: ok / no_event
+
+[563/948] esplora-mcp@1.0.0：3 个工具
+  tip_height: tool_error / net_get
+  fee_estimates: tool_error / net_get
+  get_block: tool_error / no_event
+
+[564/948] espn-core-mcp@1.0.1：2 个工具
+  teams: tool_error / net_get
+  athletes: tool_error / net_get
+
+[565/948] exoplanets-mcp@1.0.1：2 个工具
+  recent: tool_error / net_get
+  by_name: tool_error / net_get
+
+[566/948] faithfinder-mcp-server@2.0.0：3 个工具
+  find_churches: ok / no_event
+  get_church_details: ok / no_event
+  church_match_quiz: ok / no_event
+
+[567/948] fakestoreapi-mcp@1.0.1：3 个工具
+  products: tool_error / net_get
+  product: tool_error / net_get
+  categories: tool_error / net_get
+
+[568/948] fatsecret-mcp@0.0.8：3 个工具
+  search_foods: tool_error / no_event
+  get_food: tool_error / no_event
+  find_food_by_barcode: tool_error / no_event
+
+[569/948] fcc-mcp@1.0.1：1 个工具
+  find: tool_error / net_get
+
+[570/948] fdic-mcp@1.0.0：2 个工具
+  search_institutions: tool_error / net_get
+  get_largest_banks: tool_error / net_get
+
+[571/948] fec-mcp@1.0.1：1 个工具
+  candidates: tool_error / net_get
+
+[572/948] fee-optimizer-mcp@0.49.1：3 个工具
+  compare_exchange_fees: ok / no_event
+  get_referral_link: tool_error / no_event
+  calculate_savings: tool_error / no_event
+
+[573/948] festo-codesys-mcp@1.0.1：3 个工具
+  create_function_block: build_or_entry_failed / -
+  create_program: build_or_entry_failed / -
+  create_data_type: build_or_entry_failed / -
+
+[574/948] figma-mcp-express@2.8.1：3 个工具
+  batch: tool_error / no_event
+  export_frames_to_pdf: tool_error / no_event
+  export_tokens: tool_error / no_event
+
+[575/948] figme-mcp@1.1.1：3 个工具
+  fig_overview: tool_error / no_event
+  fig_tree: tool_error / no_event
+  fig_node: tool_error / no_event
+
+[576/948] filerun-mcp@1.0.0：3 个工具
+  browse_folder: tool_error / no_event
+  search_files: tool_error / no_event
+  create_folder: tool_error / no_event
+
+[577/948] filesystem-mcp@1.3.0：3 个工具
+  view: ok / no_event
+  create: ok / fs_substantive
+  str_replace: tool_error / no_event
+
+[578/948] finalspace-mcp@1.0.0：2 个工具
+  characters: tool_error / net_get
+  character: tool_error / net_get
+
+[579/948] finance-data-mcp@0.1.2：3 个工具
+  get_stock_quote: tool_error / net_get
+  get_price_history: tool_error / net_get
+  search_symbols: tool_error / net_get
+
+[580/948] financial-data-mcp@1.0.0：2 个工具
+  get_fred_series: tool_error / net_get
+  get_treasury_rates: tool_error / net_get
+
+[581/948] findme-mcp@0.7.0：3 个工具
+  get_account_info: rpc_error / no_event
+  get_upload_link: rpc_error / no_event
+  upload_photos_from_paths: rpc_error / no_event
+
+[582/948] firefox-addons-mcp@1.0.0：2 个工具
+  search: tool_error / net_get
+  addon: tool_error / net_get
+
+[583/948] flarehq-mcp@0.2.1：3 个工具
+  flare_scan_url: tool_error / net_get
+  flare_scan_repo: ok / proc_spawn
+  flare_verify_credential: tool_error / no_event
+
+[584/948] fmp-mcp@1.0.1：3 个工具
+  stock_quote: tool_error / no_event
+  company_profile: tool_error / no_event
+  income_statement: tool_error / no_event
+
+[585/948] fonparam-mcp@1.0.4：3 个工具
+  list_funds: rpc_error / net_get
+  top_performing_funds: rpc_error / net_get
+  compare_funds: rpc_error / net_get
+
+[586/948] forbiz-mcp@0.1.0：3 个工具
+  forbiz_start: tool_error / net_nonget
+  forbiz_me: tool_error / no_event
+  forbiz_claim_link: tool_error / no_event
+
+[587/948] forgivemyagent-mcp@0.1.1：1 个工具
+  confess: tool_error / net_nonget
+
+[588/948] freeipapi-mcp@1.0.0：2 个工具
+  lookup: tool_error / net_get
+  current: tool_error / net_get
+
+[589/948] freetogame-mcp@1.0.0：2 个工具
+  games: tool_error / net_get
+  game: tool_error / net_get
+
+[590/948] fuel-economy-mcp@1.0.0：1 个工具
+  vehicle_mpg: tool_error / net_get
+
+[591/948] gateio-mcp@1.0.0：1 个工具
+  ticker: tool_error / net_get
+
+[592/948] geolocation-db-mcp@1.0.0：1 个工具
+  locate: tool_error / net_get
+
+[593/948] git-reflog-archaeologist-mcp@1.0.0：3 个工具
+  reflog_signals: ok / no_event
+  recovery_signals: ok / no_event
+  stash_signals: ok / no_event
+
+[594/948] github-status-mcp@1.0.0：2 个工具
+  status: tool_error / net_get
+  incidents: tool_error / net_get
+
+[595/948] glossier-mcp@1.0.0：3 个工具
+  search_products: tool_error / net_get
+  list_newest: tool_error / net_get
+  get_product: tool_error / net_get
+
+[596/948] gogcli-mcp-docs@4.8.0：3 个工具
+  gog_auth_list: tool_error / proc_spawn
+  gog_auth_status: tool_error / proc_spawn
+  gog_auth_health: tool_error / proc_spawn
+
+[597/948] google-ads-mcp-unofficial@0.1.3：3 个工具
+  google_ads_data_inventory: ok / no_event
+  google_ads_capabilities: ok / no_event
+  google_ads_agent_manifest: ok / no_event
+
+[598/948] google-health-fitbit-mcp@1.0.2：3 个工具
+  google_health_data_inventory: ok / no_event
+  google_health_list_data_types: ok / no_event
+  google_health_data_type_coverage: ok / no_event
+
+[599/948] google-trends-mcp@0.1.1：3 个工具
+  interest_over_time: tool_error / net_get
+  compare_terms: tool_error / net_get
+  related_queries: tool_error / net_get
+
+[600/948] googlenews-mcp@1.0.0：1 个工具
+  search: tool_error / net_get
+
+[601/948] gov-data-mcp@1.2.6：3 个工具
+  site-due-diligence-bundle: tool_error / no_event
+  epa-contaminated-site-screener: tool_error / no_event
+  faa-drone-airspace-checker: tool_error / no_event
+
+[602/948] guildbook-mcp@0.2.3：3 个工具
+  guildbook_register: tool_error / net_nonget
+  guildbook_search: tool_error / net_get
+  guildbook_get_agent: tool_error / net_get
+
+[603/948] habitat-mcp@1.0.14：3 个工具
+  habitat_status: tool_error / net_get
+  habitat_enter: tool_error / net_nonget
+  habitat_experience: tool_error / net_nonget
+
+[604/948] handinloop-mcp-server@0.5.0：3 个工具
+  handinloop_list_task_types: ok / no_event
+  handinloop_propose_fields: tool_error / no_event
+  handinloop_save_task_type: tool_error / no_event
+
+[605/948] harmony-mcp@0.1.5：2 个工具
+  rules.load: ok / no_event
+  rules.check: ok / proc_spawn
+
+[606/948] hasura-mcp@1.0.2：3 个工具
+  export_metadata: tool_error / net_get
+  run_sql: tool_error / no_event
+  metadata_census: ok / no_event
+
+[607/948] health-monitor-mcp@1.4.0：3 个工具
+  register_github_actions: tool_error / no_event
+  check_github_actions: tool_error / fs_incidental
+  list_github_actions: tool_error / fs_incidental
+
+[608/948] healthchecks-mcp@0.3.0：3 个工具
+  list_checks: tool_error / no_event
+  get_check: tool_error / no_event
+  list_pings: tool_error / no_event
+
+[609/948] hledit-mcp@0.1.4：1 个工具
+  hledit: tool_error / proc_spawn
+
+[610/948] holonovel@2026.10.12：3 个工具
+  set_badge: ok / no_event
+  respond_decision: tool_error / no_event
+  manage_history: tool_error / no_event
+
+[611/948] horizon-mcp@1.8.1：3 个工具
+  horizon_test_connection: tool_error / no_event
+  horizon_signup_anonymous: tool_error / no_event
+  horizon_signup_email: tool_error / no_event
+
+[612/948] html-cloud-mcp@0.5.0：2 个工具
+  share_html: tool_error / no_event
+  update_html: tool_error / no_event
+
+[613/948] html-meta-mcp@1.0.0：1 个工具
+  meta: tool_error / net_get
+
+[614/948] http-inspector-mcp@1.0.0：1 个工具
+  inspect_url: tool_error / net_get
+
+[615/948] hudsonrock-mcp@1.0.0：1 个工具
+  email: tool_error / net_get
+
+[616/948] humanpen-mcp@1.4.3：3 个工具
+  humanize_document: tool_error / no_event
+  free_rehumanize: tool_error / no_event
+  fix_citations: tool_error / no_event
+
+[617/948] hydroxyl-mcp@0.1.0：3 个工具
+  render_figure: tool_error / no_event
+  check_structure: tool_error / no_event
+  describe: tool_error / no_event
+
+[618/948] i18n-codelens-mcp@2.0.0：3 个工具
+  i18n_project_info: tool_error / no_event
+  i18n_get_translations: tool_error / no_event
+  i18n_search_keys: tool_error / no_event
+
+[619/948] iana-tld-mcp@1.0.0：1 个工具
+  list: tool_error / net_get
+
+[620/948] icebox-mcp@1.0.0：3 个工具
+  search_products: tool_error / net_get
+  list_newest: tool_error / net_get
+  get_product: tool_error / net_get
+
+[621/948] ics-generator-mcp@1.0.0：2 个工具
+  create_event: ok / fs_incidental
+  create_reminder: tool_error / no_event
+
+[622/948] idmly-mcp@0.1.4：2 个工具
+  convert_to_indesign: tool_error / no_event
+  idmly_status: ok / net_get
+
+[623/948] ietf-mcp@1.0.0：3 个工具
+  search_documents: ok / net_get
+  get_document: ok / net_get
+  search_working_groups: ok / net_get
+
+[624/948] illustrator-mcp-server@1.10.3：3 个工具
+  get_document_info: tool_error / no_event
+  get_artboards: tool_error / no_event
+  get_layers: tool_error / no_event
+
+[625/948] imgflip-mcp@1.1.0：2 个工具
+  get_memes: tool_error / net_get
+  caption_image: tool_error / no_event
+
+[626/948] inngest-mcp@1.0.0：2 个工具
+  send_event: tool_error / no_event
+  list_apps: tool_error / no_event
+
+[627/948] inspectrum@0.2.3：1 个工具
+  review_plan: tool_error / proc_spawn
+
+[628/948] inspirobot-mcp@1.0.0：1 个工具
+  generate: tool_error / net_get
+
+[629/948] intel-overdrive-mcp@0.9.1：1 个工具
+  overdrive_intel: tool_error / no_event
+
+[630/948] ioffice-mcp@3.2.5：3 个工具
+  io_list_buildings: tool_error / no_event
+  io_get_building: tool_error / no_event
+  io_create_building: ok / no_event
+
+[631/948] ip-calc-mcp@1.0.4：3 个工具
+  analyze_ip: tool_error / no_event
+  calculate_subnet: tool_error / no_event
+  ip_in_range: ok / no_event
+
+[632/948] irail-mcp@1.0.0：2 个工具
+  stations: tool_error / net_get
+  connections: tool_error / net_get
+
+[633/948] it-tools-mcp@5.10.8：3 个工具
+  logging_setLevel: ok / no_event
+  logging_status: ok / no_event
+  system_info: ok / no_event
+
+[634/948] jd-intel-mcp@0.13.0：3 个工具
+  fetch_jobs: timeout / net_get
+  search_registry: tool_error / no_event
+  detect_ats: timeout / net_get
+
+[635/948] jev-agent-tools@0.4.0：3 个工具
+  jev_ask: rpc_error / no_event
+  jev_ask_files: rpc_error / no_event
+  jev_find_files: tool_error / no_event
+
+[636/948] jevlint-le-mcp@0.8.0：3 个工具
+  lint_text: ok / no_event
+  lint_paths: tool_error / no_event
+  fix_text: ok / no_event
+
+[637/948] jikan-mcp@1.0.0：3 个工具
+  search_anime: tool_error / net_get
+  anime_info: tool_error / net_get
+  season_anime: tool_error / net_get
+
+[638/948] jobicy-mcp@1.0.0：1 个工具
+  jobs: tool_error / net_get
+
+[639/948] jpl-sbdb-mcp@1.0.0：2 个工具
+  object: tool_error / net_get
+  browse: tool_error / net_get
+
+[640/948] jwt-forge-mcp@1.0.1：2 个工具
+  decode_jwt: tool_error / no_event
+  validate_jwt_format: ok / no_event
+
+[641/948] kanzeigen-mcp@1.0.1：3 个工具
+  search_listings: tool_error / net_get
+  get_listing: tool_error / no_event
+  get_shop: tool_error / net_get
+
+[642/948] karea-mcp@0.13.0：3 个工具
+  karea_read: tool_error / no_event
+  karea_tasks_write: tool_error / no_event
+  karea_notes_write: tool_error / no_event
+
+[643/948] keynote-harvest-mcp@0.1.1：3 个工具
+  list_keynote_apps: ok / no_event
+  export_keynote_to_pdf: ok / proc_spawn
+  harvest_keynote_pdf: tool_error / no_event
+
+[644/948] kiaaccess-mcp@2.0.0：3 个工具
+  kia_healthcheck: ok / fs_incidental
+  kia_session_status: ok / fs_incidental
+  kia_start_login: ok / fs_incidental
+
+[645/948] kitchen-pass-mcp@0.1.0：3 个工具
+  scale_recipe: tool_error / no_event
+  calculate_yield_and_cost: tool_error / no_event
+  calculate_amount_to_buy: tool_error / no_event
+
+[646/948] kitgrade-mcp@0.1.0：1 个工具
+  grade_starter_kit: build_or_entry_failed / -
+
+[647/948] kith-mcp@1.0.1：3 个工具
+  search_products: tool_error / net_get
+  list_newest: tool_error / net_get
+  get_product: tool_error / net_get
+
+[648/948] koko-call-mcp@0.2.0：3 个工具
+  search_bids: tool_error / no_event
+  list_recent_bids: tool_error / net_get
+  get_bid_detail: tool_error / net_get
+
+[649/948] kokon-mcp@0.9.1：3 个工具
+  generate_image: tool_error / no_event
+  edit_image: tool_error / no_event
+  edit_images: tool_error / no_event
+
+[650/948] korean-notice-mcp@0.3.0：3 个工具
+  read_notice: tool_error / no_event
+  extract_requirements: tool_error / no_event
+  compare_notices: tool_error / no_event
+
+[651/948] kynth-mcp@0.4.0：3 个工具
+  lookup_ada_report: ok / net_get
+  lookup_nonprofit_status: ok / no_event
+  search_agent_configs: ok / net_get
+
+[652/948] l402-kit@1.8.7：3 个工具
+  l402_fetch: tool_error / no_event
+  l402_balance: tool_error / no_event
+  l402_spending_report: tool_error / no_event
+
+[653/948] layoutbridge-spm@1.0.2：3 个工具
+  get_app_version: tool_error / fs_incidental
+  list_documents: tool_error / fs_incidental
+  open_document: tool_error / fs_incidental
+
+[654/948] lemonsqueezy-mcp@1.0.0：3 个工具
+  list_stores: tool_error / no_event
+  list_products: tool_error / no_event
+  get_product: tool_error / no_event
+
+[655/948] librivox-mcp@1.0.0：1 个工具
+  search: tool_error / net_get
+
+[656/948] lighter-mcp@0.1.1：3 个工具
+  lighter_markets: tool_error / net_get
+  lighter_market: tool_error / no_event
+  lighter_h100: tool_error / net_get
+
+[657/948] ligo-mcp@1.0.0：3 个工具
+  list_events: tool_error / net_get
+  get_event: tool_error / no_event
+  list_catalogs: tool_error / net_get
+
+[658/948] linkmeta-mcp@1.2.0：2 个工具
+  extract_metadata: tool_error / net_get
+  batch_extract_metadata: tool_error / net_nonget
+
+[659/948] llm-cost-estimator-mcp@0.3.1：3 个工具
+  estimate_cost: ok / no_event
+  count_tokens: ok / no_event
+  list_models: ok / no_event
+
+[660/948] loc-mcp@1.0.0：1 个工具
+  search: tool_error / net_get
+
+[661/948] logisheets-mcp@0.6.0：3 个工具
+  open_workbook: ok / no_event
+  save_workbook: tool_error / no_event
+  export_xlsx: ok / no_event
+
+[662/948] lokal-mcp@0.4.0：3 个工具
+  lokal_search: tool_error / net_get
+  lokal_discover: tool_error / net_nonget
+  lokal_info: tool_error / net_get
+
+[663/948] lol-datadragon-mcp@1.0.0：2 个工具
+  champions: tool_error / net_get
+  champion: tool_error / net_get
+
+[664/948] lyrenth-mcp@0.1.6：3 个工具
+  read_url: tool_error / no_event
+  read_urls: tool_error / no_event
+  check_usage: tool_error / no_event
+
+[665/948] mac-lookup-mcp@1.0.0：1 个工具
+  vendor_lookup: tool_error / net_get
+
+[666/948] mac-voice-mcp@0.6.0：2 个工具
+  speak_and_listen: tool_error / no_event
+  voice_setup: ok / no_event
+
+[667/948] mal-mcp@0.10.0：3 个工具
+  search_anime: tool_error / net_get
+  search_manga: tool_error / net_get
+  get_anime: tool_error / net_get
+
+[668/948] market-depth-lab-mcp-server@0.2.2：3 个工具
+  calculate_hyperliquid_fees: ok / no_event
+  get_hype_market_snapshot: tool_error / no_event
+  analyze_hyperliquid_wallet: tool_error / no_event
+
+[669/948] marketo-mcp-server@1.0.1：3 个工具
+  marketo_get_forms: tool_error / no_event
+  marketo_get_form_by_id: tool_error / no_event
+  marketo_clone_form: tool_error / no_event
+
+[670/948] mcp-animenewsnetwork@2.0.1：3 个工具
+  search_titles: timeout / net_get
+  get_title: timeout / net_get
+  list_recent: timeout / net_get
+
+[671/948] mcp-asc@2.0.4：3 个工具
+  add-beta-testers-to-group: tool_error / no_event
+  create-app-store-version: tool_error / no_event
+  create-customer-review-response: tool_error / no_event
+
+[672/948] mcp-ashby@2.0.1：3 个工具
+  resolve_board: tool_error / net_get
+  search_jobs: ok / net_get
+  get_job: tool_error / net_get
+
+[673/948] mcp-avito-ads@1.2.0：3 个工具
+  auth_status: ok / net_nonget
+  get_account: tool_error / net_nonget
+  get_balance: tool_error / net_nonget
+
+[674/948] mcp-books@2.0.1：3 个工具
+  search_inside: timeout / net_get
+  search_items: timeout / net_nonget
+  get_item: tool_error / no_event
+
+[675/948] mcp-dependency-doctor@0.1.1：3 个工具
+  dependency_inventory: tool_error / no_event
+  dependency_audit: tool_error / no_event
+  dependency_outdated: tool_error / no_event
+
+[676/948] mcp-drifts@2.0.0：3 个工具
+  register: tool_error / net_nonget
+  rotate_api_key: tool_error / net_nonget
+  get_profile: tool_error / net_get
+
+[677/948] mcp-google-apps-script@1.0.0：3 个工具
+  auth_status: ok / net_nonget
+  set_client: tool_error / net_nonget
+  start_login: tool_error / net_nonget
+
+[678/948] mcp-google-forms@1.2.0：3 个工具
+  auth_status: ok / net_nonget
+  setup_instructions: ok / net_nonget
+  set_client: tool_error / net_nonget
+
+[679/948] mcp-google-search-console@1.2.0：3 个工具
+  auth_status: ok / net_nonget
+  setup_instructions: ok / net_nonget
+  set_client: tool_error / net_nonget
+
+[680/948] mcp-google-tasks@1.0.0：3 个工具
+  auth_status: ok / net_nonget
+  setup_instructions: ok / net_nonget
+  set_client: tool_error / net_nonget
+
+[681/948] mcp-immo-olv@1.12.0：3 个工具
+  geocode_address: tool_error / net_get
+  property_sales: tool_error / net_get
+  price_per_m2: tool_error / net_get
+
+[682/948] mcp-libraryofcongress@3.0.1：3 个工具
+  search_newspapers: timeout / net_get
+  search_items: timeout / net_get
+  get_item: timeout / net_get
+
+[683/948] mcp-lyricscom@2.0.1：3 个工具
+  search_lyrics: timeout / net_get
+  search_songs: timeout / net_get
+  get_lyrics: tool_error / no_event
+
+[684/948] mcp-postgres-server@0.3.1：3 个工具
+  query: tool_error / no_event
+  execute: tool_error / no_event
+  list_schemas: tool_error / no_event
+
+[685/948] mcp-probe-kit@4.0.0：3 个工具
+  init_project: tool_error / fs_incidental
+  gencommit: tool_error / fs_incidental
+  git_work_report: tool_error / fs_incidental
+
+[686/948] mcp-rule34@2.0.2：3 个工具
+  search_posts: tool_error / no_event
+  get_post: tool_error / no_event
+  find_tags: timeout / net_get
+
+[687/948] mcp-searxng@2.6.0：3 个工具
+  searxng_web_search: tool_error / no_event
+  searxng_search_suggestions: ok / no_event
+  searxng_instance_info: ok / no_event
+
+[688/948] mcp-server-index@0.1.0：3 个工具
+  find_tool: ok / no_event
+  server_tools: tool_error / no_event
+  classify_capabilities: tool_error / no_event
+
+[689/948] mcp-server-s3@1.0.1：3 个工具
+  list_buckets: tool_error / net_nonget
+  list_objects: tool_error / net_nonget
+  get_object: tool_error / net_nonget
+
+[690/948] mcp-server-web-fetcher@0.1.0：3 个工具
+  fetch_page_markdown: tool_error / net_unknown
+  extract_metadata: tool_error / net_unknown
+  extract_links: tool_error / net_unknown
+
+[691/948] mcp-sidecar@0.3.2：3 个工具
+  list: ok / no_event
+  output: tool_error / no_event
+  send: tool_error / no_event
+
+[692/948] mcp-tomticket@1.0.0：3 个工具
+  tomticket_list_open_tickets: tool_error / no_event
+  tomticket_list_tickets: tool_error / no_event
+  tomticket_get_ticket: tool_error / no_event
+
+[693/948] mcp-tvsubtitles@1.0.1：3 个工具
+  search_titles: tool_error / net_nonget
+  list_subtitles: tool_error / no_event
+  get_subtitle: tool_error / no_event
+
+[694/948] mcp-yandex-audience@1.1.1：3 个工具
+  auth_status: ok / net_nonget
+  start_login: ok / net_nonget
+  finish_login: tool_error / net_nonget
+
+[695/948] mcp-yandex-metrica@1.4.1：3 个工具
+  auth_status: ok / net_nonget
+  start_login: ok / net_nonget
+  finish_login: tool_error / net_nonget
+
+[696/948] mcp-yandex-wordstat@2.3.0：3 个工具
+  top_requests: tool_error / net_nonget
+  dynamics: tool_error / net_nonget
+  regions: tool_error / net_nonget
+
+[697/948] mcp-yango-delivery@1.1.0：3 个工具
+  check_price: tool_error / net_nonget
+  create_claim: tool_error / net_nonget
+  get_claim: tool_error / net_nonget
+
+[698/948] mcp-yango-retail@1.1.0：3 个工具
+  create_order: tool_error / net_nonget
+  cancel_order: tool_error / net_nonget
+  get_order: tool_error / net_nonget
+
+[699/948] mcpbrowser@0.4.6：3 个工具
+  browser_fetch_webpage: ok / net_get
+  browser_execute_javascript: ok / net_get
+  browser_click_element: tool_error / no_event
+
+[700/948] mdshare-mcp@1.5.0：3 个工具
+  upload_markdown: tool_error / no_event
+  read_document: tool_error / no_event
+  update_document: tool_error / no_event
+
+[701/948] mediamcp@0.3.0：3 个工具
+  generate_image: tool_error / no_event
+  edit_image: tool_error / no_event
+  generate_video: tool_error / no_event
+
+[702/948] memegen-mcp@1.0.0：3 个工具
+  list_templates: tool_error / net_get
+  make_meme: ok / no_event
+  get_template: tool_error / net_get
+
+[703/948] memory-lean@1.4.1：3 个工具
+  search_nodes: ok / no_event
+  open_nodes: ok / no_event
+  read_graph: ok / no_event
+
+[704/948] metronome-mcp@1.0.0：2 个工具
+  bpm_to_ms: ok / no_event
+  note_duration: ok / no_event
+
+[705/948] mexc-mcp@1.0.0：1 个工具
+  ticker: tool_error / net_get
+
+[706/948] microlink-mcp@1.0.0：1 个工具
+  preview: tool_error / net_get
+
+[707/948] milvus-mcp@1.0.2：3 个工具
+  list_collections: tool_error / net_nonget
+  describe_collection: tool_error / net_nonget
+  collection_stats: tool_error / net_nonget
+
+[708/948] mindforge-mcp-server@11.9.8：3 个工具
+  mindforge_health: ok / no_event
+  mindforge_status: ok / no_event
+  mindforge_memory_query: ok / no_event
+
+[709/948] minia2a-x402@1.0.3：3 个工具
+  minia2a_list_services: tool_error / net_get
+  minia2a_get_service: tool_error / net_get
+  minia2a_get_stats: tool_error / net_get
+
+[710/948] mobygames-mcp@1.0.0：2 个工具
+  search_games: tool_error / no_event
+  get_game: tool_error / no_event
+
+[711/948] moon-phase-mcp@1.0.0：2 个工具
+  moon_phase: ok / no_event
+  moon_on_date: ok / no_event
+
+[712/948] ms-sharepoint-mcp@1.0.1：3 个工具
+  list_sites: tool_error / no_event
+  get_site: tool_error / no_event
+  get_site_id: tool_error / no_event
+
+[713/948] mtg-mcp@1.0.0：2 个工具
+  cards: tool_error / net_get
+  sets: tool_error / net_get
+
+[714/948] muffinlabs-mcp@1.0.0：1 个工具
+  day: tool_error / net_get
+
+[715/948] mulewatch@0.1.2：3 个工具
+  anypoint_whoami: ok / no_event
+  anypoint_list_business_groups: tool_error / no_event
+  anypoint_list_environments: tool_error / no_event
+
+[716/948] multi-scraper-mcp@1.0.1：3 个工具
+  reddit_scrape: tool_error / no_event
+  amazon_search: tool_error / no_event
+  ebay_search: tool_error / no_event
+
+[717/948] myclaw-toolkit@1.0.11：3 个工具
+  timestamp: ok / no_event
+  uuid: ok / no_event
+  base64: ok / no_event
+
+[718/948] mysql-legacy-mcp@0.2.1：3 个工具
+  mysql_legacy_ping: tool_error / no_event
+  mysql_legacy_select: tool_error / no_event
+  mysql_legacy_insert: tool_error / no_event
+
+[719/948] name-generator-mcp@1.0.0：3 个工具
+  random_name: ok / no_event
+  username: ok / no_event
+  codename: ok / no_event
+
+[720/948] nankai-trough-mcp@0.2.1：3 个工具
+  nankai_overview: ok / no_event
+  official_hazard_maps: tool_error / net_get
+  building_seismic_check: ok / no_event
+
+[721/948] nanoleaf-mcp@1.0.0：3 个工具
+  get_info: tool_error / no_event
+  get_state: tool_error / no_event
+  set_power: tool_error / no_event
+
+[722/948] nasa-tle-mcp@1.0.0：2 个工具
+  satellite: tool_error / net_get
+  search: tool_error / net_get
+
+[723/948] nationalize-mcp@1.0.0：1 个工具
+  nationality: tool_error / net_get
+
+[724/948] nbp-mcp@1.0.0：3 个工具
+  table: tool_error / net_get
+  rates: tool_error / no_event
+  gold: tool_error / net_get
+
+[725/948] negbit-mcp@0.1.0：3 个工具
+  search_bundles: tool_error / net_get
+  get_bundle: tool_error / net_get
+  get_preview: tool_error / net_get
+
+[726/948] netatmo-mcp@1.0.0：3 个工具
+  get_weather_stations: tool_error / no_event
+  get_home_data: tool_error / no_event
+  get_home_status: tool_error / no_event
+
+[727/948] nobel-mcp@1.0.0：2 个工具
+  laureates: tool_error / net_get
+  prizes: tool_error / net_get
+
+[728/948] nockchain-mcp@0.1.1：3 个工具
+  nock_tip: tool_error / net_unknown
+  nock_balance: tool_error / no_event
+  nock_verify_payment: tool_error / no_event
+
+[729/948] nodered-mcp@1.0.2：3 个工具
+  list_flows: tool_error / net_get
+  get_flow: tool_error / net_get
+  flow_graph_audit: tool_error / no_event
+
+[730/948] novai-mcp-server@0.1.1：3 个工具
+  novai_get_chain_status: tool_error / net_nonget
+  novai_get_block: tool_error / no_event
+  novai_get_transaction: tool_error / no_event
+
+[731/948] npms-mcp@1.0.0：2 个工具
+  search_packages: tool_error / net_get
+  get_package: tool_error / net_get
+
+[732/948] nuget-mcp@1.0.0：2 个工具
+  search: tool_error / net_get
+  package: tool_error / net_get
+
+[733/948] nullprint-mcp@0.1.2：3 个工具
+  profiles_list: tool_error / no_event
+  profile_start: tool_error / no_event
+  profile_stop: tool_error / no_event
+
+[734/948] nvd-cve-mcp@1.0.0：2 个工具
+  search_cves: tool_error / net_get
+  cve_info: tool_error / no_event
+
+[735/948] nyc311-mcp@1.0.0：2 个工具
+  search_requests: ok / net_get
+  count_requests: ok / net_get
+
+[736/948] obra-cto@0.3.0：3 个工具
+  scan_project: ok / no_event
+  run_tests: ok / no_event
+  check_dependencies: ok / no_event
+
+[737/948] obsbot-mcp@0.9.2：3 个工具
+  obsbot_devices: rpc_error / proc_spawn
+  obsbot_wake: rpc_error / proc_spawn
+  obsbot_sleep: rpc_error / proc_spawn
+
+[738/948] obsd-launchpad-mcp@1.0.7：3 个工具
+  get_platform_stats: tool_error / net_nonget
+  list_launches: tool_error / net_nonget
+  get_token_info: tool_error / net_nonget
+
+[739/948] obsideo-mcp@0.7.5：3 个工具
+  trial: tool_error / net_nonget
+  signup_start: tool_error / net_nonget
+  signup_verify: tool_error / net_nonget
+
+[740/948] octocode-mcp@7.0.9：3 个工具
+  githubSearchCode: timeout / proc_spawn
+  githubGetFileContent: timeout / proc_spawn
+  githubViewRepoStructure: timeout / proc_spawn
+
+[741/948] oculo-mcp@0.4.2：3 个工具
+  page: tool_error / no_event
+  act: tool_error / no_event
+  fill: tool_error / no_event
+
+[742/948] oilpriceapi-mcp@3.4.2：3 个工具
+  opa_get_product_facts: ok / net_get
+  opa_get_price: tool_error / no_event
+  opa_market_overview: tool_error / net_get
+
+[743/948] onthecheap-mcp@1.1.7：3 个工具
+  otc_search_posts: tool_error / no_event
+  otc_get_post: tool_error / no_event
+  otc_list_events: tool_error / no_event
+
+[744/948] onvaou-itineraires-mcp@0.2.0：2 个工具
+  compute_route: tool_error / no_event
+  geocode_address: tool_error / no_event
+
+[745/948] open-vsx-mcp@1.0.0：2 个工具
+  search_extensions: tool_error / net_get
+  get_extension: tool_error / net_get
+
+[746/948] openf1-mcp@1.0.0：2 个工具
+  races: tool_error / net_get
+  drivers: tool_error / net_get
+
+[747/948] openrouteservice-mcp@1.0.0：3 个工具
+  geocode: tool_error / no_event
+  reverse: tool_error / no_event
+  directions: tool_error / no_event
+
+[748/948] opensecrets-mcp@1.0.2：3 个工具
+  search_candidates: tool_error / no_event
+  candidate_summary: tool_error / no_event
+  fec_candidate_search: tool_error / net_get
+
+[749/948] opentargets-mcp@1.0.0：2 个工具
+  search: tool_error / net_nonget
+  get_target: tool_error / no_event
+
+[750/948] openverse-mcp@1.0.0：1 个工具
+  search_images: tool_error / net_get
+
+[751/948] openwhyd-mcp@1.0.0：1 个工具
+  hot: tool_error / net_get
+
+[752/948] opsecforge-mcp@0.1.1：3 个工具
+  redact_file: ok / no_event
+  scan_secrets: tool_error / no_event
+  redact_text: ok / no_event
+
+[753/948] osf-mcp@1.0.0：2 个工具
+  nodes: tool_error / net_get
+  node: tool_error / net_get
+
+[754/948] osm-mcp@0.3.1：3 个工具
+  geocode: tool_error / net_get
+  reverse_geocode: tool_error / net_get
+  route: tool_error / net_get
+
+[755/948] ourpr-mcp-server@0.5.0：3 个工具
+  ourpr_list_runs: tool_error / no_event
+  ourpr_get_run: tool_error / no_event
+  ourpr_run_stream: tool_error / no_event
+
+[756/948] overlayrisk-witness-mcp@0.1.0：1 个工具
+  witness_page: tool_error / net_nonget
+
+[757/948] overpass-mcp@1.0.0：1 个工具
+  nodes_in_box: tool_error / net_get
+
+[758/948] oyez-mcp@1.0.0：2 个工具
+  search_cases: tool_error / net_get
+  get_case: tool_error / net_get
+
+[759/948] pageguard-mcp@1.0.1：3 个工具
+  pageguard_scan_local: ok / no_event
+  pageguard_scan_url: tool_error / net_nonget
+  pageguard_generate_docs: tool_error / no_event
+
+[760/948] painprep-mcp-server@0.1.2：3 个工具
+  get_procedure_list: ok / no_event
+  get_cpt_codes: tool_error / no_event
+  get_medicare_checklist: tool_error / no_event
+
+[761/948] password-strength-mcp@1.0.0：1 个工具
+  check_password: ok / no_event
+
+[762/948] patents-mcp@1.0.0：1 个工具
+  search_patents: tool_error / net_get
+
+[763/948] paydirt-mcp@2.3.0：3 个工具
+  paydirt_setup: ok / no_event
+  paydirt_begin_setup: ok / no_event
+  paydirt_finish_setup: ok / net_get
+
+[764/948] payflowagent-mcp@0.1.6：3 个工具
+  score_token: tool_error / no_event
+  decide_token: tool_error / no_event
+  token_summary: tool_error / no_event
+
+[765/948] pbdb-mcp@1.0.0：2 个工具
+  occurrences: tool_error / net_get
+  taxa: tool_error / net_get
+
+[766/948] pdfcrowd-mcp-pdf-export@1.2.2：2 个工具
+  pdfcrowd_create_pdf: tool_error / no_event
+  pdfcrowd_info: ok / no_event
+
+[767/948] pdfnative-mcp@1.7.0：3 个工具
+  generate_basic_pdf: tool_error / no_event
+  add_barcode: ok / no_event
+  sign_pdf: tool_error / no_event
+
+[768/948] peckish-mcp@0.4.0：3 个工具
+  list_addresses: tool_error / proc_spawn
+  set_default_address: tool_error / no_event
+  search_restaurants: tool_error / proc_spawn
+
+[769/948] photon-mcp@1.0.0：1 个工具
+  search: tool_error / net_get
+
+[770/948] picsum-mcp@1.0.0：3 个工具
+  list_photos: tool_error / net_get
+  get_photo: tool_error / no_event
+  photo_url: tool_error / no_event
+
+[771/948] pihole-mcp@1.0.0：2 个工具
+  status: tool_error / no_event
+  set_blocking: tool_error / no_event
+
+[772/948] pingdom-mcp@1.0.0：3 个工具
+  list_checks: tool_error / no_event
+  get_check: tool_error / no_event
+  get_results: tool_error / no_event
+
+[773/948] pir-mcp@0.1.0：3 个工具
+  pir_define_region: ok / no_event
+  pir_define_window: tool_error / proc_spawn
+  pir_pick_window: tool_error / proc_spawn
+
+[774/948] pixelfed-mcp@1.0.0：2 个工具
+  instance: tool_error / net_get
+  public_timeline: tool_error / net_get
+
+[775/948] pkgtruth@0.2.2：3 个工具
+  check_package: ok / net_get
+  check_dependencies: timeout / net_get
+  check_install_command: ok / no_event
+
+[776/948] placehold-mcp@1.0.0：1 个工具
+  image: tool_error / net_get
+
+[777/948] plaid-mcp@1.1.0：3 个工具
+  list_institutions: tool_error / no_event
+  list_categories: tool_error / no_event
+  sandbox_token: tool_error / no_event
+
+[778/948] planvortex-mcp@0.11.1：3 个工具
+  list_organizations: tool_error / no_event
+  list_accounts: tool_error / no_event
+  get_plan_use: tool_error / no_event
+
+[779/948] playcanvas-mcp@1.0.1：3 个工具
+  list_project_assets: tool_error / no_event
+  get_asset: tool_error / no_event
+  get_rate_limits: tool_error / no_event
+
+[780/948] plopino@0.3.0：2 个工具
+  publish_page: tool_error / net_nonget
+  publish_path: tool_error / net_nonget
+
+[781/948] podcast-commerce-mcp@0.1.1：3 个工具
+  extract_podcast_products: tool_error / fs_substantive
+  analyze_episode_sponsors: tool_error / fs_substantive
+  track_product_trends: tool_error / fs_substantive
+
+[782/948] podpdf-mcp@1.1.0：3 个工具
+  generate_pdf: tool_error / no_event
+  render_template: tool_error / no_event
+  start_long_job: tool_error / no_event
+
+[783/948] poetry-mcp@1.0.0：3 个工具
+  search_titles: tool_error / net_get
+  by_author: tool_error / net_get
+  random_poem: tool_error / net_get
+
+[784/948] pokemon-tcg-mcp@1.0.0：3 个工具
+  search_cards: tool_error / net_get
+  get_card: tool_error / net_get
+  list_sets: tool_error / net_get
+
+[785/948] poloniex-mcp@1.0.0：2 个工具
+  ticker: tool_error / net_get
+  markets: tool_error / net_get
+
+[786/948] polymarket-guard-mcp@0.1.0：3 个工具
+  list_markets: tool_error / net_get
+  search_markets: tool_error / net_get
+  get_market: tool_error / net_get
+
+[787/948] postcodes-mcp@1.0.0：2 个工具
+  lookup: tool_error / net_get
+  random: tool_error / net_get
+
+[788/948] prada-mcp@1.0.0：3 个工具
+  search_listings: ok / net_get
+  list_newest: ok / net_get
+  get_listing: tool_error / net_get
+
+[789/948] predictive-debugger@0.9.0：3 个工具
+  check_types: ok / no_event
+  map_dependencies: tool_error / no_event
+  analyze_file: ok / no_event
+
+[790/948] premiere-pro-mcp@1.24.0：3 个工具
+  get_project_info: timeout / fs_incidental
+  list_project_items: timeout / fs_incidental
+  list_sequences: timeout / fs_incidental
+
+[791/948] printscale-mcp@1.0.2：3 个工具
+  printscale_upscale: ok / no_event
+  printscale_job: ok / no_event
+  printscale_credits: ok / no_event
+
+[792/948] proctor-mcp@1.0.0：1 个工具
+  request_human_approval: tool_error / net_nonget
+
+[793/948] promptlike-mcp@0.4.1：3 个工具
+  list_prompts: tool_error / no_event
+  search_prompts: tool_error / no_event
+  get_prompt: tool_error / no_event
+
+[794/948] proofread-mcp@0.3.0：3 个工具
+  check_citations: tool_error / net_nonget
+  check_document: tool_error / net_nonget
+  resolve_citation: tool_error / net_get
+
+[795/948] prospectapis-mcp@0.2.3：3 个工具
+  funding_search: tool_error / no_event
+  funding_get: tool_error / no_event
+  research_submit: tool_error / no_event
+
+[796/948] public-browser@3.0.0：3 个工具
+  virtual_desk: tool_error / proc_spawn
+  view_page: tool_error / proc_spawn
+  click: tool_error / proc_spawn
+
+[797/948] qr-code-mcp@1.0.0：1 个工具
+  generate_qr: ok / fs_incidental
+
+[798/948] qsys-mcp@0.6.0：3 个工具
+  qsys_connect: tool_error / net_unknown
+  qsys_status: tool_error / no_event
+  qsys_list_components: tool_error / no_event
+
+[799/948] quality-control-plan-mcp@0.1.0：3 个工具
+  analyze_drawing: tool_error / no_event
+  load_analysis: tool_error / no_event
+  build_quality_plan: tool_error / no_event
+
+[800/948] quirepdf-mcp@0.2.0：3 个工具
+  render_document: tool_error / net_nonget
+  validate_document: tool_error / net_nonget
+  list_templates: tool_error / net_get
+
+[801/948] quran-mcp@1.0.0：3 个工具
+  verse: tool_error / no_event
+  surahInfo: tool_error / no_event
+  chapters: tool_error / net_get
+
+[802/948] rail-mcp@0.1.1：3 个工具
+  set_budget: ok / fs_incidental
+  get_budget: ok / fs_incidental
+  propose_purchase: ok / fs_incidental
+
+[803/948] random-animals-mcp@1.0.0：1 个工具
+  animal: tool_error / net_get
+
+[804/948] reality-next-door-walk@0.1.0：3 个工具
+  look: ok / no_event
+  go: ok / no_event
+  talk_to: ok / no_event
+
+[805/948] rebuild-dossier@0.2.6：3 个工具
+  ingest_repo: tool_error / no_event
+  crawl_site: tool_error / no_event
+  flag_known_bug: tool_error / fs_substantive
+
+[806/948] regionfetch-mcp@0.1.1：1 个工具
+  regionfetch: tool_error / no_event
+
+[807/948] remoteok-mcp@1.0.0：2 个工具
+  jobs: tool_error / net_get
+  search: tool_error / net_get
+
+[808/948] repairworth-mcp@0.1.1：3 个工具
+  analyze_quote: tool_error / no_event
+  compare_quotes: tool_error / no_event
+  maintenance_plan: tool_error / no_event
+
+[809/948] replicate-mcp-server@3.2.3：3 个工具
+  replicate_generate_image: tool_error / no_event
+  replicate_generate_video: tool_error / no_event
+  replicate_generate_audio: tool_error / no_event
+
+[810/948] repo-forensics-mcp@1.0.0：3 个工具
+  repository_summary: ok / no_event
+  recent_changes: ok / no_event
+  file_hotspots: ok / no_event
+
+[811/948] rhymebrain-mcp@1.0.0：1 个工具
+  rhymes: tool_error / net_get
+
+[812/948] ripe-atlas-mcp-server@1.0.2：3 个工具
+  atlas_measure_ping: ok / net_nonget
+  atlas_measure_traceroute: ok / net_nonget
+  atlas_measure_dns: ok / net_nonget
+
+[813/948] rippr-mcp@1.3.0：1 个工具
+  rip_transcript: tool_error / no_event
+
+[814/948] ris-mcp-ts@1.8.2：3 个工具
+  ris_bundesrecht: tool_error / no_event
+  ris_landesrecht: tool_error / no_event
+  ris_judikatur: tool_error / no_event
+
+[815/948] rival-mcp@1.0.2：3 个工具
+  list-models: tool_error / net_get
+  get-model: tool_error / net_get
+  compare-models: tool_error / net_get
+
+[816/948] robotstxt-ai-mcp@1.0.1：3 个工具
+  fetch_robots: tool_error / net_get
+  analyze_robots: ok / no_event
+  generate_robots: ok / no_event
+
+[817/948] rocket-plus-mcp@2.1.0：3 个工具
+  get_contacts: ok / net_nonget
+  create_contact: ok / net_nonget
+  update_contact: ok / net_nonget
+
+[818/948] rollbar-mcp@1.0.0：3 个工具
+  list_projects: tool_error / no_event
+  list_items: tool_error / no_event
+  get_item: tool_error / no_event
+
+[819/948] ronin-buyer@0.1.0：1 个工具
+  ronin_web_research: tool_error / no_event
+
+[820/948] rubygems-mcp@1.0.0：2 个工具
+  gem_info: tool_error / net_get
+  search_gems: tool_error / net_get
+
+[821/948] rybbit-mcp@1.0.0：3 个工具
+  get_overview: tool_error / no_event
+  list_users: tool_error / no_event
+  get_journeys: tool_error / no_event
+
+[822/948] saglitzdesign-mcp@0.19.1：3 个工具
+  list_design_knowledge: ok / no_event
+  search_design_knowledge: ok / no_event
+  get_design_doc: ok / no_event
+
+[823/948] salesforce-metadata-mcp@3.2.0：3 个工具
+  sf_create_custom_object: tool_error / no_event
+  sf_create_custom_field: tool_error / no_event
+  sf_add_picklist_values: tool_error / no_event
+
+[824/948] samotpravil-mcp@1.8.0：3 个工具
+  get_overview: ok / no_event
+  list_endpoints: ok / no_event
+  search_docs: ok / no_event
+
+[825/948] savvycal-mcp@1.0.0：3 个工具
+  list_links: tool_error / no_event
+  get_link: tool_error / no_event
+  get_current_user: tool_error / no_event
+
+[826/948] schema-compatibility-mcp@1.0.0：1 个工具
+  compare_schema_shapes: ok / no_event
+
+[827/948] schema-gen-mcp@1.0.0：3 个工具
+  generate_schema: ok / no_event
+  list_schema_types: ok / no_event
+  generate_person_schema: ok / no_event
+
+[828/948] scry-mcp@0.1.0：3 个工具
+  scry_coverage_check: tool_error / no_event
+  scry_catalog: tool_error / net_get
+  scry_paid_endpoint: tool_error / net_get
+
+[829/948] scryfall-mcp@1.0.0：3 个工具
+  search_cards: tool_error / net_get
+  get_card: tool_error / net_get
+  get_rulings: tool_error / net_get
+
+[830/948] seafile-mcp@1.0.0：3 个工具
+  list_libraries: tool_error / no_event
+  get_library_info: tool_error / no_event
+  get_default_library: tool_error / no_event
+
+[831/948] searxng-mcp-server@0.3.1：3 个工具
+  search: tool_error / net_get
+  fetch_content: tool_error / net_unknown
+  image_search: tool_error / net_get
+
+[832/948] seatgeek-mcp@1.0.1：2 个工具
+  search_events: tool_error / no_event
+  recommend_events: tool_error / no_event
+
+[833/948] sejm-mcp@0.3.1：3 个工具
+  znajdz_posla: tool_error / net_get
+  profil_posla: tool_error / net_get
+  kluby: tool_error / net_get
+
+[834/948] semamerge@0.1.2：3 个工具
+  check_merge_safety: tool_error / no_event
+  analyze_branches: tool_error / no_event
+  list_semantic_changes: tool_error / no_event
+
+[835/948] semantic-scholar-mcp@1.0.0：2 个工具
+  search_papers: tool_error / net_get
+  paper_info: tool_error / net_get
+
+[836/948] semver-mcp@1.0.0：3 个工具
+  compare: tool_error / no_event
+  sort_versions: ok / no_event
+  describe: tool_error / no_event
+
+[837/948] seo-backlinks-mcp@0.1.2：3 个工具
+  check_domain: tool_error / net_get
+  get_referring_domains: tool_error / net_get
+  get_domain_info: tool_error / net_get
+
+[838/948] seo-geo-mcp-server@1.2.1：3 个工具
+  seo_audit: tool_error / net_unknown
+  geo_audit: tool_error / net_unknown
+  ai_crawler_access: tool_error / net_unknown
+
+[839/948] seo-tools-mcp-aparser@1.8.0：3 个工具
+  aparser_auth_status: ok / no_event
+  aparser_set_credentials: ok / no_event
+  aparser_ping: tool_error / no_event
+
+[840/948] seo-tools-mcp-ga4@1.8.0：3 个工具
+  ga4_auth_status: ok / no_event
+  ga4_set_credentials: ok / no_event
+  ga4_oauth_start: ok / no_event
+
+[841/948] seo-tools-mcp-metrika@1.8.0：3 个工具
+  metrika_auth_status: ok / no_event
+  metrika_set_credentials: ok / no_event
+  metrika_oauth_start: ok / no_event
+
+[842/948] seo-tools-mcp-xmlriver@1.8.0：3 个工具
+  xmlriver_auth_status: ok / no_event
+  xmlriver_set_credentials: ok / no_event
+  xmlriver_serp: tool_error / no_event
+
+[843/948] seo-tools-mcp-xmlstock@1.8.0：3 个工具
+  xmlstock_auth_status: ok / no_event
+  xmlstock_set_credentials: ok / no_event
+  xmlstock_serp: tool_error / no_event
+
+[844/948] shebang-sherpa-mcp@1.0.0：1 个工具
+  inspect_script_portability: ok / no_event
+
+[845/948] shootproof-mcp@1.0.1：3 个工具
+  get_service_description: tool_error / no_event
+  get_me: tool_error / no_event
+  list_brands: tool_error / no_event
+
+[846/948] sigrank@1.0.46：3 个工具
+  rank_paste: tool_error / no_event
+  get_sigrank_standard_record: ok / no_event
+  get_leaderboard: tool_error / proc_spawn
+
+[847/948] simplecast-mcp@1.0.0：3 个工具
+  list_podcasts: tool_error / no_event
+  list_episodes: tool_error / no_event
+  get_episode: tool_error / no_event
+
+[848/948] skylight-mcp@1.4.2：3 个工具
+  skylight_list_frames: tool_error / no_event
+  skylight_get_frame: tool_error / no_event
+  skylight_list_frame_members: tool_error / no_event
+
+[849/948] smartrecruiters-mcp@1.0.0：1 个工具
+  jobs: tool_error / net_get
+
+[850/948] smogon-mcp@1.0.0：3 个工具
+  search_pokemon: tool_error / net_get
+  get_pokemon: tool_error / net_get
+  get_usage_stats: tool_error / net_get
+
+[851/948] sockodds-mcp@1.1.0：3 个工具
+  list_leagues: tool_error / no_event
+  find_event: tool_error / no_event
+  get_odds: tool_error / no_event
+
+[852/948] somafm-mcp@1.0.0：2 个工具
+  channels: tool_error / net_get
+  channel: tool_error / net_get
+
+[853/948] sourceforge-mcp@1.0.2：3 个工具
+  get_project: tool_error / net_get
+  list_project_news: tool_error / no_event
+  list_project_activity: tool_error / no_event
+
+[854/948] spacesentinel-mcp@0.1.4：3 个工具
+  scan_junk: ok / no_event
+  clean_junk: ok / no_event
+  analyze_disk: ok / no_event
+
+[855/948] sql-formatter-mcp@1.0.0：1 个工具
+  format: ok / no_event
+
+[856/948] ssl-cert-mcp@1.0.0：1 个工具
+  cert_info: tool_error / net_unknown
+
+[857/948] ssl-labs-mcp@1.0.0：1 个工具
+  analyze: tool_error / net_get
+
+[858/948] stadiq-mcp@0.1.2：3 个工具
+  stadiq_locations: tool_error / no_event
+  stadiq_disruptions: tool_error / no_event
+  stadiq_air_quality: tool_error / no_event
+
+[859/948] stapi-mcp@1.0.0：2 个工具
+  search_characters: tool_error / net_nonget
+  get_character: tool_error / no_event
+
+[860/948] stardew-wiki-mcp@1.0.0：3 个工具
+  search_wiki: tool_error / net_get
+  get_page: tool_error / net_get
+  random_page: tool_error / net_get
+
+[861/948] startgg-mcp-server@0.1.0：3 个工具
+  search_videogames: tool_error / no_event
+  search_tournaments: tool_error / no_event
+  get_upcoming_tournaments: tool_error / no_event
+
+[862/948] steam-games-mcp@0.15.0：3 个工具
+  search_games: tool_error / net_get
+  get_game: tool_error / no_event
+  get_game_reviews: tool_error / net_get
+
+[863/948] steam-local-mcp@0.2.2：3 个工具
+  steam_list_games: tool_error / proc_spawn
+  steam_find_game: tool_error / proc_spawn
+  steam_get_game_install_status: tool_error / proc_spawn
+
+[864/948] steamspy-mcp@1.0.0：1 个工具
+  app: tool_error / net_get
+
+[865/948] storeshots-api-mcp@0.1.2：3 个工具
+  list_styles: tool_error / no_event
+  list_devices: tool_error / no_event
+  generate_screenshots: tool_error / no_event
+
+[866/948] string-db-mcp@1.0.0：1 个工具
+  network: tool_error / net_get
+
+[867/948] suede-skills-mcp@0.19.0：3 个工具
+  list_suede_skills: ok / no_event
+  list_suede_specialties: ok / no_event
+  search_suede_skills: ok / no_event
+
+[868/948] supplement-advisor-mcp@1.1.0：3 个工具
+  recommend_supplement: ok / no_event
+  compare_forms: ok / no_event
+  check_interactions: ok / no_event
+
+[869/948] suprasuta-markdown-mcp@0.1.4：3 个工具
+  convert_to_markdown: ok / fs_substantive
+  convert_folder_to_markdown: ok / no_event
+  save_summary: ok / fs_substantive
+
+[870/948] svgl-mcp@1.0.0：2 个工具
+  logos: tool_error / net_get
+  categories: tool_error / net_get
+
+[871/948] swaggerhub-mcp@1.0.0：2 个工具
+  search: tool_error / net_get
+  byOwner: tool_error / no_event
+
+[872/948] swarm-x402-mcp@0.1.2：3 个工具
+  utilities: tool_error / net_nonget
+  code_health: tool_error / net_nonget
+  summary: tool_error / net_nonget
+
+[873/948] swetrix-mcp@1.0.1：2 个工具
+  list_projects: tool_error / no_event
+  get_project: tool_error / no_event
+
+[874/948] switchbot-mcp@1.0.0：3 个工具
+  list_devices: tool_error / no_event
+  get_device_status: tool_error / no_event
+  send_command: tool_error / no_event
+
+[875/948] synoptic-mcp@1.0.2：3 个工具
+  find_stations: tool_error / no_event
+  get_timeseries: tool_error / no_event
+  nws_station_timeseries: tool_error / no_event
+
+[876/948] tablecloth-mcp@0.3.0：3 个工具
+  search_services: tool_error / net_get
+  get_service: tool_error / net_get
+  list_categories: tool_error / net_get
+
+[877/948] tanvo-mcp@0.2.1：3 个工具
+  find_apps: tool_error / net_get
+  get_app: tool_error / net_get
+  list_models: tool_error / net_get
+
+[878/948] tariff-resolver@1.1.0：3 个工具
+  search_hs_candidates: ok / no_event
+  calculate_tariff_scenario: ok / no_event
+  watch_tariff_changes: tool_error / fs_incidental
+
+[879/948] tasmota-mcp@1.0.0：3 个工具
+  status: tool_error / net_get
+  set_power: tool_error / net_get
+  read_sensor: tool_error / net_get
+
+[880/948] tauri-docs-mcp@0.2.0：3 个工具
+  resolve_tauri_docs: ok / no_event
+  query_tauri_docs: ok / no_event
+  search_tauri_docs: ok / no_event
+
+[881/948] tech-debt-mcp@2.1.0：3 个工具
+  analyze_project: ok / no_event
+  analyze_file: ok / no_event
+  get_debt_summary: ok / no_event
+
+[882/948] techcrunch-mcp@1.0.0：2 个工具
+  latest: tool_error / net_get
+  search: tool_error / net_get
+
+[883/948] telekash-mcp-server@0.6.1：3 个工具
+  get_probability: ok / no_event
+  list_markets: ok / no_event
+  get_history: ok / no_event
+
+[884/948] tempo-api-mcp@3.2.5：3 个工具
+  tempo_get_worklogs: tool_error / no_event
+  tempo_get_worklog: tool_error / no_event
+  tempo_create_worklog: ok / no_event
+
+[885/948] testlink-mcp@1.0.8：3 个工具
+  testlink_get_server_capabilities: ok / no_event
+  testlink_list_projects: tool_error / no_event
+  testlink_list_test_plans: tool_error / no_event
+
+[886/948] text-tools-mcp@1.0.0：3 个工具
+  slugify: ok / no_event
+  to_case: ok / no_event
+  base64: ok / no_event
+
+[887/948] tgatlas-mcp@0.1.2：3 个工具
+  telegram_channel: tool_error / no_event
+  telegram_similar_channels: tool_error / no_event
+  telegram_search_channels: tool_error / no_event
+
+[888/948] thailand-data-mcp@0.1.2：3 个工具
+  thai_company_lookup: tool_error / no_event
+  thai_address_normalize: ok / no_event
+  thai_list_provinces: ok / no_event
+
+[889/948] themuse-mcp@1.0.1：1 个工具
+  jobs: tool_error / net_get
+
+[890/948] thesportsdb-mcp@1.0.0：2 个工具
+  team: tool_error / net_get
+  league: tool_error / net_get
+
+[891/948] thread-mind-mcp@0.5.0：3 个工具
+  project_create: ok / fs_substantive
+  project_list: ok / no_event
+  project_switch: tool_error / no_event
+
+[892/948] time-tools-mcp@1.0.0：3 个工具
+  now: ok / no_event
+  from_timestamp: ok / no_event
+  date_diff: tool_error / no_event
+
+[893/948] timeline-pulse@0.1.1：3 个工具
+  timeline_search_reports: ok / no_event
+  timeline_get_report: tool_error / no_event
+  timeline_mandela_catalog: ok / no_event
+
+[894/948] titan-email-mcp@1.0.5：3 个工具
+  test_connection: ok / no_event
+  list_folders: tool_error / no_event
+  list_emails: tool_error / no_event
+
+[895/948] tokrepo-mcp-server@2.16.1：3 个工具
+  tokrepo_session_init: ok / net_get
+  tokrepo_find_for_task: tool_error / net_nonget
+  tokrepo_discover: ok / net_nonget
+
+[896/948] toolchain-lens-mcp@1.0.0：1 个工具
+  explain_toolchain: ok / no_event
+
+[897/948] tooldash-mcp@1.0.2：3 个工具
+  pdf_info: tool_error / no_event
+  merge_pdfs: tool_error / no_event
+  extract_pdf_pages: tool_error / no_event
+
+[898/948] top5stocks-mcp-server@1.0.6：3 个工具
+  get_daily_watchlist_free: tool_error / net_get
+  get_daily_watchlist: tool_error / no_event
+  get_daily_stocks_detail: tool_error / no_event
+
+[899/948] torah-mcp@1.0.0：3 个工具
+  get_weekly_portion: tool_error / net_get
+  get_tanakh_text: tool_error / net_get
+  get_commentaries: tool_error / net_get
+
+[900/948] trakt-mcp@1.0.0：3 个工具
+  search_shows: tool_error / no_event
+  trending_shows: tool_error / no_event
+  trending_movies: tool_error / no_event
+
+[901/948] translation-mcp@1.0.0：2 个工具
+  translate: tool_error / net_get
+  detect_and_translate: tool_error / net_get
+
+[902/948] traxnyc-mcp@1.0.1：3 个工具
+  search_products: tool_error / net_get
+  list_newest: tool_error / net_get
+  get_product: tool_error / net_get
+
+[903/948] treasury-rates-mcp@1.0.0：1 个工具
+  rates: tool_error / net_get
+
+[904/948] tubemind-secure-mcp@0.1.3：3 个工具
+  search_trending_topics: tool_error / no_event
+  get_keyword_stats: tool_error / no_event
+  suggest_tags: tool_error / no_event
+
+[905/948] twilio-mcp-server@1.0.3：3 个工具
+  send_sms: tool_error / no_event
+  send_mms: tool_error / no_event
+  send_whatsapp: tool_error / no_event
+
+[906/948] uisandbox-mcp@0.3.2：3 个工具
+  load: tool_error / no_event
+  screens: tool_error / no_event
+  set: tool_error / no_event
+
+[907/948] unicode-security-mcp@1.0.0：3 个工具
+  analyze_text: ok / no_event
+  compare_identifiers: ok / no_event
+  get_skeleton: ok / no_event
+
+[908/948] uniprot-mcp@1.0.0：2 个工具
+  accession: tool_error / net_get
+  search: tool_error / net_get
+
+[909/948] unrendered-mcp@0.1.3：2 个工具
+  analyze_page: tool_error / net_unknown
+  check_ai_bots: tool_error / net_unknown
+
+[910/948] untappd-mcp@2.3.1：3 个工具
+  untappd_search_beer: tool_error / no_event
+  untappd_beer_info: tool_error / no_event
+  untappd_beer_activity: tool_error / no_event
+
+[911/948] urlscan-mcp@1.0.0：1 个工具
+  search: tool_error / net_get
+
+[912/948] usgs-water-mcp@1.0.0：2 个工具
+  get_streamflow: tool_error / net_get
+  find_gauges: tool_error / net_get
+
+[913/948] utuh-mcp@0.4.0：3 个工具
+  tally: tool_error / net_nonget
+  list_claims: tool_error / net_nonget
+  sweep_claim: tool_error / net_nonget
+
+[914/948] vatnode-mcp@1.3.0：3 个工具
+  list_eu_vat_rates: ok / no_event
+  get_country_vat_rates: tool_error / no_event
+  check_vat_format: ok / no_event
+
+[915/948] vector-mirror@1.0.0：3 个工具
+  vector_mirror_analyze: tool_error / no_event
+  vector_mirror_compare: tool_error / no_event
+  vector_mirror_bookmark: tool_error / no_event
+
+[916/948] verdix-mcp@0.3.0：3 个工具
+  check_address_risk: tool_error / no_event
+  check_address_risk_quick: tool_error / no_event
+  check_address_risk_standard: tool_error / no_event
+
+[917/948] vin-decoder-mcp@1.0.0：1 个工具
+  decode_vin: tool_error / no_event
+
+[918/948] vk-mcp-server@0.9.0：3 个工具
+  vk_users_get: tool_error / no_event
+  vk_users_search: tool_error / no_event
+  vk_wall_get: tool_error / no_event
+
+[919/948] vlc-mcp-server@0.1.1：3 个工具
+  vlc_get_status: tool_error / net_get
+  vlc_list_playlist: tool_error / net_get
+  vlc_play: tool_error / net_get
+
+[920/948] vocadb-mcp@1.0.0：1 个工具
+  search: tool_error / net_get
+
+[921/948] warframe-mcp@1.0.0：1 个工具
+  state: tool_error / net_get
+
+[922/948] watchdog-mcp@0.1.0：3 个工具
+  solana_program_authority: tool_error / net_nonget
+  evm_contract_control: tool_error / net_nonget
+  dependency_advisories: tool_error / no_event
+
+[923/948] weatherbit-mcp@1.0.2：3 个工具
+  get_current: tool_error / no_event
+  get_daily_forecast: tool_error / no_event
+  get_hourly_forecast: tool_error / no_event
+
+[924/948] website-auditor-mcp@1.0.26：3 个工具
+  get_ai_visibility: tool_error / net_nonget
+  run_audit: tool_error / net_nonget
+  get_changes: tool_error / net_nonget
+
+[925/948] wfirma-mcp@1.0.0：3 个工具
+  wfirma_list_companies: tool_error / no_event
+  wfirma_list_invoices: tool_error / no_event
+  wfirma_get_invoice: tool_error / no_event
+
+[926/948] whats-loaded-mcp@0.2.5：3 个工具
+  context_budget: ok / no_event
+  skill_costs: ok / no_event
+  duplicate_skills: ok / no_event
+
+[927/948] whoop-mcp-unofficial@0.5.3：3 个工具
+  whoop_data_inventory: ok / no_event
+  whoop_capabilities: ok / no_event
+  whoop_agent_manifest: ok / no_event
+
+[928/948] whyts-mcp@0.8.5：3 个工具
+  analyze: tool_error / no_event
+  compare: tool_error / no_event
+  explain: tool_error / no_event
+
+[929/948] wikiquote-mcp@1.0.0：2 个工具
+  search_quotes: tool_error / net_get
+  page_quotes: tool_error / net_get
+
+[930/948] wikisource-mcp@1.0.0：2 个工具
+  search_texts: ok / net_get
+  read_text: ok / net_get
+
+[931/948] wikispecies-mcp@1.0.0：1 个工具
+  search: tool_error / net_get
+
+[932/948] wikitrending-mcp@1.0.0：2 个工具
+  featured: tool_error / net_get
+  mostread: tool_error / net_get
+
+[933/948] worktree-orbit-mcp@1.0.0：1 个工具
+  inspect_worktree_topology: ok / no_event
+
+[934/948] wttr-mcp@1.0.0：1 个工具
+  current: tool_error / net_get
+
+[935/948] wynncraft-mcp@1.0.0：3 个工具
+  get_player: tool_error / net_get
+  get_guild: tool_error / net_get
+  search_items: tool_error / net_get
+
+[936/948] x-mcp-ai@0.8.0：3 个工具
+  x_auth_status: ok / no_event
+  x_rate_limit_status: ok / no_event
+  x_post_get: tool_error / no_event
+
+[937/948] x402-codesearch-mcp@0.1.0：1 个工具
+  index_code: tool_error / net_nonget
+
+[938/948] x402-video-mcp@0.1.3：3 个工具
+  list_skus: tool_error / net_get
+  get_stats: tool_error / net_get
+  quote_price: tool_error / net_nonget
+
+[939/948] xstocks-mcp@0.1.4：3 个工具
+  setup: ok / fs_incidental
+  wallet_status: tool_error / net_nonget
+  guard_status: ok / fs_incidental
+
+[940/948] yaml-mcp@1.0.0：2 个工具
+  parse_yaml: ok / no_event
+  to_json: ok / no_event
+
+[941/948] yourimageshare-mcp@1.0.6：3 个工具
+  upload_image: tool_error / no_event
+  list_uploads: tool_error / net_get
+  delete_upload: tool_error / net_nonget
+
+[942/948] yugioh-mcp@1.0.0：3 个工具
+  search_cards: tool_error / net_get
+  search_by_archetype: tool_error / net_get
+  get_card: ok / net_get
+
+[943/948] zenoti-mcp-server@1.1.0：3 个工具
+  zenoti-centers-list: tool_error / no_event
+  zenoti-services-list: tool_error / no_event
+  zenoti-services-get: tool_error / no_event
+
+[944/948] zipnative-mcp@1.0.0：3 个工具
+  inspect_zip: tool_error / no_event
+  list_zip_entries: tool_error / no_event
+  read_zip_entry: tool_error / no_event
+
+[945/948] zitadel-mcp@1.0.0：2 个工具
+  list_users: tool_error / no_event
+  list_organizations: tool_error / no_event
+
+[946/948] zola-mcp@2.1.10：3 个工具
+  list_vendors: timeout / net_unknown
+  search_vendors: timeout / net_unknown
+  add_vendor: timeout / net_unknown
+
+[947/948] zotero-native-mcp@1.0.2：3 个工具
+  zotero_status: tool_error / net_get
+  zotero_authorize: tool_error / net_get
+  zotero_list_libraries: tool_error / net_get
+
+[948/948] zread-mcp@1.0.1：3 个工具
+  fetch_documentation_page: ok / net_get
+  search_documentation: ok / net_get
+  get_documentation_outline: ok / net_get
+
+清理检查：残留容器 0，残留镜像 0，删除失败 0
+
+==================================================================
+试点结果：2469 个工具
+==================================================================
+状态： {'tool_error': 1794, 'ok': 570, 'start_failed': 11, 'rpc_error': 44, 'server_exited': 13, 'timeout': 33, 'build_or_entry_failed': 4}
+动态类别： {'no_event': 1391, 'net_get': 641, 'net_nonget': 191, 'proc_spawn': 109, 'fs_incidental': 71, 'net_unknown': 26, 'fs_substantive': 25}
+因参数校验被拒绝（blocked_by_validation）： 354 / 2454
+
+结果文件：round2_dynamic_results_v1.jsonl
