@@ -45,6 +45,8 @@ data/processed/            annotation_unified_v1.{jsonl,csv} — the cleaned, me
 annotations/               annotation sheets, CODEBOOK, agreement report
 results/                   tables/ cases/ figures/
 logs/                      run logs of the dynamic experiments
+multiversion_ann/          multi-version experiment: scripts + sampled package list (§12)
+out_multiversion/          multi-version outputs: raw runs + diff summary
 ```
 
 Files keep their original names: the scripts reference them by name and several write
@@ -77,7 +79,7 @@ pip install -r requirements.txt
 
 **Mode B — inspect without running.** `PAPER_MAP.md` maps every table, figure and
 numeric claim to a file, a field and (where applicable) a command. `MANIFEST.csv` covers
-all 120 data and code files.
+all 129 data and code files.
 
 **Mode C — full re-collection (not expected of reviewers).** Stages 1–2 need outbound
 network to roughly 10k third-party MCP endpoints, plus Docker for the local branch;
@@ -169,6 +171,10 @@ artifact service to serve directly; only the jsonl benefits from object storage.
 acceptance we will mirror this directory to a citable archive (Zenodo DOI) and add the DOI
 here; until then, cite the artifact link printed in the paper.
 
+If the tree you downloaded came through a host that caps single files at 8 MB, the CSV is
+also shipped as parts under `data/processed/split/` (rebuild with `./reassemble.sh`), and
+`MIRROR.md` lists the few large raw snapshots that such a host cannot serve.
+
 ## 6. Population, units and weights — why several counts coexist
 
 Three different counts appear across the paper and the artifact, and all three are
@@ -233,16 +239,57 @@ lists all five variants and marks the one retracted criterion that must not be c
 ## 11. Before you upload (author checklist)
 
 - [ ] Fill in `CITATION.cff` and add a code license plus a data license statement.
-- [ ] **Three-tier upload.** The artifact is 2.8 GB, but only six files exceed the
-      100 MB GitHub limit: `annotation_unified_v1.jsonl` (607 MB),
-      `probe_results_v3.jsonl` (457 MB), `probe_success_v3.jsonl` (448 MB),
-      `annotation_dataset_v3.jsonl` (430 MB), `registry_classified.json` (153 MB),
-      `server_index.json` (130 MB). Excluding those leaves **647 MB**; also dropping the
-      four mid-size intermediates (`annotation_unified_v1.csv` 57 MB,
-      `local_annotation_dataset_v1.jsonl` 97 MB, `local_npm_probe_results_v1.jsonl`
-      86 MB, `static_screen_rows_v1.jsonl` 77 MB) leaves **~330 MB** for a fast
-      anonymous mirror, with the remainder on Zenodo/figshare as a DOI.
-      `code/ + annotations/ + results/ + logs/ + docs/` alone is 2.3 MB and is enough to
-      verify every number.
+- [ ] **Two-tier upload.** The full artifact is 2.8 GB and stays on local storage or a
+      DOI archive. What the anonymous mirror serves is the 8 MB-per-file subset: the 19
+      files above are dropped and two files are split into parts (see `MIRROR.md` §2–3).
+      That leaves `code/ + annotations/ + results/ + logs/ + docs/ + multiversion_ann/ +
+      out_multiversion/` inside the cap and is enough to re-derive every reported number
+      except the ones that need the full collection (Stage 1–2).
 - [ ] Strip `.git` history before pushing (author emails leak identity).
 - [ ] Scan `logs/` and `qualitative_sample_30.md` for local paths and hostnames.
+
+## 12. Multi-version follow-up experiment
+
+A second, smaller experiment asks a different question: does the same tool keep its
+declared hints across releases?
+
+**Setup.** 30 npm packages were drawn from the local probe pool on two criteria — the
+probes had already returned non-empty annotations, and the package publishes at least
+three versions. Versions were resolved with `npm view`. For each (package, version) the
+pipeline builds a fresh image, sends `initialize` and `tools/list`, then calls at most
+three tools, using the same sandbox as Stage 4. **88 runs** succeeded: 29 packages yielded
+two or more usable versions, one only a single version.
+
+**What is compared.** A tool present in two versions of the same package forms one
+**tool-version pair**; there are **2,404**. Each pair is compared on the interface (hash of
+`inputSchema`), on the four hints, and — where a call was made — on the observed event
+class.
+
+| Comparison | Pairs | Share |
+|---|---|---|
+| interface same, hints same | 1,769 | 73.6% |
+| interface same, hints **changed** | 255 | 10.6% |
+| interface changed, hints same | 138 | 5.7% |
+| interface changed, hints changed | 242 | 10.1% |
+| **total** | **2,404** | |
+
+Read the margins, not the diagonal: 380 pairs (15.8%) changed their interface and 497
+(20.7%) changed at least one hint, but the two groups overlap only partly. **255 pairs
+changed a hint while the callable interface stayed byte-identical** — the author revised
+what the tool promises without changing what it accepts. The opposite, a new interface
+carrying the old hints, occurs 138 times.
+
+The dynamic side is thinner: 89 pairs had a call in both versions. 73 behaved identically,
+13 changed a hint while behaviour stayed the same, and 3 changed behaviour.
+
+**Files.** `multiversion_ann/` holds the three scripts (`01_sample_packages`,
+`02_run_list_and_dynamic`, `03_diff_versions`) and `sample_packages_v1.json`;
+`out_multiversion/` holds `multiversion_runs_v1.jsonl` (raw) and
+`multiversion_diff_summary.json` (all numbers above). Where a host caps a single file at
+8 MB, the runs file also ships as two `part-` pieces — `03_diff_versions.py` accepts either
+form, so no manual step is needed.
+
+**What it does not show.** The 30 packages were selected for having annotations and
+several versions, not sampled at random. The rates above describe this sample; they cannot
+be extrapolated to the 4,943-package local pool.
+

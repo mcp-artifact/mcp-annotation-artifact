@@ -1,0 +1,1666 @@
+{
+  "n_run_rows": 88,
+  "n_packages": 30,
+  "n_packages_multi_ok": 29,
+  "n_packages_single_ok": 1,
+  "n_tool_version_pairs": 2404,
+  "annotation": {
+    "interface_same": 2024,
+    "interface_same_hint_changed": 255,
+    "hint_changed": 497,
+    "interface_changed": 380,
+    "interface_changed_hint_changed": 242,
+    "interface_same_hint_same": 1769,
+    "hint_same": 1907,
+    "interface_changed_hint_same": 138
+  },
+  "dynamic": {
+    "dynamic_same": 73,
+    "hint_changed_dynamic_same": 13,
+    "dynamic_changed": 3
+  },
+  "examples_interface_changed_hint_same": [
+    {
+      "package": "mcp-sports-hub",
+      "tool": "espn_get_scoreboard",
+      "versions_compared": [
+        "1.4.0",
+        "2.0.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        true,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": "net_get",
+      "dynamic_last": "net_get"
+    },
+    {
+      "package": "mcp-sports-hub",
+      "tool": "openf1_get_car_data",
+      "versions_compared": [
+        "1.4.0",
+        "2.0.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        true,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "sam_search_wage_determinations",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "socrata_query",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "socrata_discover_datasets",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "ckan_query",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "ckan_discover_datasets",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "opengov_list_governments",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "opengov_search_solicitations",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "bonfire_list_organizations",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "bonfire_search_opportunities",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "open_checkbook_search",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "gsa_perdiem_rates",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "tool": "courtlistener_search_opinions",
+      "versions_compared": [
+        "1.15.0",
+        "1.17.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "gogcli-mcp",
+      "tool": "gog_api_call",
+      "versions_compared": [
+        "4.11.1",
+        "4.13.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        null,
+        true,
+        null,
+        true
+      ],
+      "hints_last": [
+        null,
+        true,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": "proc_spawn",
+      "dynamic_last": null
+    },
+    {
+      "package": "gogcli-mcp",
+      "tool": "gog_contacts_search",
+      "versions_compared": [
+        "4.11.1",
+        "4.13.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "gogcli-mcp",
+      "tool": "gog_gmail_get",
+      "versions_compared": [
+        "4.11.1",
+        "4.13.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "gogcli-mcp",
+      "tool": "gog_gmail_send",
+      "versions_compared": [
+        "4.11.1",
+        "4.13.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        null,
+        true,
+        null,
+        true
+      ],
+      "hints_last": [
+        null,
+        true,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "gogcli-mcp",
+      "tool": "gog_tasks_lists",
+      "versions_compared": [
+        "4.11.1",
+        "4.13.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "gogcli-mcp",
+      "tool": "gog_tasks_list",
+      "versions_compared": [
+        "4.11.1",
+        "4.13.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "gogcli-mcp",
+      "tool": "gog_tasks_add",
+      "versions_compared": [
+        "4.11.1",
+        "4.13.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": false,
+      "hints_first": [
+        null,
+        false,
+        null,
+        true
+      ],
+      "hints_last": [
+        null,
+        false,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "umd-mcp",
+      "tool": "login",
+      "versions_compared": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_present": 2,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": "fs_incidental",
+      "dynamic_last": "fs_incidental"
+    },
+    {
+      "package": "umd-mcp",
+      "tool": "logout",
+      "versions_compared": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_present": 2,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": "fs_incidental",
+      "dynamic_last": "fs_incidental"
+    },
+    {
+      "package": "umd-mcp",
+      "tool": "whoami",
+      "versions_compared": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_present": 2,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": "no_event",
+      "dynamic_last": "no_event"
+    },
+    {
+      "package": "umd-mcp",
+      "tool": "planetterp_list_professors",
+      "versions_compared": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_present": 2,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "umd-mcp",
+      "tool": "nutrition_get_recipe",
+      "versions_compared": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_present": 2,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "umd-mcp",
+      "tool": "testudo_soc_get_sections",
+      "versions_compared": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_present": 2,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "umd-mcp",
+      "tool": "testudo_soc_list_syllabi",
+      "versions_compared": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_present": 2,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": false,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "umd-mcp",
+      "tool": "athletics_search_players",
+      "versions_compared": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_present": 2,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "umd-mcp",
+      "tool": "dining_get_news",
+      "versions_compared": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_present": 2,
+      "hint_changed": false,
+      "hints_first": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        true
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    }
+  ],
+  "examples_hint_changed": [
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_gdp_national",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": "net_get",
+      "dynamic_last": "net_get"
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_gdp_by_state",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": "net_get",
+      "dynamic_last": "net_get"
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_personal_income",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": "net_get",
+      "dynamic_last": "net_get"
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_gdp_by_industry",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_dataset_info",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_nipa_underlying_detail",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_fixed_assets",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_international_transactions",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_international_investment",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_intl_services_trade",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_multinational_enterprises",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_input_output",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bea_underlying_gdp_by_industry",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bls_series_data",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bls_search_series",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bls_cpi_breakdown",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bls_employment_by_industry",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bts_transport_stats",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "bts_border_crossings",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_causes_of_death",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_life_expectancy",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_mortality_rates",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_places_health",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_places_city",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_weekly_deaths",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_disability",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_drug_overdose",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": true,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_nutrition_obesity",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_death_rates_historical",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    },
+    {
+      "package": "us-gov-open-data-mcp",
+      "tool": "cdc_birth_indicators",
+      "versions_compared": [
+        "2026.10.8",
+        "2026.4.11"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        true
+      ],
+      "hints_last": [
+        true,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": true,
+      "desc_changed": false,
+      "dynamic_first": null,
+      "dynamic_last": null
+    }
+  ],
+  "examples_dynamic_changed": [
+    {
+      "package": "mcp-adr-analysis-server",
+      "tool": "analyze_project_ecosystem",
+      "versions_compared": [
+        "2.14.19",
+        "3.0.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "hints_last": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": "fs_substantive",
+      "dynamic_last": "no_event"
+    },
+    {
+      "package": "mcp-adr-analysis-server",
+      "tool": "get_architectural_context",
+      "versions_compared": [
+        "2.14.19",
+        "3.0.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "hints_last": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": "fs_substantive",
+      "dynamic_last": "no_event"
+    },
+    {
+      "package": "mcp-adr-analysis-server",
+      "tool": "generate_adrs_from_prd",
+      "versions_compared": [
+        "2.14.19",
+        "3.0.0"
+      ],
+      "n_versions_present": 3,
+      "hint_changed": true,
+      "hints_first": [
+        false,
+        false,
+        false,
+        false
+      ],
+      "hints_last": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "schema_changed": false,
+      "desc_changed": false,
+      "dynamic_first": "fs_substantive",
+      "dynamic_last": "no_event"
+    }
+  ]
+}

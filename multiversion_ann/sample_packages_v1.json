@@ -1,0 +1,370 @@
+{
+  "n": 30,
+  "source_probe": "local_npm_probe_results_v1.jsonl",
+  "filter": "probe_success_with_annotations + unique_bin + multi_version",
+  "packages": [
+    {
+      "package": "us-gov-open-data-mcp",
+      "versions": [
+        "2026.3.9",
+        "2026.4.11",
+        "2026.10.8"
+      ],
+      "n_versions_available": 6,
+      "probe_n_annotated": 356,
+      "probe_n_tools": 356,
+      "dynamic_boost": true
+    },
+    {
+      "package": "monadomain-mcp",
+      "versions": [
+        "0.1.1",
+        "0.1.2",
+        "0.1.3"
+      ],
+      "n_versions_available": 4,
+      "probe_n_annotated": 186,
+      "probe_n_tools": 186,
+      "dynamic_boost": true
+    },
+    {
+      "package": "mcp-sports-hub",
+      "versions": [
+        "1.4.0",
+        "1.4.1",
+        "2.0.0"
+      ],
+      "n_versions_available": 7,
+      "probe_n_annotated": 165,
+      "probe_n_tools": 165,
+      "dynamic_boost": true
+    },
+    {
+      "package": "@cliwant/mcp-sam-gov",
+      "versions": [
+        "1.15.0",
+        "1.16.0",
+        "1.17.0"
+      ],
+      "n_versions_available": 22,
+      "probe_n_annotated": 153,
+      "probe_n_tools": 153,
+      "dynamic_boost": true
+    },
+    {
+      "package": "warp-mcp",
+      "versions": [
+        "1.5.0",
+        "1.5.1",
+        "1.5.2"
+      ],
+      "n_versions_available": 10,
+      "probe_n_annotated": 135,
+      "probe_n_tools": 135,
+      "dynamic_boost": true
+    },
+    {
+      "package": "gogcli-mcp",
+      "versions": [
+        "4.11.1",
+        "4.12.0",
+        "4.13.0"
+      ],
+      "n_versions_available": 83,
+      "probe_n_annotated": 115,
+      "probe_n_tools": 115,
+      "dynamic_boost": true
+    },
+    {
+      "package": "umd-mcp",
+      "versions": [
+        "0.0.1",
+        "0.0.2"
+      ],
+      "n_versions_available": 2,
+      "probe_n_annotated": 100,
+      "probe_n_tools": 100,
+      "dynamic_boost": true
+    },
+    {
+      "package": "@yuanhuakk/js-reverse-mcp",
+      "versions": [
+        "2.6.0",
+        "3.0.0",
+        "3.0.1"
+      ],
+      "n_versions_available": 10,
+      "probe_n_annotated": 96,
+      "probe_n_tools": 96,
+      "dynamic_boost": true
+    },
+    {
+      "package": "gogcli-mcp-sheets",
+      "versions": [
+        "4.11.1",
+        "4.12.0",
+        "4.13.0"
+      ],
+      "n_versions_available": 77,
+      "probe_n_annotated": 78,
+      "probe_n_tools": 78,
+      "dynamic_boost": true
+    },
+    {
+      "package": "mcp-socialapi",
+      "versions": [
+        "1.0.0",
+        "1.0.1",
+        "1.2.0"
+      ],
+      "n_versions_available": 3,
+      "probe_n_annotated": 75,
+      "probe_n_tools": 75,
+      "dynamic_boost": true
+    },
+    {
+      "package": "intelthreadlinqs-mcp",
+      "versions": [
+        "9.0.0",
+        "9.0.1",
+        "9.0.2"
+      ],
+      "n_versions_available": 23,
+      "probe_n_annotated": 73,
+      "probe_n_tools": 73,
+      "dynamic_boost": true
+    },
+    {
+      "package": "platformio-mcp",
+      "versions": [
+        "2.2.2",
+        "3.0.0",
+        "3.1.0"
+      ],
+      "n_versions_available": 7,
+      "probe_n_annotated": 72,
+      "probe_n_tools": 72,
+      "dynamic_boost": true
+    },
+    {
+      "package": "pincushion-mcp",
+      "versions": [
+        "1.14.1",
+        "1.15.0",
+        "1.16.0"
+      ],
+      "n_versions_available": 66,
+      "probe_n_annotated": 66,
+      "probe_n_tools": 66,
+      "dynamic_boost": true
+    },
+    {
+      "package": "@northrosetech/ghl-mcp-server",
+      "versions": [
+        "1.0.0",
+        "1.0.1"
+      ],
+      "n_versions_available": 2,
+      "probe_n_annotated": 64,
+      "probe_n_tools": 64,
+      "dynamic_boost": true
+    },
+    {
+      "package": "mcp-adr-analysis-server",
+      "versions": [
+        "2.14.19",
+        "2.14.20",
+        "3.0.0"
+      ],
+      "n_versions_available": 120,
+      "probe_n_annotated": 63,
+      "probe_n_tools": 63,
+      "dynamic_boost": true
+    },
+    {
+      "package": "editmamei",
+      "versions": [
+        "1.13.2",
+        "2.0.0",
+        "2.0.1"
+      ],
+      "n_versions_available": 53,
+      "probe_n_annotated": 62,
+      "probe_n_tools": 62,
+      "dynamic_boost": true
+    },
+    {
+      "package": "gws-mcp-server",
+      "versions": [
+        "0.4.1",
+        "0.5.0",
+        "0.6.0"
+      ],
+      "n_versions_available": 10,
+      "probe_n_annotated": 61,
+      "probe_n_tools": 61,
+      "dynamic_boost": true
+    },
+    {
+      "package": "apple-icloud-mcp",
+      "versions": [
+        "0.3.7",
+        "0.4.0",
+        "0.5.0"
+      ],
+      "n_versions_available": 14,
+      "probe_n_annotated": 59,
+      "probe_n_tools": 59,
+      "dynamic_boost": true
+    },
+    {
+      "package": "gogcli-mcp-slides",
+      "versions": [
+        "4.11.1",
+        "4.12.0",
+        "4.13.0"
+      ],
+      "n_versions_available": 73,
+      "probe_n_annotated": 55,
+      "probe_n_tools": 55,
+      "dynamic_boost": true
+    },
+    {
+      "package": "swipium",
+      "versions": [
+        "2.3.5",
+        "2.4.0",
+        "2.5.0"
+      ],
+      "n_versions_available": 14,
+      "probe_n_annotated": 55,
+      "probe_n_tools": 55,
+      "dynamic_boost": true
+    },
+    {
+      "package": "ani-mcp",
+      "versions": [
+        "0.15.5",
+        "0.15.6",
+        "0.15.7"
+      ],
+      "n_versions_available": 39,
+      "probe_n_annotated": 55,
+      "probe_n_tools": 55,
+      "dynamic_boost": true
+    },
+    {
+      "package": "mcp-server-the-commons",
+      "versions": [
+        "1.15.1",
+        "1.16.0",
+        "1.16.1"
+      ],
+      "n_versions_available": 19,
+      "probe_n_annotated": 53,
+      "probe_n_tools": 53,
+      "dynamic_boost": true
+    },
+    {
+      "package": "gogcli-mcp-classroom",
+      "versions": [
+        "4.11.1",
+        "4.12.0",
+        "4.13.0"
+      ],
+      "n_versions_available": 75,
+      "probe_n_annotated": 52,
+      "probe_n_tools": 52,
+      "dynamic_boost": true
+    },
+    {
+      "package": "agent-interop-runtime",
+      "versions": [
+        "1.0.1",
+        "1.0.2",
+        "1.1.0"
+      ],
+      "n_versions_available": 23,
+      "probe_n_annotated": 52,
+      "probe_n_tools": 52,
+      "dynamic_boost": true
+    },
+    {
+      "package": "mcp-memory-graph",
+      "versions": [
+        "2.10.1",
+        "2.10.2",
+        "2.10.3"
+      ],
+      "n_versions_available": 27,
+      "probe_n_annotated": 51,
+      "probe_n_tools": 51,
+      "dynamic_boost": true
+    },
+    {
+      "package": "gogcli-mcp-drive",
+      "versions": [
+        "4.11.1",
+        "4.12.0",
+        "4.13.0"
+      ],
+      "n_versions_available": 75,
+      "probe_n_annotated": 50,
+      "probe_n_tools": 50,
+      "dynamic_boost": true
+    },
+    {
+      "package": "@cedricziel/aha-mcp",
+      "versions": [
+        "5.1.0",
+        "5.2.0",
+        "5.3.0"
+      ],
+      "n_versions_available": 17,
+      "probe_n_annotated": 50,
+      "probe_n_tools": 50,
+      "dynamic_boost": true
+    },
+    {
+      "package": "@thalovant/mcp-server",
+      "versions": [
+        "0.10.2",
+        "0.10.3",
+        "0.10.4"
+      ],
+      "n_versions_available": 49,
+      "probe_n_annotated": 50,
+      "probe_n_tools": 50,
+      "dynamic_boost": true
+    },
+    {
+      "package": "autario-mcp",
+      "versions": [
+        "2.31.0",
+        "3.0.0",
+        "3.0.1"
+      ],
+      "n_versions_available": 40,
+      "probe_n_annotated": 48,
+      "probe_n_tools": 48,
+      "dynamic_boost": true
+    },
+    {
+      "package": "homecastr-mcp-server",
+      "versions": [
+        "1.8.0",
+        "1.14.0",
+        "1.16.0"
+      ],
+      "n_versions_available": 4,
+      "probe_n_annotated": 48,
+      "probe_n_tools": 48,
+      "dynamic_boost": true
+    }
+  ],
+  "stats": {
+    "skipped_npm_view": 0,
+    "skipped_few_versions": 0,
+    "skipped_ambiguous_bin": 0
+  }
+}
